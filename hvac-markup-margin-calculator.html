@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="./styles.css">
+<title>HVAC Markup Calculator: Markup vs Margin, Free | StockStart</title>
+<meta name="description" content="Free markup vs margin calculator for HVAC, plumbing and electrical material: get sell price, markup, margin and profit, and the price that keeps your margin when a supplier raises cost. Nothing is uploaded.">
+<link rel="canonical" href="https://getstockstart.com/hvac-markup-margin-calculator.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="StockStart"><meta property="og:title" content="HVAC Markup Calculator: Markup vs Margin, Free | StockStart"><meta property="og:description" content="Free markup vs margin calculator for HVAC, plumbing and electrical material: get sell price, markup, margin and profit, and the price that keeps your margin when a supplier raises cost. Nothing is uploaded."><meta property="og:url" content="https://getstockstart.com/hvac-markup-margin-calculator.html">
+<style>
+  .g{max-width:860px;margin:0 auto;padding:40px 20px 80px;line-height:1.6}
+  .g h1{font-size:38px;line-height:1.1;margin:8px 0 14px}.g h2{font-size:24px;margin:40px 0 10px}.g h3{font-size:18px;margin:26px 0 6px}
+  .g p,.g li{max-width:720px}.g ul,.g ol{padding-left:22px}.g li{margin-bottom:7px}
+  .g .lede{font-size:18px;opacity:.85;max-width:720px}
+  .g table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 6px;background:rgba(255,255,255,.55)}
+  .g th,.g td{text-align:left;padding:9px 11px;border-bottom:1px solid rgba(0,0,0,.15);vertical-align:top}.g th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.75;font-weight:600}
+  .g .note{border-left:3px solid currentColor;padding:10px 14px;margin:14px 0;max-width:720px;background:rgba(0,0,0,.04);font-size:15px}
+  .g .formula{font-family:ui-monospace,Consolas,monospace;font-size:15px;background:rgba(0,0,0,.04);padding:10px 14px;border-radius:6px;max-width:720px;overflow-x:auto}
+  .g .cta{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:24px 26px;margin-top:36px;background:rgba(255,255,255,.6)}
+  .g .cta h2{margin-top:0}.g .cta .btn{display:inline-block;padding:11px 20px;border-radius:6px;background:#173e32;color:#fff !important;text-decoration:none;font-weight:600;margin-top:8px}
+  @media print{header,footer,.g .cta{display:none}.g{padding:0}}
+</style>
+<style>
+  .tool{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:20px 22px;margin:18px 0;background:rgba(255,255,255,.6)}
+  .tool h2{margin-top:0}
+  .tool label{display:block;font-size:14px;font-weight:600;margin:0 0 4px}
+  .tool input,.tool select{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(0,0,0,.3);border-radius:6px;font:inherit;background:#fff}
+  .tool .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+  .tool small{display:block;font-size:13px;opacity:.75;margin-top:3px}
+  .tool button{margin-top:14px;padding:11px 20px;border:0;border-radius:6px;background:#173e32;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+  .result{margin-top:16px}.result table{margin-top:6px}
+  .ok{color:#1d5c3f;font-weight:600}.bad{color:#7a2626;font-weight:600}.warn{color:#7a5310;font-weight:600}
+  .scroll{overflow-x:auto}
+  @media print{.tool button{display:none}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Material markup vs margin calculator", "url": "https://getstockstart.com/hvac-markup-margin-calculator.html", "description": "Free markup vs margin calculator for HVAC, plumbing and electrical material: get sell price, markup, margin and profit, and the price that keeps your margin when a supplier raises cost. Nothing is uploaded.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Profitpin LLC"}}</script>
+<link rel="apple-touch-icon" href="/icon-512.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the difference between markup and margin?", "acceptedAnswer": {"@type": "Answer", "text": "Both measure the same profit in dollars, divided by a different number. Markup is profit divided by cost; margin is profit divided by the selling price. A part that costs $100 and sells for $150 has a 50% markup and a 33.33% margin."}}, {"@type": "Question", "name": "How do I convert markup to margin, or margin to markup?", "acceptedAnswer": {"@type": "Answer", "text": "As decimals: margin = markup / (1 + markup), and markup = margin / (1 - margin). A 50% markup is 0.5 / 1.5 = 33.33% margin; a 50% margin is 0.5 / 0.5 = 100% markup. Margin is always below 100%, while markup has no upper limit."}}, {"@type": "Question", "name": "My supplier raised a cost. How much do I raise the price to keep the same margin?", "acceptedAnswer": {"@type": "Answer", "text": "Raise the price by the same percentage as the cost. If cost goes from $100 to $110 (10%), a $150 price must go to $165 to keep its 33.33% margin. Leaving the price at $150 drops the margin to 26.67%. Adding only the $10 cost increase ($160) keeps the dollar profit but still lowers the margin, to 31.25%."}}]}</script>
+</head>
+<body><div id="ppg-home-strip" style="background:#173f2c;color:#fff;font:600 15px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;padding:10px 16px;text-align:center;display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;align-items:center"><span>Free 30-day trial. No card, no automatic charge.</span><a href="https://app.getstockstart.com/signup?utm_source=home&utm_medium=strip" style="background:#fff;color:#173f2c;padding:7px 14px;border-radius:6px;text-decoration:none;font-weight:700">Start free trial</a><a href="https://apps.microsoft.com/detail/9PK7HXBCMQW8?mode=direct&amp;cid=ss-strip-hvac-markup-margin-calculator" style="color:#fff;text-decoration:underline;text-underline-offset:3px">or get it from the Microsoft Store</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header wrap"><a class="brand" href="./" aria-label="StockStart home"><img src="./mark.svg" width="38" height="38" alt=""><span>StockStart<small>BY PROFITPIN</small></span></a><nav aria-label="Main navigation"><a href="./#product">The product</a><a href="./#how-it-works">How it works</a><a href="./#pricing">Pricing</a><a href="./#questions">Questions</a></nav><a class="button small dark" href="https://app.getstockstart.com/signup">Start free trial <span aria-hidden="true">↗</span></a></header>
+<main class="g" id="main">
+  <p class="eyebrow"><span class="dot"></span> STOCKSTART · FREE TOOL</p>
+  <h1>HVAC &amp; plumbing material markup vs margin calculator.</h1>
+  <p class="lede">Enter a material cost and either a markup or a target margin to get the sell price, markup, margin and profit per unit. Below it, check what a supplier price increase does to your margin and what price would keep it. It runs in your browser. Nothing is uploaded and there is no sign-up.</p>
+
+  <div class="tool" id="calc1">
+    <h2>Sell price from markup or margin</h2>
+    <div class="grid">
+      <div><label for="cost">Material cost per unit ($)</label><input id="cost" value="100" inputmode="decimal"></div>
+      <div><label for="mode">I know my</label><select id="mode"><option value="markup">Markup %</option><option value="margin">Target margin %</option></select></div>
+      <div><label for="pct">Percent</label><input id="pct" value="50" inputmode="decimal"><small>Margin must be below 100%.</small></div>
+    </div>
+    <button type="button" id="run1">Calculate sell price</button>
+    <div class="result" id="out1" aria-live="polite"></div>
+  </div>
+
+  <div class="tool" id="calc2">
+    <h2>Supplier raised my cost</h2>
+    <div class="grid">
+      <div><label for="oldc">Old cost per unit ($)</label><input id="oldc" value="100" inputmode="decimal"></div>
+      <div><label for="newc">New cost per unit ($)</label><input id="newc" value="110" inputmode="decimal"></div>
+      <div><label for="price">Current sell price ($)</label><input id="price" value="150" inputmode="decimal"></div>
+    </div>
+    <button type="button" id="run2">Check my margin</button>
+    <div class="result" id="out2" aria-live="polite"></div>
+  </div>
+  <div class="note">This does the arithmetic on the numbers you enter, per unit, before tax, labor and overhead. Results are rounded to the cent and to two decimal places of a percent. It is not accounting advice.</div>
+
+  <h2>Markup vs margin</h2>
+  <p>Markup and margin describe the same dollars of profit, divided by different numbers. Markup compares the profit with what you paid; margin compares it with what the customer pays. Because the selling price is always larger than the cost, the margin is always the smaller percentage.</p>
+  <p class="formula">profit = price − cost<br>markup = (price − cost) / cost<br>margin = (price − cost) / price<br>price from markup = cost × (1 + markup)<br>price from margin = cost / (1 − margin)</p>
+
+  <h3>Worked example</h3>
+  <p>A part costs $100.00. With a 50% markup the price is $100.00 × 1.5 = $150.00. Profit is $50.00, which is 50% of the cost (markup) but only $50.00 / $150.00 = 33.33% of the price (margin). If you want a 50% margin instead, the price is $100.00 / 0.5 = $200.00, which is a 100% markup.</p>
+
+  <h3>Markup to margin conversion</h3>
+  <div class="scroll"><table><tbody>
+    <tr><th>Markup</th><th>Margin</th><th>Price on a $100 cost</th></tr>
+    <tr><td>25%</td><td>20%</td><td>$125.00</td></tr>
+    <tr><td>33.33%</td><td>25%</td><td>$133.33</td></tr>
+    <tr><td>50%</td><td>33.33%</td><td>$150.00</td></tr>
+    <tr><td>100%</td><td>50%</td><td>$200.00</td></tr>
+  </tbody></table></div>
+  <p>This table is arithmetic, not a recommendation. The right markup depends on your costs, your market and how you price labor.</p>
+
+  <h2>Why stale pricebook costs quietly erode margin</h2>
+  <p>A sell price is set against a cost. When the supplier raises the cost and the pricebook still shows the old one, every quote keeps using the old price and the margin shrinks without anyone deciding it should. In the example above, a 10% cost increase on a $150.00 item turns a 33.33% margin into 26.67%. Across hundreds of parts and several supply houses, nobody sees it until the job reports come in.</p>
+  <p>The fix is to keep the cost in the pricebook equal to what you actually paid. To check invoice lines against your current pricebook costs, including box-versus-each errors, use the <a href="pricebook-unit-cost-checker.html">free pricebook unit-cost checker</a>. For the wider questions, see <a href="pricebook-cost-update-questions.html">common questions about updating pricebook costs when supplier prices change</a>.</p>
+
+  <h2>Questions</h2>
+  <h3>What is the difference between markup and margin?</h3>
+  <p>Both measure the same profit in dollars, divided by a different number. Markup is profit divided by cost; margin is profit divided by the selling price. A part that costs $100 and sells for $150 has a 50% markup and a 33.33% margin.</p>
+  <h3>How do I convert markup to margin, or margin to markup?</h3>
+  <p>As decimals: margin = markup / (1 + markup), and markup = margin / (1 − margin). A 50% markup is 0.5 / 1.5 = 33.33% margin; a 50% margin is 0.5 / 0.5 = 100% markup. Margin is always below 100%, while markup has no upper limit.</p>
+  <h3>My supplier raised a cost. How much do I raise the price to keep the same margin?</h3>
+  <p>Raise the price by the same percentage as the cost. If cost goes from $100 to $110 (10%), a $150 price must go to $165 to keep its 33.33% margin. Leaving the price at $150 drops the margin to 26.67%. Adding only the $10 cost increase ($160) keeps the dollar profit but still lowers the margin, to 31.25%.</p>
+
+  <div class="cta">
+    <p class="eyebrow"><span class="dot"></span> FROM THE INVOICE ITSELF</p>
+    <h2>Find the costs that changed before your margin does.</h2>
+    <p>StockStart reads your supplier invoices against your exported pricebook and shows which material costs changed, old cost next to new, for you to review and import yourself. $129.00/month, 30-day trial, no card required.</p>
+    <a class="btn" href="https://app.getstockstart.com/signup?utm_source=markup-calculator&utm_medium=cta">Start your free trial ↗</a>
+  </div>
+</main>
+<script>
+function num(id){var s=String(document.getElementById(id).value).replace(/[\s$,%]/g,'');if(s===''||!/^-?\d*\.?\d+$/.test(s))return null;return Number(s)}
+function money(v){return '$'+(Math.round(v*100)/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function pct(v){return (Math.round(v*100)/100).toLocaleString('en-US',{maximumFractionDigits:2})+'%'}
+function priceFrom(cost,mode,p){return mode==='margin'?cost/(1-p/100):cost*(1+p/100)}
+function stats(cost,price){var profit=price-cost;return {price:price,profit:profit,markup:cost>0?profit/cost*100:null,margin:price>0?profit/price*100:null}}
+function raise(oldc,newc,price){var oldM=(price-oldc)/price*100,newM=(price-newc)/price*100,keep=newc*price/oldc;return {oldMargin:oldM,newMargin:newM,keepPrice:keep}}
+function used(){try{document.dispatchEvent(new Event('ppg-tool-result'))}catch(e){}}
+function row(k,v){return '<tr><td>'+k+'</td><td><b>'+v+'</b></td></tr>'}
+document.getElementById('run1').addEventListener('click',function(){
+  var out=document.getElementById('out1'),cost=num('cost'),p=num('pct'),mode=document.getElementById('mode').value;
+  if(cost===null||cost<=0){out.innerHTML='<p class="bad">Enter a material cost above 0.</p>';return}
+  if(p===null||p<0){out.innerHTML='<p class="bad">Enter a percent of 0 or more.</p>';return}
+  if(mode==='margin'&&p>=100){out.innerHTML='<p class="bad">A margin must be below 100%. At 100% the price would be infinite.</p>';return}
+  var s=stats(cost,priceFrom(cost,mode,p));
+  out.innerHTML='<div class="scroll"><table><tbody>'+row('Sell price',money(s.price))+row('Profit per unit',money(s.profit))+row('Markup (on cost)',pct(s.markup))+row('Margin (on price)',pct(s.margin))+'</tbody></table></div>';
+  used();
+});
+document.getElementById('run2').addEventListener('click',function(){
+  var out=document.getElementById('out2'),o=num('oldc'),n=num('newc'),pr=num('price');
+  if(o===null||n===null||pr===null||o<=0||n<=0||pr<=0){out.innerHTML='<p class="bad">Enter an old cost, a new cost and a sell price, each above 0.</p>';return}
+  var r=raise(o,n,pr),h='<div class="scroll"><table><tbody>'+row('Cost change',pct((n-o)/o*100))+row('Margin at the old cost',pct(r.oldMargin))+row('Margin now, at the same price','<span class="'+(r.newMargin<r.oldMargin?'warn':'ok')+'">'+pct(r.newMargin)+'</span>')+row('Price that keeps the old margin',money(r.keepPrice))+'</tbody></table></div>';
+  if(r.newMargin<0)h+='<p class="bad">At this price you now lose money on every unit.</p>';
+  out.innerHTML=h;
+  used();
+});
+</script>
+<footer class="wrap"><div class="footer-top"><a class="brand" href="./"><img src="./mark.svg" width="32" height="32" alt=""><span>StockStart<small>BY PROFITPIN</small></span></a><p>Practical software. A clearer way forward.</p><div class="legal-links"><a href="./terms.html">Terms</a><a href="./privacy.html">Privacy</a><a href="./refunds.html">Refunds &amp; cancellation</a><a href="./licenses.html">Third-party notices</a><a href="mailto:support@getstockstart.com">Contact</a></div></div><div class="footer-bottom"><span>© 2026 Profitpin LLC. StockStart.</span><span>ServiceTitan is a trademark of its respective owner. StockStart is independent software and is not affiliated with, endorsed by, or certified by ServiceTitan. It prepares reviewed data; it does not write to your ServiceTitan account.</span></div></footer>
+<script src="/lead-source.js" defer></script><div id="ppg-trial-bar" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:760px;margin:0 auto;background:#173f2c;color:#fff;border-radius:12px;padding:14px 44px 14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.25);font:15px/1.45 system-ui,sans-serif">
+<button type="button" aria-label="Close" onclick="this.parentNode.hidden=true;try{sessionStorage.setItem('ppgbar','x')}catch(e){}" style="position:absolute;top:6px;right:8px;background:none;border:0;color:#fff;font-size:22px;cursor:pointer">&times;</button>
+<strong>See which supplier costs changed against your pricebook export.</strong> No card needed.
+<span style="display:inline-flex;flex-wrap:wrap;gap:10px;margin-top:8px;align-items:center"><a href="https://app.getstockstart.com/signup?utm_source=tool&utm_medium=bar" style="background:#fff;color:#173f2c;padding:8px 14px;border-radius:8px;font-weight:700;text-decoration:none">Start the free 30-day trial</a>
+<a href="https://apps.microsoft.com/detail/9PK7HXBCMQW8?mode=direct&cid=ss-tool-bar" style="color:#fff">or get StockStart from the Microsoft Store</a></span></div>
+<script>(function(){var b=document.getElementById('ppg-trial-bar');if(!b)return;var done=false;function used(){try{var k='pp_used_'+location.pathname;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');if(/^(localhost|127\.)/.test(location.hostname))return;var u='',c='';try{var L=JSON.parse(localStorage.getItem('profitpin_lead')||'null')||{};u=L.utm_source||'';c=/^e-[a-z0-9-]{3,60}$/.test(L.ref||'')?L.ref:''}catch(e){}var p='/tool-used'+location.pathname.replace(/\.html$/,''),h=function(x){return 'https://license.getsaleledger.com/growth/hit?'+new URLSearchParams({s:location.hostname,p:x,f:'0',r:'',u:u,t:String(Date.now())})};new Image().src=h(p);if(c)new Image().src=h('/@co/'+c+p)}catch(e){}}document.addEventListener('ppg-tool-result',used);function show(){if(done)return;done=true;try{if(sessionStorage.getItem('ppgbar'))return}catch(e){}setTimeout(function(){b.hidden=false},2500)}var m=document.querySelector('main')||document.body;var n=0;m.addEventListener('change',function(){if(++n>=4)show()});m.addEventListener('click',function(e){if(e.target.closest('button'))show()});})();</script>
+</body>
+</html>
