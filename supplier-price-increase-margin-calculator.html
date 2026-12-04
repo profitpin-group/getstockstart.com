@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="./styles.css">
+<title>Supplier Price Increase Calculator: Margin You Lose | StockStart</title>
+<meta name="description" content="Free supplier price increase calculator for HVAC, plumbing and electrical material: see the cost increase, the margin and profit you lose per month and per year when the pricebook isn't updated, and the price that hits your target margin.">
+<link rel="canonical" href="https://getstockstart.com/supplier-price-increase-margin-calculator.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="StockStart"><meta property="og:title" content="Supplier Price Increase Calculator: Margin You Lose | StockStart"><meta property="og:description" content="Free supplier price increase calculator for HVAC, plumbing and electrical material: see the cost increase, the margin and profit you lose per month and per year when the pricebook isn't updated, and the price that hits your target margin."><meta property="og:url" content="https://getstockstart.com/supplier-price-increase-margin-calculator.html">
+<style>
+  .g{max-width:860px;margin:0 auto;padding:40px 20px 80px;line-height:1.6}
+  .g h1{font-size:38px;line-height:1.1;margin:8px 0 14px}.g h2{font-size:24px;margin:40px 0 10px}.g h3{font-size:18px;margin:26px 0 6px}
+  .g p,.g li{max-width:720px}.g ul,.g ol{padding-left:22px}.g li{margin-bottom:7px}
+  .g .lede{font-size:18px;opacity:.85;max-width:720px}
+  .g table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 6px;background:rgba(255,255,255,.55)}
+  .g th,.g td{text-align:left;padding:9px 11px;border-bottom:1px solid rgba(0,0,0,.15);vertical-align:top}.g th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.75;font-weight:600}
+  .g .note{border-left:3px solid currentColor;padding:10px 14px;margin:14px 0;max-width:720px;background:rgba(0,0,0,.04);font-size:15px}
+  .g .formula{font-family:ui-monospace,Consolas,monospace;font-size:15px;background:rgba(0,0,0,.04);padding:10px 14px;border-radius:6px;max-width:720px;overflow-x:auto}
+  .g .cta{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:24px 26px;margin-top:36px;background:rgba(255,255,255,.6)}
+  .g .cta h2{margin-top:0}.g .cta .btn{display:inline-block;padding:11px 20px;border-radius:6px;background:#173e32;color:#fff !important;text-decoration:none;font-weight:600;margin-top:8px}
+  @media print{header,footer,.g .cta{display:none}.g{padding:0}}
+</style>
+<style>
+  .tool{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:20px 22px;margin:18px 0;background:rgba(255,255,255,.6)}
+  .tool h2{margin-top:0}
+  .tool label{display:block;font-size:14px;font-weight:600;margin:0 0 4px}
+  .tool input,.tool select{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(0,0,0,.3);border-radius:6px;font:inherit;background:#fff}
+  .tool .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+  .tool small{display:block;font-size:13px;opacity:.75;margin-top:3px}
+  .tool button{margin-top:14px;padding:11px 20px;border:0;border-radius:6px;background:#173e32;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+  .tool button.plain{background:transparent;color:inherit;border:1px solid rgba(0,0,0,.3);margin-right:8px}
+  .tool td input{min-width:84px;padding:7px 8px}
+  .tool td button{margin-top:0;padding:6px 10px}
+  .result{margin-top:16px}.result table{margin-top:6px}
+  .ok{color:#1d5c3f;font-weight:600}.bad{color:#7a2626;font-weight:600}.warn{color:#7a5310;font-weight:600}
+  .scroll{overflow-x:auto}
+  .hide{display:none}
+  @media print{.tool button{display:none}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Supplier price increase margin calculator", "url": "https://getstockstart.com/supplier-price-increase-margin-calculator.html", "description": "Free supplier price increase calculator for HVAC, plumbing and electrical material: see the cost increase, the margin and profit you lose per month and per year when the pricebook isn't updated, and the price that hits your target margin.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Profitpin LLC"}}</script>
+<link rel="apple-touch-icon" href="/icon-512.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much should I raise my price when a supplier raises my cost?", "acceptedAnswer": {"@type": "Answer", "text": "To keep the same margin, raise the price by the same percentage as the cost. If cost goes from $40 to $46 (15%), an $80 price must go to $92 to keep its 50% margin. Adding only the $6 increase ($86) keeps the dollar profit at $40 but lowers the margin to 46.51%."}}, {"@type": "Question", "name": "Why is the profit lost per unit exactly the cost increase?", "acceptedAnswer": {"@type": "Answer", "text": "If the sell price does not change, every unit earns the same revenue and costs more, so gross profit per unit drops by exactly the cost difference. Multiply it by the units you use in a month to get the monthly loss, and by 12 for a year at the same usage."}}, {"@type": "Question", "name": "I price with a markup, not a margin. Can I still use this?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Choose markup in the calculator and enter the markup you apply to the old cost. The current sell price is old cost × (1 + markup). The results then show the margin that price gave at the old cost and what it gives at the new cost."}}, {"@type": "Question", "name": "What if the supplier cost went down?", "acceptedAnswer": {"@type": "Answer", "text": "The calculator shows a negative cost change and a profit gained instead of lost, because the same price now carries more margin. Whether to pass a lower cost on to customers is your decision."}}, {"@type": "Question", "name": "Does StockStart change my ServiceTitan prices?", "acceptedAnswer": {"@type": "Answer", "text": "No. StockStart reads your supplier invoices against your exported pricebook and shows which material costs changed, old cost next to new, for you to review. You decide what to import. It does not write to your ServiceTitan account."}}, {"@type": "Question", "name": "Does this include labor, overhead or tax?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is the gross margin on the material only, per unit, before tax, labor and overhead. To price a whole task with labor and a trip charge, use a flat rate pricing calculator."}}]}</script>
+</head>
+<body><div id="ppg-home-strip" style="background:#173f2c;color:#fff;font:600 15px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;padding:10px 16px;text-align:center;display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;align-items:center"><span>Free 30-day trial. No card, no automatic charge.</span><a href="https://app.getstockstart.com/signup?utm_source=home&utm_medium=strip" style="background:#fff;color:#173f2c;padding:7px 14px;border-radius:6px;text-decoration:none;font-weight:700">Start free trial</a><a href="https://apps.microsoft.com/detail/9PK7HXBCMQW8?mode=direct&amp;cid=ss-strip-supplier-price-increase-margin" style="color:#fff;text-decoration:underline;text-underline-offset:3px">or get it from the Microsoft Store</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header wrap"><a class="brand" href="./" aria-label="StockStart home"><img src="./mark.svg" width="38" height="38" alt=""><span>StockStart<small>BY PROFITPIN</small></span></a><nav aria-label="Main navigation"><a href="./#product">The product</a><a href="./#how-it-works">How it works</a><a href="./#pricing">Pricing</a><a href="./#questions">Questions</a></nav><a class="button small dark" href="https://app.getstockstart.com/signup">Start free trial <span aria-hidden="true">↗</span></a></header>
+<main class="g" id="main">
+  <p class="eyebrow"><span class="dot"></span> STOCKSTART · FREE TOOL</p>
+  <h1>Supplier price increase calculator: the margin you lose when the pricebook doesn't move.</h1>
+  <p class="lede">Enter the old and new cost of a part, what you sell it for and how many you use. See the cost increase, your margin before and after, the profit lost per month and per year if the price stays the same, and the sell price that hits your target margin. It runs in your browser. Nothing is uploaded and there is no sign-up.</p>
+
+  <div class="tool" id="calc1">
+    <h2>One part</h2>
+    <div class="grid">
+      <div><label for="oldc">Old cost per unit ($)</label><input id="oldc" value="40" inputmode="decimal"></div>
+      <div><label for="newc">New cost per unit ($)</label><input id="newc" value="46" inputmode="decimal"></div>
+      <div><label for="pmode">I know my</label><select id="pmode"><option value="price">Current sell price</option><option value="markup">Current markup % (on old cost)</option></select></div>
+      <div><label for="pval" id="pvalLabel">Current sell price ($)</label><input id="pval" value="80" inputmode="decimal"></div>
+      <div><label for="umode">Usage</label><select id="umode"><option value="units">Units per month</option><option value="jobs">Jobs per month × units per job</option></select></div>
+      <div id="unitsBox"><label for="units">Units used per month</label><input id="units" value="25" inputmode="decimal"></div>
+      <div id="jobsBox" class="hide"><label for="jobs">Jobs per month</label><input id="jobs" value="10" inputmode="decimal"></div>
+      <div id="perJobBox" class="hide"><label for="perjob">Units per job</label><input id="perjob" value="2.5" inputmode="decimal"></div>
+      <div><label for="target">Target margin %</label><input id="target" value="50" inputmode="decimal"><small>Margin must be below 100%.</small></div>
+    </div>
+    <button type="button" id="run1">Calculate</button>
+    <div class="result" id="out1" aria-live="polite"></div>
+  </div>
+
+  <div class="tool" id="calc2">
+    <h2>Several parts</h2>
+    <p style="margin-top:0">Add a row for each part whose cost changed. The target margin from above is used for the new price column.</p>
+    <div class="scroll"><table id="rows"><thead><tr><th>Part</th><th>Old cost ($)</th><th>New cost ($)</th><th>Sell price ($)</th><th>Units / month</th><th></th></tr></thead><tbody></tbody></table></div>
+    <button type="button" class="plain" id="addRow">Add a row</button><button type="button" id="run2">Calculate totals</button>
+    <div class="result" id="out2" aria-live="polite"></div>
+  </div>
+  <div class="note">This does the arithmetic on the numbers you enter: material gross margin per unit, before tax, labor and overhead. A year is 12 months at the same usage. Results are rounded to the cent and to two decimal places of a percent. It is not accounting advice.</div>
+
+  <h2>How a supplier increase eats margin</h2>
+  <p>Your sell price was set against a cost. When the supplier raises that cost and the pricebook still holds the old one, every quote and invoice keeps using the old price. Revenue per unit stays the same, cost per unit goes up, and the whole increase comes out of your gross profit. Nobody decided to accept a lower margin; it just happened.</p>
+  <p class="formula">cost change % = (new cost − old cost) / old cost<br>margin = (price − cost) / price<br>markup = (price − cost) / cost<br>price from markup = old cost × (1 + markup)<br>profit lost per unit = new cost − old cost (price unchanged)<br>profit lost per month = profit lost per unit × units per month<br>profit lost per year = profit lost per month × 12<br>price for target margin = new cost / (1 − target margin)<br>price that keeps the old margin = price × new cost / old cost</p>
+
+  <h3>Worked example (made-up numbers)</h3>
+  <p>Say a fitting cost $40.00 and sells for $80.00, and the shop uses 25 a month. The supplier raises it to $46.00.</p>
+  <ul>
+    <li>Cost change: ($46.00 − $40.00) / $40.00 = 15%.</li>
+    <li>Margin at the old cost: ($80.00 − $40.00) / $80.00 = 50%, or $40.00 per unit.</li>
+    <li>Margin at the new cost, same price: ($80.00 − $46.00) / $80.00 = 42.5%, or $34.00 per unit.</li>
+    <li>Profit lost: $6.00 per unit × 25 = $150.00 a month, or $1,800.00 a year.</li>
+    <li>Price for a 50% target margin: $46.00 / (1 − 0.50) = $92.00, which is the old $80.00 raised by the same 15%.</li>
+  </ul>
+  <p>One part losing $150.00 a month is easy to miss. The same thing across dozens of parts from several supply houses adds up, which is what the several-parts table is for.</p>
+
+  <h2>Finding the costs that changed</h2>
+  <p>The calculator needs you to know the new cost. In practice the change shows up as one line on a supplier invoice, and the pricebook keeps the old number until someone compares the two. To check invoice lines against your current pricebook costs, including box-versus-each errors, use the <a href="https://getstockstart.com/pricebook-unit-cost-checker.html">free pricebook unit-cost checker</a>. To convert between markup and margin or get a sell price from either, use the <a href="https://getstockstart.com/hvac-markup-margin-calculator.html">markup vs margin calculator</a>.</p>
+
+  <h2>Questions</h2>
+  <h3>How much should I raise my price when a supplier raises my cost?</h3>
+  <p>To keep the same margin, raise the price by the same percentage as the cost. If cost goes from $40 to $46 (15%), an $80 price must go to $92 to keep its 50% margin. Adding only the $6 increase ($86) keeps the dollar profit at $40 but lowers the margin to 46.51%.</p>
+  <h3>Why is the profit lost per unit exactly the cost increase?</h3>
+  <p>If the sell price does not change, every unit earns the same revenue and costs more, so gross profit per unit drops by exactly the cost difference. Multiply it by the units you use in a month to get the monthly loss, and by 12 for a year at the same usage.</p>
+  <h3>I price with a markup, not a margin. Can I still use this?</h3>
+  <p>Yes. Choose markup in the calculator and enter the markup you apply to the old cost. The current sell price is old cost × (1 + markup). The results then show the margin that price gave at the old cost and what it gives at the new cost.</p>
+  <h3>What if the supplier cost went down?</h3>
+  <p>The calculator shows a negative cost change and a profit gained instead of lost, because the same price now carries more margin. Whether to pass a lower cost on to customers is your decision.</p>
+  <h3>Does StockStart change my ServiceTitan prices?</h3>
+  <p>No. StockStart reads your supplier invoices against your exported pricebook and shows which material costs changed, old cost next to new, for you to review. You decide what to import. It does not write to your ServiceTitan account.</p>
+  <h3>Does this include labor, overhead or tax?</h3>
+  <p>No. It is the gross margin on the material only, per unit, before tax, labor and overhead. To price a whole task with labor and a trip charge, use the <a href="flat-rate-pricing-calculator.html">flat rate pricing calculator</a>.</p>
+
+  <div class="cta">
+    <p class="eyebrow"><span class="dot"></span> FROM THE INVOICE ITSELF</p>
+    <h2>Find the costs that changed before your margin does.</h2>
+    <p>StockStart reads your supplier invoices against your exported pricebook and shows which material costs changed, old cost next to new, for you to review and import yourself. $129.00/month, 30-day trial, no card required.</p>
+    <a class="btn" href="https://app.getstockstart.com/signup?utm_source=price-increase-calculator&utm_medium=cta">Start your free trial ↗</a>
+  </div>
+<aside class="ms-store-cta" style="margin:40px 0 8px;padding:20px 22px;border:1px solid rgba(127,127,127,.35);border-radius:10px;display:flex;flex-wrap:wrap;gap:16px;align-items:center"><a href="https://apps.microsoft.com/detail/9PK7HXBCMQW8?mode=direct&cid=ss-supplier-price-increase-margin-calculator" rel="noopener"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="180" alt="Get StockStart from the Microsoft Store"></a><p style="margin:0;flex:1 1 260px">StockStart is in the Microsoft Store. Microsoft checks and signs Store apps, so Windows installs it without an unknown-publisher warning.</p></aside></main>
+<script>
+/* calc-core: pure math, no DOM */
+function parseNum(v){var s=String(v==null?'':v).replace(/[\s$,%]/g,'');if(s===''||!/^-?\d*\.?\d+$/.test(s))return null;return Number(s)}
+function money(v){var neg=v<0&&Math.round(Math.abs(v)*100)!==0;return (neg?'−':'')+'$'+(Math.round(Math.abs(v)*100)/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function pct(v){var r=Math.round(v*100)/100;if(r===0)r=0;return r.toLocaleString('en-US',{maximumFractionDigits:2})+'%'}
+function priceFromMarkup(oldCost,markupPct){return oldCost*(1+markupPct/100)}
+function analyze(oldCost,newCost,price,units,targetPct){
+  var lostUnit=newCost-oldCost,lostMonth=lostUnit*units;
+  return {
+    costChangePct:(newCost-oldCost)/oldCost*100,
+    oldProfit:price-oldCost,newProfit:price-newCost,
+    oldMargin:(price-oldCost)/price*100,newMargin:(price-newCost)/price*100,
+    lostPerUnit:lostUnit,lostPerMonth:lostMonth,lostPerYear:lostMonth*12,
+    targetPrice:newCost/(1-targetPct/100),
+    keepPrice:price*newCost/oldCost
+  };
+}
+function totals(rows,targetPct){
+  var rev=0,oldC=0,newC=0,lost=0,out=[];
+  for(var i=0;i<rows.length;i++){var r=rows[i],a=analyze(r.oldCost,r.newCost,r.price,r.units,targetPct);out.push(a);rev+=r.price*r.units;oldC+=r.oldCost*r.units;newC+=r.newCost*r.units;lost+=a.lostPerMonth}
+  return {rows:out,revenueMonth:rev,oldProfitMonth:rev-oldC,newProfitMonth:rev-newC,oldMargin:rev>0?(rev-oldC)/rev*100:null,newMargin:rev>0?(rev-newC)/rev*100:null,lostPerMonth:lost,lostPerYear:lost*12};
+}
+/* end calc-core */
+function used(){try{document.dispatchEvent(new Event('ppg-tool-result'))}catch(e){}}
+function row(k,v){return '<tr><td>'+k+'</td><td><b>'+v+'</b></td></tr>'}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function val(id){return parseNum(document.getElementById(id).value)}
+function lostLabel(v,what){return (v<0?'Profit gained ':'Profit lost ')+what}
+document.getElementById('pmode').addEventListener('change',function(){var m=this.value==='markup';document.getElementById('pvalLabel').textContent=m?'Current markup on old cost (%)':'Current sell price ($)';document.getElementById('pval').value=m?'100':'80'});
+document.getElementById('umode').addEventListener('change',function(){var j=this.value==='jobs';document.getElementById('unitsBox').classList.toggle('hide',j);document.getElementById('jobsBox').classList.toggle('hide',!j);document.getElementById('perJobBox').classList.toggle('hide',!j)});
+document.getElementById('run1').addEventListener('click',function(){
+  var out=document.getElementById('out1'),o=val('oldc'),n=val('newc'),pv=val('pval'),t=val('target'),pm=document.getElementById('pmode').value,um=document.getElementById('umode').value,u;
+  if(o===null||n===null||o<=0||n<=0){out.innerHTML='<p class="bad">Enter an old cost and a new cost, each above 0.</p>';return}
+  if(pv===null||(pm==='price'&&pv<=0)||(pm==='markup'&&pv<0)){out.innerHTML='<p class="bad">'+(pm==='price'?'Enter a sell price above 0.':'Enter a markup of 0% or more.')+'</p>';return}
+  if(um==='jobs'){var j=val('jobs'),pj=val('perjob');if(j===null||pj===null||j<0||pj<0){out.innerHTML='<p class="bad">Enter jobs per month and units per job, each 0 or more.</p>';return}u=j*pj}
+  else{u=val('units');if(u===null||u<0){out.innerHTML='<p class="bad">Enter units per month, 0 or more.</p>';return}}
+  if(t===null||t<0||t>=100){out.innerHTML='<p class="bad">Enter a target margin of 0% or more and below 100%.</p>';return}
+  var price=pm==='markup'?priceFromMarkup(o,pv):pv,a=analyze(o,n,price,u,t);
+  var h='<div class="scroll"><table><tbody>';
+  if(pm==='markup')h+=row('Current sell price (old cost × (1 + markup))',money(price));
+  h+=row('Cost change',pct(a.costChangePct)+' ('+money(n-o)+' per unit)');
+  h+=row('Gross margin at the old cost',pct(a.oldMargin)+' ('+money(a.oldProfit)+' per unit)');
+  h+=row('Gross margin at the new cost, same price','<span class="'+(a.newMargin<a.oldMargin?'warn':'ok')+'">'+pct(a.newMargin)+'</span> ('+money(a.newProfit)+' per unit)');
+  h+=row(lostLabel(a.lostPerMonth,'per month')+' ('+(Math.round(u*100)/100).toLocaleString('en-US')+' units)',money(Math.abs(a.lostPerMonth)));
+  h+=row(lostLabel(a.lostPerYear,'per year'),money(Math.abs(a.lostPerYear)));
+  h+=row('Sell price for a '+pct(t)+' margin',money(a.targetPrice));
+  h+=row('Price that keeps the old '+pct(a.oldMargin)+' margin',money(a.keepPrice));
+  h+='</tbody></table></div>';
+  h+='<p class="formula">('+money(n)+' − '+money(o)+') / '+money(o)+' = '+pct(a.costChangePct)+'<br>('+money(price)+' − '+money(n)+') / '+money(price)+' = '+pct(a.newMargin)+'<br>'+money(n-o)+' × '+(Math.round(u*100)/100).toLocaleString('en-US')+' = '+money(a.lostPerMonth)+' a month × 12 = '+money(a.lostPerYear)+'<br>'+money(n)+' / (1 − '+(t/100).toFixed(4).replace(/0+$/,'').replace(/\.$/,'')+') = '+money(a.targetPrice)+'</p>';
+  if(a.newMargin<0)h+='<p class="bad">At this price you now lose money on every unit.</p>';
+  out.innerHTML=h;
+  used();
+});
+var tbody=document.querySelector('#rows tbody');
+function addRow(p){var tr=document.createElement('tr');p=p||{};tr.innerHTML='<td><input aria-label="Part" value="'+esc(p.name||'')+'"></td><td><input aria-label="Old cost" inputmode="decimal" value="'+esc(p.o||'')+'"></td><td><input aria-label="New cost" inputmode="decimal" value="'+esc(p.n||'')+'"></td><td><input aria-label="Sell price" inputmode="decimal" value="'+esc(p.p||'')+'"></td><td><input aria-label="Units per month" inputmode="decimal" value="'+esc(p.u||'')+'"></td><td><button type="button" class="plain" aria-label="Remove row">×</button></td>';tr.querySelector('button').addEventListener('click',function(){tr.remove()});tbody.appendChild(tr)}
+addRow({name:'Part A',o:'40',n:'46',p:'80',u:'25'});addRow({name:'Part B',o:'12.50',n:'13.75',p:'30',u:'60'});addRow();
+document.getElementById('addRow').addEventListener('click',function(){addRow()});
+document.getElementById('run2').addEventListener('click',function(){
+  var out=document.getElementById('out2'),t=val('target'),rows=[],names=[],trs=tbody.querySelectorAll('tr');
+  if(t===null||t<0||t>=100){out.innerHTML='<p class="bad">Enter a target margin of 0% or more and below 100% in the one-part calculator above.</p>';return}
+  for(var i=0;i<trs.length;i++){var ins=trs[i].querySelectorAll('input'),nm=ins[0].value.trim(),o=parseNum(ins[1].value),n=parseNum(ins[2].value),p=parseNum(ins[3].value),u=parseNum(ins[4].value);
+    if(!nm&&ins[1].value.trim()===''&&ins[2].value.trim()===''&&ins[3].value.trim()===''&&ins[4].value.trim()==='')continue;
+    if(o===null||n===null||p===null||u===null||o<=0||n<=0||p<=0||u<0){out.innerHTML='<p class="bad">Row '+(i+1)+': enter an old cost, new cost and sell price above 0, and units of 0 or more.</p>';return}
+    rows.push({oldCost:o,newCost:n,price:p,units:u});names.push(nm||('Row '+(i+1)))}
+  if(!rows.length){out.innerHTML='<p class="bad">Fill in at least one row.</p>';return}
+  var T=totals(rows,t),h='<div class="scroll"><table><thead><tr><th>Part</th><th>Cost change</th><th>Margin old → new</th><th>Profit lost / month</th><th>Price for '+pct(t)+'</th></tr></thead><tbody>';
+  for(var k=0;k<T.rows.length;k++){var a=T.rows[k];h+='<tr><td>'+esc(names[k])+'</td><td>'+pct(a.costChangePct)+'</td><td>'+pct(a.oldMargin)+' → <span class="'+(a.newMargin<a.oldMargin?'warn':'ok')+'">'+pct(a.newMargin)+'</span></td><td>'+money(a.lostPerMonth)+'</td><td>'+money(a.targetPrice)+'</td></tr>'}
+  h+='</tbody></table></div><div class="scroll"><table><tbody>';
+  h+=row('Material revenue per month (unchanged)',money(T.revenueMonth));
+  h+=row('Gross profit per month, old costs',money(T.oldProfitMonth)+(T.oldMargin!==null?' ('+pct(T.oldMargin)+')':''));
+  h+=row('Gross profit per month, new costs',money(T.newProfitMonth)+(T.newMargin!==null?' ('+pct(T.newMargin)+')':''));
+  h+=row(lostLabel(T.lostPerMonth,'per month, all rows'),money(Math.abs(T.lostPerMonth)));
+  h+=row(lostLabel(T.lostPerYear,'per year, all rows'),money(Math.abs(T.lostPerYear)));
+  h+='</tbody></table></div><p><small>A negative profit lost means the cost went down and profit went up. Total margins are weighted by revenue.</small></p>';
+  out.innerHTML=h;
+  used();
+});
+</script>
+<footer class="wrap"><div class="footer-top"><a class="brand" href="./"><img src="./mark.svg" width="32" height="32" alt=""><span>StockStart<small>BY PROFITPIN</small></span></a><p>Practical software. A clearer way forward.</p><div class="legal-links"><a href="./terms.html">Terms</a><a href="./privacy.html">Privacy</a><a href="./refunds.html">Refunds &amp; cancellation</a><a href="./licenses.html">Third-party notices</a><a href="mailto:support@getstockstart.com">Contact</a></div></div><div class="footer-bottom"><span>© 2026 Profitpin LLC. StockStart.</span><span>ServiceTitan is a trademark of its respective owner. StockStart is independent software and is not affiliated with, endorsed by, or certified by ServiceTitan. It prepares reviewed data; it does not write to your ServiceTitan account.</span></div></footer>
+<script src="/lead-source.js" defer></script><div id="ppg-trial-bar" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:760px;margin:0 auto;background:#173f2c;color:#fff;border-radius:12px;padding:14px 44px 14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.25);font:15px/1.45 system-ui,sans-serif">
+<button type="button" aria-label="Close" onclick="this.parentNode.hidden=true;try{sessionStorage.setItem('ppgbar','x')}catch(e){}" style="position:absolute;top:6px;right:8px;background:none;border:0;color:#fff;font-size:22px;cursor:pointer">&times;</button>
+<strong>See which supplier costs changed against your pricebook export.</strong> No card needed.
+<span style="display:inline-flex;flex-wrap:wrap;gap:10px;margin-top:8px;align-items:center"><a href="https://app.getstockstart.com/signup?utm_source=tool&utm_medium=bar" style="background:#fff;color:#173f2c;padding:8px 14px;border-radius:8px;font-weight:700;text-decoration:none">Start the free 30-day trial</a>
+<a href="https://apps.microsoft.com/detail/9PK7HXBCMQW8?mode=direct&cid=ss-tool-bar" style="color:#fff">or get StockStart from the Microsoft Store</a></span></div>
+<script>(function(){var b=document.getElementById('ppg-trial-bar');if(!b)return;var done=false;function used(){try{var k='pp_used_'+location.pathname;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');if(/^(localhost|127\.)/.test(location.hostname))return;var u='',c='';try{var L=JSON.parse(localStorage.getItem('profitpin_lead')||'null')||{};u=L.utm_source||'';c=/^e-[a-z0-9-]{3,60}$/.test(L.ref||'')?L.ref:''}catch(e){}var p='/tool-used'+location.pathname.replace(/\.html$/,''),h=function(x){return 'https://license.getsaleledger.com/growth/hit?'+new URLSearchParams({s:location.hostname,p:x,f:'0',r:'',u:u,t:String(Date.now())})};new Image().src=h(p);if(c)new Image().src=h('/@co/'+c+p)}catch(e){}}document.addEventListener('ppg-tool-result',used);function show(){if(done)return;done=true;try{if(sessionStorage.getItem('ppgbar'))return}catch(e){}setTimeout(function(){b.hidden=false},2500)}var m=document.querySelector('main')||document.body;var n=0;m.addEventListener('change',function(){if(++n>=4)show()});m.addEventListener('click',function(e){if(e.target.closest('button'))show()});})();</script>
+</body>
+</html>

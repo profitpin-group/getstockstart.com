@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="./styles.css">
+<title>Service Call Fee Calculator: Trip Charge for HVAC, Plumbing &amp; Electrical</title>
+<meta name="description" content="Free service call and trip charge calculator for HVAC, plumbing and electrical shops: the true cost of one call (labor, vehicle, overhead share), the break-even fee and the fee at your target margin. Nothing is uploaded.">
+<link rel="canonical" href="https://getstockstart.com/service-call-fee-calculator.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="StockStart"><meta property="og:title" content="Service Call Fee Calculator: Trip Charge for HVAC, Plumbing &amp; Electrical"><meta property="og:description" content="Free service call and trip charge calculator for HVAC, plumbing and electrical shops: the true cost of one call (labor, vehicle, overhead share), the break-even fee and the fee at your target margin. Nothing is uploaded."><meta property="og:url" content="https://getstockstart.com/service-call-fee-calculator.html">
+<style>
+  .g{max-width:860px;margin:0 auto;padding:40px 20px 80px;line-height:1.6}
+  .g h1{font-size:38px;line-height:1.1;margin:8px 0 14px}.g h2{font-size:24px;margin:40px 0 10px}.g h3{font-size:18px;margin:26px 0 6px}
+  .g p,.g li{max-width:720px}.g ul,.g ol{padding-left:22px}.g li{margin-bottom:7px}
+  .g .lede{font-size:18px;opacity:.85;max-width:720px}
+  .g table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 6px;background:rgba(255,255,255,.55)}
+  .g th,.g td{text-align:left;padding:9px 11px;border-bottom:1px solid rgba(0,0,0,.15);vertical-align:top}.g th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.75;font-weight:600}
+  .g .note{border-left:3px solid currentColor;padding:10px 14px;margin:14px 0;max-width:720px;background:rgba(0,0,0,.04);font-size:15px}
+  .g .formula{font-family:ui-monospace,Consolas,monospace;font-size:15px;background:rgba(0,0,0,.04);padding:10px 14px;border-radius:6px;max-width:720px;overflow-x:auto}
+  .g .cta{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:24px 26px;margin-top:36px;background:rgba(255,255,255,.6)}
+  .g .cta h2{margin-top:0}.g .cta .btn{display:inline-block;padding:11px 20px;border-radius:6px;background:#173e32;color:#fff !important;text-decoration:none;font-weight:600;margin-top:8px}
+  @media print{header,footer,.g .cta{display:none}.g{padding:0}}
+  @media (max-width:560px){.g h1{font-size:30px}}
+</style>
+<style>
+  .tool{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:20px 22px;margin:18px 0;background:rgba(255,255,255,.6)}
+  .tool h2{margin-top:0}.tool h3{margin:20px 0 8px}
+  .tool label{display:block;font-size:14px;font-weight:600;margin:0 0 4px}
+  .tool input,.tool select{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(0,0,0,.3);border-radius:6px;font:inherit;background:#fff}
+  .tool .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+  .tool small{display:block;font-size:13px;opacity:.75;margin-top:3px}
+  .tool button{margin-top:14px;padding:11px 20px;border:0;border-radius:6px;background:#173e32;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+  .result{margin-top:16px}.result table{margin-top:6px}
+  .ok{color:#1d5c3f;font-weight:600}.bad{color:#7a2626;font-weight:600}.warn{color:#7a5310;font-weight:600}
+  .scroll{overflow-x:auto}
+  @media print{.tool button{display:none}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Service call fee and trip charge calculator", "url": "https://getstockstart.com/service-call-fee-calculator.html", "description": "Free service call and trip charge calculator for HVAC, plumbing and electrical shops: the true cost of one call (labor, vehicle, overhead share), the break-even fee and the fee at your target margin. Nothing is uploaded.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Profitpin LLC"}}</script>
+<link rel="apple-touch-icon" href="/icon-512.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate a service call fee?", "acceptedAnswer": {"@type": "Answer", "text": "Add up what one call costs you: the technician's loaded hourly cost times the hours spent driving and diagnosing, the vehicle cost for the trip, and a share of monthly overhead (monthly overhead divided by service calls per month). That total is the break-even fee. To earn a target margin, divide the cost by (1 minus the margin)."}}, {"@type": "Question", "name": "Why divide by (1 minus the margin) instead of adding the margin to the cost?", "acceptedAnswer": {"@type": "Answer", "text": "Margin is a share of the price, not of the cost. Adding 20% to a $151.50 cost gives $181.80, and $30.30 of profit on $181.80 is only about 16.67%. Dividing $151.50 by 0.80 gives $189.38, and $37.88 of profit on $189.38 is 20%."}}, {"@type": "Question", "name": "Should the service call fee be credited toward the repair?", "acceptedAnswer": {"@type": "Answer", "text": "That is a business choice. If you credit it, the cost of the call has to be recovered in the repair price instead, so check that your repair prices carry it. If you do not credit it, say so clearly before the visit so the customer is not surprised."}}, {"@type": "Question", "name": "Can I count overhead in both the labor rate and the service call fee?", "acceptedAnswer": {"@type": "Answer", "text": "Only if you split it. If your hourly labor rate already recovers all overhead, spreading the full monthly overhead over service calls as well counts it twice. Either enter only the part of overhead the call fee should carry, or enter 0 if your other prices already cover it."}}, {"@type": "Question", "name": "Does this calculator include parts or materials?", "acceptedAnswer": {"@type": "Answer", "text": "No. It prices the visit itself: the drive, the diagnosis and the overhead share. Parts and the repair labor are priced separately, for example with a flat rate task price."}}]}</script>
+</head>
+<body><div id="ppg-home-strip" style="background:#173f2c;color:#fff;font:600 15px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;padding:10px 16px;text-align:center;display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;align-items:center"><span>Free 30-day trial. No card, no automatic charge.</span><a href="https://app.getstockstart.com/signup?utm_source=home&utm_medium=strip" style="background:#fff;color:#173f2c;padding:7px 14px;border-radius:6px;text-decoration:none;font-weight:700">Start free trial</a><a href="https://apps.microsoft.com/detail/9PK7HXBCMQW8?mode=direct&amp;cid=ss-strip-service-call-fee-calculator" style="color:#fff;text-decoration:underline;text-underline-offset:3px">or get it from the Microsoft Store</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header wrap"><a class="brand" href="./" aria-label="StockStart home"><img src="./mark.svg" width="38" height="38" alt=""><span>StockStart<small>BY PROFITPIN</small></span></a><nav aria-label="Main navigation"><a href="./#product">The product</a><a href="./#how-it-works">How it works</a><a href="./#pricing">Pricing</a><a href="./#questions">Questions</a></nav><a class="button small dark" href="https://app.getstockstart.com/signup">Start free trial <span aria-hidden="true">↗</span></a></header>
+<main class="g" id="main">
+  <p class="eyebrow"><span class="dot"></span> STOCKSTART · FREE TOOL</p>
+  <h1>Service call fee &amp; trip charge calculator.</h1>
+  <p class="lede">Work out what one service call really costs your HVAC, plumbing or electrical shop: the technician's time driving and diagnosing, the vehicle, and a share of overhead. Then see the fee that only breaks even and the fee that earns the margin you are aiming for, with the math shown. It runs in your browser. Nothing is uploaded and there is no sign-up.</p>
+
+  <div class="tool" id="calc">
+    <h2>Work out your service call fee</h2>
+    <h3>Technician time</h3>
+    <div class="grid">
+      <div><label for="loaded">Technician loaded cost ($/hour)</label><input id="loaded" value="45" inputmode="decimal"><small>Wage plus burden: payroll taxes, insurance, benefits.</small></div>
+      <div><label for="drive">Average drive time per call (minutes)</label><input id="drive" value="40" inputmode="decimal"><small>Round trip, or to the next stop.</small></div>
+      <div><label for="diag">Average diagnostic time (minutes)</label><input id="diag" value="30" inputmode="decimal"></div>
+    </div>
+    <h3>Vehicle</h3>
+    <div class="grid">
+      <div><label for="vmode">Vehicle cost method</label><select id="vmode"><option value="mile">Cost per mile × round-trip miles</option><option value="hour">Flat cost per hour on the call</option></select></div>
+      <div id="vmileWrap"><label for="vmile">Vehicle cost per mile ($)</label><input id="vmile" value="0.80" inputmode="decimal"><small>Fuel, maintenance, tires, wear. Your own figure.</small></div>
+      <div id="vmilesWrap"><label for="vmiles">Average round-trip miles per call</label><input id="vmiles" value="30" inputmode="decimal"></div>
+      <div id="vhourWrap" hidden><label for="vhour">Vehicle cost per hour ($)</label><input id="vhour" value="18" inputmode="decimal"><small>Applied to drive time plus diagnostic time.</small></div>
+    </div>
+    <h3>Overhead and margin</h3>
+    <div class="grid">
+      <div><label for="ovh">Monthly overhead to spread over calls ($)</label><input id="ovh" value="30000" inputmode="decimal"><small>Enter 0 if your labor rate already recovers all overhead.</small></div>
+      <div><label for="calls">Service calls per month</label><input id="calls" value="400" inputmode="decimal"></div>
+      <div><label for="margin">Target profit margin (%)</label><input id="margin" value="20" inputmode="decimal"><small>As a percent of the fee. Must be below 100%.</small></div>
+    </div>
+    <button type="button" id="run">Calculate service call fee</button>
+    <div class="result" id="out" aria-live="polite"></div>
+  </div>
+  <div class="note">This does the arithmetic on the numbers you enter. Results are rounded to the cent. It is not accounting advice, and none of the starting values is a recommendation or a typical figure. If your overhead already includes truck payments, fuel or insurance, leave those out of the vehicle cost so they are not counted twice.</div>
+
+  <h2>How the service call fee is calculated</h2>
+  <p>A service call costs you before any repair is sold: the technician is paid to drive there and find the problem, the truck is running, and the call has to carry its share of the office, rent, software and everything else that keeps the shop open.</p>
+  <p class="formula">labor = loaded hourly cost × (drive minutes + diagnostic minutes) / 60<br>vehicle = cost per mile × round-trip miles<br>&nbsp;&nbsp;(or) vehicle = cost per hour × (drive minutes + diagnostic minutes) / 60<br>overhead share = monthly overhead / service calls per month<br>break-even fee = labor + vehicle + overhead share<br>fee at target margin = break-even fee / (1 − target margin)</p>
+  <p>Margin here is a share of the fee: at the target fee, (fee − cost) / fee equals your target. Dividing by (1 − margin) is not the same as adding the margin percent to the cost; adding it gives a smaller margin than you asked for.</p>
+
+  <h3>Worked example</h3>
+  <p>These numbers are made up for the example. They are not a suggestion and not a typical shop. A technician with a loaded cost of $45.00 an hour, 40 minutes of driving and 30 minutes of diagnosis per call, a vehicle cost of $0.80 a mile over a 30-mile round trip, $30,000 of monthly overhead spread over 400 service calls, and a 20% target margin.</p>
+  <div class="scroll"><table><tbody>
+    <tr><th>Step</th><th>Calculation</th><th>Result</th></tr>
+    <tr><td>Labor</td><td>$45.00 × (40 + 30) / 60</td><td>$52.50</td></tr>
+    <tr><td>Vehicle</td><td>$0.80 × 30 miles</td><td>$24.00</td></tr>
+    <tr><td>Overhead share</td><td>$30,000 / 400</td><td>$75.00</td></tr>
+    <tr><td>Break-even fee (true cost of the call)</td><td>$52.50 + $24.00 + $75.00</td><td>$151.50</td></tr>
+    <tr><td><b>Fee at 20% margin</b></td><td>$151.50 / 0.80</td><td><b>$189.38</b></td></tr>
+  </tbody></table></div>
+  <p>Check: $189.38 − $151.50 = $37.88 of profit, and $37.88 / $189.38 is 20.0%. Adding 20% to the cost instead ($151.50 × 1.20 = $181.80) would leave $30.30, about 16.67% of the fee. With the flat vehicle method at a made-up $18.00 an hour, the vehicle line would be $18.00 × 70 / 60 = $21.00 instead of $24.00.</p>
+
+  <h2>Trip charge, diagnostic fee and service call fee: what each one covers</h2>
+  <p>Shops use these names in different ways, so the plain meaning matters more than the label. Whatever you call it, tell the customer what the fee includes before the visit.</p>
+  <ul>
+    <li><b>Trip charge.</b> Covers getting to the customer: drive time and the vehicle. It says nothing about finding the problem.</li>
+    <li><b>Diagnostic fee.</b> Covers the time spent finding the problem and giving the customer an answer or a price. It may or may not include the drive.</li>
+    <li><b>Service call fee.</b> Usually used for the whole visit: getting there, diagnosing, and the call's share of overhead. This calculator prices that whole visit; to price only a trip charge, set diagnostic time to 0.</li>
+  </ul>
+
+  <h2>Credit it toward the repair, or not?</h2>
+  <p>This is a business choice, not a rule. Both ways can work if the numbers are set up for it.</p>
+  <ul>
+    <li><b>If you credit the fee toward the repair,</b> the cost of the call does not go away. It has to be recovered in the repair price, so check that your task prices carry it. Customers who decline the repair still pay the full fee, so that fee should cover the call on its own.</li>
+    <li><b>If you do not credit it,</b> the fee and the repair price are separate, and each has to cover its own cost. Say this clearly before the visit.</li>
+  </ul>
+
+  <h2>Related calculators</h2>
+  <p>Your loaded hourly cost and overhead come from the same numbers as your labor rate. Use the <a href="https://getstockstart.com/hvac-labor-rate-calculator.html">HVAC &amp; plumbing labor rate calculator</a> to work out the billable hourly rate, and the <a href="https://getstockstart.com/flat-rate-pricing-calculator.html">flat rate pricing calculator</a> to turn that rate, materials and any trip charge into task prices.</p>
+
+  <h2>Questions</h2>
+  <h3>How do I calculate a service call fee?</h3>
+  <p>Add up what one call costs you: the technician's loaded hourly cost times the hours spent driving and diagnosing, the vehicle cost for the trip, and a share of monthly overhead (monthly overhead divided by service calls per month). That total is the break-even fee. To earn a target margin, divide the cost by (1 minus the margin).</p>
+  <h3>Why divide by (1 minus the margin) instead of adding the margin to the cost?</h3>
+  <p>Margin is a share of the price, not of the cost. Adding 20% to a $151.50 cost gives $181.80, and $30.30 of profit on $181.80 is only about 16.67%. Dividing $151.50 by 0.80 gives $189.38, and $37.88 of profit on $189.38 is 20%.</p>
+  <h3>Should the service call fee be credited toward the repair?</h3>
+  <p>That is a business choice. If you credit it, the cost of the call has to be recovered in the repair price instead, so check that your repair prices carry it. If you do not credit it, say so clearly before the visit so the customer is not surprised.</p>
+  <h3>Can I count overhead in both the labor rate and the service call fee?</h3>
+  <p>Only if you split it. If your hourly labor rate already recovers all overhead, spreading the full monthly overhead over service calls as well counts it twice. Either enter only the part of overhead the call fee should carry, or enter 0 if your other prices already cover it.</p>
+  <h3>Does this calculator include parts or materials?</h3>
+  <p>No. It prices the visit itself: the drive, the diagnosis and the overhead share. Parts and the repair labor are priced separately, for example with a flat rate task price.</p>
+
+  <div class="cta">
+    <p class="eyebrow"><span class="dot"></span> FROM THE INVOICE ITSELF</p>
+    <h2>Keep the material side of your prices current too.</h2>
+    <p>StockStart reads your supplier invoices against your exported ServiceTitan pricebook and shows which material costs changed, old cost next to new, for you to review and import yourself. $129.00/month, 30-day trial, no card required. Not affiliated with ServiceTitan.</p>
+    <a class="btn" href="https://app.getstockstart.com/signup?utm_source=service-call-calculator&utm_medium=cta">Start your free trial ↗</a>
+  </div>
+</main>
+<script>
+function parseNum(v){var s=String(v==null?'':v).replace(/[\s$,%]/g,'');if(s===''||!/^-?\d*\.?\d+$/.test(s))return null;return Number(s)}
+function money(v){return '$'+(Math.round(v*100)/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function pct(v){return (Math.round(v*100)/100).toLocaleString('en-US',{maximumFractionDigits:2})+'%'}
+/* Pure math. i = {loaded, drive, diag, vmode:'mile'|'hour', vmile, vmiles, vhour, overhead, calls, margin}. Minutes and whole-number percents. */
+function serviceCallFee(i){
+  var hours=(i.drive+i.diag)/60;
+  var labor=i.loaded*hours;
+  var vehicle=i.vmode==='hour'?i.vhour*hours:i.vmile*i.vmiles;
+  var ovh=i.overhead/i.calls;
+  var cost=labor+vehicle+ovh;
+  return {hours:hours,labor:labor,vehicle:vehicle,overheadShare:ovh,cost:cost,breakEven:cost,target:cost/(1-i.margin/100)};
+}
+if(typeof module!=='undefined')module.exports={serviceCallFee:serviceCallFee,parseNum:parseNum,money:money};
+if(typeof document!=='undefined')(function(){
+  function $(id){return document.getElementById(id)}
+  function used(){try{document.dispatchEvent(new Event('ppg-tool-result'))}catch(e){}}
+  function row(k,c,v){return '<tr><td>'+k+'</td><td>'+c+'</td><td><b>'+v+'</b></td></tr>'}
+  function n2(v){return (Math.round(v*100)/100).toLocaleString('en-US',{maximumFractionDigits:2})}
+  function syncMode(){var h=$('vmode').value==='hour';$('vmileWrap').hidden=h;$('vmilesWrap').hidden=h;$('vhourWrap').hidden=!h}
+  $('vmode').addEventListener('change',syncMode);syncMode();
+  $('run').addEventListener('click',function(){
+    var out=$('out'),bad=function(m){out.innerHTML='<p class="bad">'+m+'</p>'};
+    var mode=$('vmode').value==='hour'?'hour':'mile';
+    var loaded=parseNum($('loaded').value),drive=parseNum($('drive').value),diag=parseNum($('diag').value),
+      vmile=parseNum($('vmile').value),vmiles=parseNum($('vmiles').value),vhour=parseNum($('vhour').value),
+      ovh=parseNum($('ovh').value),calls=parseNum($('calls').value),margin=parseNum($('margin').value);
+    if(loaded===null||loaded<0)return bad('Enter a technician loaded cost of 0 or more.');
+    if(drive===null||drive<0)return bad('Enter a drive time of 0 minutes or more.');
+    if(diag===null||diag<0)return bad('Enter a diagnostic time of 0 minutes or more.');
+    if(mode==='mile'){
+      if(vmile===null||vmile<0)return bad('Enter a vehicle cost per mile of 0 or more.');
+      if(vmiles===null||vmiles<0)return bad('Enter round-trip miles of 0 or more.');
+    }else if(vhour===null||vhour<0)return bad('Enter a vehicle cost per hour of 0 or more.');
+    if(ovh===null||ovh<0)return bad('Enter monthly overhead of 0 or more.');
+    if(calls===null||calls<=0)return bad('Enter service calls per month above 0.');
+    if(margin===null||margin<0||margin>=100)return bad('Enter a target margin of 0% or more and below 100%.');
+    var r=serviceCallFee({loaded:loaded,drive:drive,diag:diag,vmode:mode,vmile:vmile,vmiles:vmiles,vhour:vhour,overhead:ovh,calls:calls,margin:margin});
+    if(!(r.cost>0))return bad('The cost of a call comes to $0.00. Enter a cost above 0.');
+    var mins=n2(drive)+' + '+n2(diag)+' min';
+    var h='<div class="scroll"><table><tbody><tr><th>Line</th><th>Calculation</th><th>Result</th></tr>'+
+      row('Labor',money(loaded)+' × ('+mins+') / 60',money(r.labor))+
+      row('Vehicle',mode==='hour'?money(vhour)+' × ('+mins+') / 60':money(vmile)+' × '+n2(vmiles)+' miles',money(r.vehicle))+
+      row('Overhead share',money(ovh)+' / '+n2(calls)+' calls',money(r.overheadShare))+
+      row('Break-even fee (true cost of the call)',money(r.labor)+' + '+money(r.vehicle)+' + '+money(r.overheadShare),money(r.cost))+
+      row('Fee at '+pct(margin)+' margin',money(r.cost)+' / '+n2(1-margin/100),'<span class="ok">'+money(r.target)+'</span>')+
+      '</tbody></table></div>';
+    out.innerHTML=h;
+    used();
+  });
+})();
+</script>
+<footer class="wrap"><div class="footer-top"><a class="brand" href="./"><img src="./mark.svg" width="32" height="32" alt=""><span>StockStart<small>BY PROFITPIN</small></span></a><p>Practical software. A clearer way forward.</p><div class="legal-links"><a href="./terms.html">Terms</a><a href="./privacy.html">Privacy</a><a href="./refunds.html">Refunds &amp; cancellation</a><a href="./licenses.html">Third-party notices</a><a href="mailto:support@getstockstart.com">Contact</a></div></div><div class="footer-bottom"><span>© 2026 Profitpin LLC. StockStart.</span><span>ServiceTitan is a trademark of its respective owner. StockStart is independent software and is not affiliated with, endorsed by, or certified by ServiceTitan. It prepares reviewed data; it does not write to your ServiceTitan account.</span></div></footer>
+<script src="/lead-source.js" defer></script><div id="ppg-trial-bar" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:760px;margin:0 auto;background:#173f2c;color:#fff;border-radius:12px;padding:14px 44px 14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.25);font:15px/1.45 system-ui,sans-serif">
+<button type="button" aria-label="Close" onclick="this.parentNode.hidden=true;try{sessionStorage.setItem('ppgbar','x')}catch(e){}" style="position:absolute;top:6px;right:8px;background:none;border:0;color:#fff;font-size:22px;cursor:pointer">&times;</button>
+<strong>See which supplier costs changed against your pricebook export.</strong> No card needed.
+<span style="display:inline-flex;flex-wrap:wrap;gap:10px;margin-top:8px;align-items:center"><a href="https://app.getstockstart.com/signup?utm_source=tool&utm_medium=bar" style="background:#fff;color:#173f2c;padding:8px 14px;border-radius:8px;font-weight:700;text-decoration:none">Start the free 30-day trial</a>
+<a href="https://apps.microsoft.com/detail/9PK7HXBCMQW8?mode=direct&cid=ss-tool-bar" style="color:#fff">or get StockStart from the Microsoft Store</a></span></div>
+<script>(function(){var b=document.getElementById('ppg-trial-bar');if(!b)return;var done=false;function used(){try{var k='pp_used_'+location.pathname;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');if(/^(localhost|127\.)/.test(location.hostname))return;var u='',c='';try{var L=JSON.parse(localStorage.getItem('profitpin_lead')||'null')||{};u=L.utm_source||'';c=/^e-[a-z0-9-]{3,60}$/.test(L.ref||'')?L.ref:''}catch(e){}var p='/tool-used'+location.pathname.replace(/\.html$/,''),h=function(x){return 'https://license.getsaleledger.com/growth/hit?'+new URLSearchParams({s:location.hostname,p:x,f:'0',r:'',u:u,t:String(Date.now())})};new Image().src=h(p);if(c)new Image().src=h('/@co/'+c+p)}catch(e){}}document.addEventListener('ppg-tool-result',used);function show(){if(done)return;done=true;try{if(sessionStorage.getItem('ppgbar'))return}catch(e){}setTimeout(function(){b.hidden=false},2500)}var m=document.querySelector('main')||document.body;var n=0;m.addEventListener('change',function(){if(++n>=4)show()});m.addEventListener('click',function(e){if(e.target.closest('button'))show()});})();</script>
+</body>
+</html>

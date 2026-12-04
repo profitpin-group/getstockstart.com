@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="./styles.css">
+<title>HVAC Install Job Bid Calculator: Price at Your Target Margin</title>
+<meta name="description" content="Free install job bid calculator for HVAC, plumbing and electrical: add equipment, materials, crew labor, permits, subs, overhead, warranty reserve and card fees, and get the bid price that keeps your target net margin. Nothing is uploaded.">
+<link rel="canonical" href="https://getstockstart.com/hvac-install-job-bid-calculator.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="StockStart"><meta property="og:title" content="HVAC Install Job Bid Calculator: Price at Your Target Margin"><meta property="og:description" content="Free install job bid calculator for HVAC, plumbing and electrical: add equipment, materials, crew labor, permits, subs, overhead, warranty reserve and card fees, and get the bid price that keeps your target net margin. Nothing is uploaded."><meta property="og:url" content="https://getstockstart.com/hvac-install-job-bid-calculator.html">
+<style>
+  .g{max-width:860px;margin:0 auto;padding:40px 20px 80px;line-height:1.6}
+  .g h1{font-size:38px;line-height:1.1;margin:8px 0 14px}.g h2{font-size:24px;margin:40px 0 10px}.g h3{font-size:18px;margin:26px 0 6px}
+  .g p,.g li{max-width:720px}.g ul,.g ol{padding-left:22px}.g li{margin-bottom:7px}
+  .g .lede{font-size:18px;opacity:.85;max-width:720px}
+  .g table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 6px;background:rgba(255,255,255,.55)}
+  .g th,.g td{text-align:left;padding:9px 11px;border-bottom:1px solid rgba(0,0,0,.15);vertical-align:top}.g th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.75;font-weight:600}
+  .g .note{border-left:3px solid currentColor;padding:10px 14px;margin:14px 0;max-width:720px;background:rgba(0,0,0,.04);font-size:15px}
+  .g .formula{font-family:ui-monospace,Consolas,monospace;font-size:15px;background:rgba(0,0,0,.04);padding:10px 14px;border-radius:6px;max-width:720px;overflow-x:auto}
+  .g .cta{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:24px 26px;margin-top:36px;background:rgba(255,255,255,.6)}
+  .g .cta h2{margin-top:0}.g .cta .btn{display:inline-block;padding:11px 20px;border-radius:6px;background:#173e32;color:#fff !important;text-decoration:none;font-weight:600;margin-top:8px}
+  @media print{header,footer,.g .cta{display:none}.g{padding:0}}
+  @media (max-width:560px){.g h1{font-size:30px}}
+</style>
+<style>
+  .tool{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:20px 22px;margin:18px 0;background:rgba(255,255,255,.6)}
+  .tool h2{margin-top:0}.tool h3{margin:20px 0 8px}
+  .tool label{display:block;font-size:14px;font-weight:600;margin:0 0 4px}
+  .tool input,.tool select{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(0,0,0,.3);border-radius:6px;font:inherit;background:#fff}
+  .tool .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+  .tool small{display:block;font-size:13px;opacity:.75;margin-top:3px}
+  .tool button{margin-top:14px;padding:11px 20px;border:0;border-radius:6px;background:#173e32;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+  .tool [hidden]{display:none}
+  .result{margin-top:16px}.result table{margin-top:6px}
+  .result .formula{font-size:14px;margin-top:10px}
+  .ok{color:#1d5c3f;font-weight:600}.bad{color:#7a2626;font-weight:600}.warn{color:#7a5310;font-weight:600}
+  .scroll{overflow-x:auto}
+  @media print{.tool button{display:none}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Install job bid calculator", "url": "https://getstockstart.com/hvac-install-job-bid-calculator.html", "description": "Free install job bid calculator for HVAC, plumbing and electrical: add equipment, materials, crew labor, permits, subs, overhead, warranty reserve and card fees, and get the bid price that keeps your target net margin. Nothing is uploaded.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Profitpin LLC"}}</script>
+<link rel="apple-touch-icon" href="/icon-512.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate a bid price from a target margin?", "acceptedAnswer": {"@type": "Answer", "text": "Add up every cost of the job, then divide by (1 minus the target margin). With fees and a reserve that are a percentage of the price, divide by (1 minus the margin minus those percentages). A job costing $7,975.00 with a 10% target margin, a 2% reserve and a 3% card fee is priced at $7,975.00 / 0.85 = $9,382.35."}}, {"@type": "Question", "name": "Why not just add 10% to the cost?", "acceptedAnswer": {"@type": "Answer", "text": "Adding 10% to cost is a 10% markup, and margin is measured on the price. $1,000.00 cost plus 10% is $1,100.00, which is a 9.09% margin. For a true 10% margin the price is $1,000.00 / 0.9 = $1,111.11."}}, {"@type": "Question", "name": "How should card or financing fees be handled in a bid?", "acceptedAnswer": {"@type": "Answer", "text": "A fee charged as a percentage of what the customer pays grows with the price, so it belongs in the divisor: price = cost / (1 - margin - fee %). If you price for the margin first and the fee is taken afterwards, the net margin falls by the fee percentage. In the worked example, a bid priced for 10% without the 3% fee ends up at 7%."}}, {"@type": "Question", "name": "Should overhead be a percent of cost or an hourly rate?", "acceptedAnswer": {"@type": "Answer", "text": "Either can work. A percentage of direct cost loads more overhead onto jobs with expensive equipment. An hourly rate (monthly overhead divided by billable crew-hours) loads overhead by the time a job takes. Use the method that matches how your overhead is actually spent, and use the same one on every bid."}}, {"@type": "Question", "name": "Why does the bid lose margin when supplier prices change?", "acceptedAnswer": {"@type": "Answer", "text": "The bid price is fixed once the customer accepts it, so any increase in what you pay for equipment or materials after that comes out of net profit. If the costs used to build the bid were already out of date, the margin was lower than calculated from the start."}}]}</script>
+</head>
+<body><div id="ppg-home-strip" style="background:#173f2c;color:#fff;font:600 15px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;padding:10px 16px;text-align:center;display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;align-items:center"><span>Free 30-day trial. No card, no automatic charge.</span><a href="https://app.getstockstart.com/signup?utm_source=home&utm_medium=strip" style="background:#fff;color:#173f2c;padding:7px 14px;border-radius:6px;text-decoration:none;font-weight:700">Start free trial</a><a href="https://apps.microsoft.com/detail/9PK7HXBCMQW8?mode=direct&amp;cid=ss-strip-hvac-install-job-bid-calculator" style="color:#fff;text-decoration:underline;text-underline-offset:3px">or get it from the Microsoft Store</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header wrap"><a class="brand" href="./" aria-label="StockStart home"><img src="./mark.svg" width="38" height="38" alt=""><span>StockStart<small>BY PROFITPIN</small></span></a><nav aria-label="Main navigation"><a href="./#product">The product</a><a href="./#how-it-works">How it works</a><a href="./#pricing">Pricing</a><a href="./#questions">Questions</a></nav><a class="button small dark" href="https://app.getstockstart.com/signup">Start free trial <span aria-hidden="true">↗</span></a></header>
+<main class="g" id="main">
+  <p class="eyebrow"><span class="dot"></span> STOCKSTART · FREE TOOL</p>
+  <h1>Install job bid calculator for HVAC, plumbing &amp; electrical.</h1>
+  <p class="lede">Price an equipment replacement or install job from its real costs: equipment, materials, crew labor, permits and disposal, subcontractors, overhead, a warranty and callback reserve and any card or financing fee. Get the bid price that keeps your target net margin after fees, with the math shown. It runs in your browser. Nothing is uploaded and there is no sign-up.</p>
+
+  <div class="tool" id="calc">
+    <h2>Price an install job</h2>
+    <h3>Equipment and materials</h3>
+    <div class="grid">
+      <div><label for="equip">Equipment cost ($)</label><input id="equip" value="5200" inputmode="decimal"><small>What you pay for the unit(s).</small></div>
+      <div><label for="mat">Materials cost ($)</label><input id="mat" value="650" inputmode="decimal"><small>Line sets, fittings, wire, pads, supplies.</small></div>
+      <div><label for="mmu">Material markup (%, optional)</label><input id="mmu" value="25" inputmode="decimal"><small>Only splits an itemized proposal. It does not change the bid price.</small></div>
+    </div>
+
+    <h3>Labor</h3>
+    <div class="grid">
+      <div><label for="hours">Labor hours on the job</label><input id="hours" value="10" inputmode="decimal"></div>
+      <div><label for="crew">Crew size</label><input id="crew" value="2" inputmode="decimal"></div>
+      <div><label for="lrate">Loaded hourly cost per person ($)</label><input id="lrate" value="45" inputmode="decimal"><small>Wage plus payroll taxes, insurance and benefits.</small></div>
+    </div>
+
+    <h3>Fees and subcontracts</h3>
+    <div class="grid">
+      <div><label for="permit">Permit fees ($)</label><input id="permit" value="150" inputmode="decimal"></div>
+      <div><label for="disp">Disposal / haul-away ($)</label><input id="disp" value="75" inputmode="decimal"></div>
+      <div><label for="sub">Subcontract costs ($)</label><input id="sub" value="400" inputmode="decimal"><small>Electrician, crane, concrete pad, etc.</small></div>
+    </div>
+
+    <h3>Overhead</h3>
+    <div class="grid">
+      <div><label for="ohmode">Overhead method</label><select id="ohmode"><option value="hourly">Monthly overhead ÷ billable hours</option><option value="pct">Percent of direct cost</option></select></div>
+      <div id="ohPctBox" hidden><label for="ohpct">Overhead (% of direct cost)</label><input id="ohpct" value="8" inputmode="decimal"></div>
+      <div id="ohMonBox"><label for="ohmon">Monthly overhead ($)</label><input id="ohmon" value="30000" inputmode="decimal"><small>Rent, trucks, office staff, software, insurance.</small></div>
+      <div id="ohHrsBox"><label for="ohhrs">Billable crew-hours per month</label><input id="ohhrs" value="1000" inputmode="decimal"><small>All field staff combined. Job hours = labor hours × crew size.</small></div>
+    </div>
+
+    <h3>Reserve, fees and margin</h3>
+    <div class="grid">
+      <div><label for="resv">Warranty / callback reserve (% of price)</label><input id="resv" value="2" inputmode="decimal"></div>
+      <div><label for="fee">Card or financing fee (% of price, optional)</label><input id="fee" value="3" inputmode="decimal"><small>Leave blank if the customer pays by check.</small></div>
+      <div><label for="margin">Target net profit margin (%)</label><input id="margin" value="10" inputmode="decimal"><small>Margin + reserve + fee must be below 100%.</small></div>
+    </div>
+    <button type="button" id="run">Calculate bid price</button>
+    <div class="result" id="out" aria-live="polite"></div>
+  </div>
+  <div class="note">This does the arithmetic on the numbers you enter, before sales tax. The reserve and the fee are treated as a percentage of the final price. Results are rounded to the cent and to two decimal places of a percent, so a line may differ from the total by a cent. It is not accounting or tax advice, and none of the starting values is a recommendation.</div>
+
+  <h2>How the bid price is calculated</h2>
+  <p>Start with the direct cost of the job: everything you pay out because this job exists. Add the share of overhead the job should carry. That total does not depend on the price. The warranty reserve and any card or financing fee do depend on the price, because they are a percentage of what the customer pays, so they go in the divisor together with the margin.</p>
+  <p class="formula">labor cost = labor hours × crew size × loaded hourly cost<br>direct cost = equipment + materials + labor + permits + disposal + subcontracts<br>overhead = direct cost × overhead %<br>&nbsp;&nbsp;&nbsp;or (monthly overhead / billable crew-hours) × hours × crew<br>cost before price-based items = direct cost + overhead<br>bid price = cost before price-based items / (1 − margin − reserve % − fee %)<br>reserve = bid price × reserve %; fee = bid price × fee %<br>net profit = bid price − cost − reserve − fee = bid price × margin<br>gross profit = bid price − direct cost<br>effective markup = bid price / cost − 1</p>
+  <p>Dividing by (1 − margin) instead of multiplying by (1 + margin) is what makes the margin come out right, because margin is measured on the price, not on the cost. For more on the difference, see the <a href="https://getstockstart.com/hvac-markup-margin-calculator.html">markup vs margin calculator</a>.</p>
+
+  <h3>Worked example</h3>
+  <p>These numbers are made up for the example and are not a suggestion for your prices or costs. A replacement uses $5,200.00 of equipment and $650.00 of materials. A crew of 2 spends 10 hours at a loaded cost of $45.00 an hour each, so labor costs 10 × 2 × $45.00 = $900.00. Permits are $150.00, disposal $75.00 and an electrical subcontractor $400.00.</p>
+  <div class="scroll"><table><tbody>
+    <tr><th>Line</th><th>Amount</th></tr>
+    <tr><td>Equipment</td><td>$5,200.00</td></tr>
+    <tr><td>Materials</td><td>$650.00</td></tr>
+    <tr><td>Labor (10 h × 2 × $45.00)</td><td>$900.00</td></tr>
+    <tr><td>Permits + disposal</td><td>$225.00</td></tr>
+    <tr><td>Subcontract</td><td>$400.00</td></tr>
+    <tr><td><b>Direct cost</b></td><td><b>$7,375.00</b></td></tr>
+    <tr><td>Overhead ($30,000.00 / 1,000 h = $30.00 × 20 crew-hours)</td><td>$600.00</td></tr>
+    <tr><td><b>Cost before price-based items</b></td><td><b>$7,975.00</b></td></tr>
+    <tr><td>Warranty reserve (2% of price)</td><td>$187.65</td></tr>
+    <tr><td>Card fee (3% of price)</td><td>$281.47</td></tr>
+    <tr><td>Net profit (10% of price)</td><td>$938.24</td></tr>
+    <tr><td><b>Bid price: $7,975.00 / (1 − 0.10 − 0.02 − 0.03)</b></td><td><b>$9,382.35</b></td></tr>
+  </tbody></table></div>
+  <p>Gross profit over direct cost is $9,382.35 − $7,375.00 = $2,007.35. The effective markup is 27.22% on direct cost and 17.65% on cost including overhead. The rounded lines add up to $9,382.36; the one-cent difference is rounding.</p>
+  <p>If the bid had been priced for 10% with only the reserve in the divisor, $7,975.00 / 0.88 = $9,062.50, and the 3% card fee were taken afterwards, the net profit would be $9,062.50 × 0.95 − $7,975.00 = $634.38, a 7.00% margin. The fee comes straight out of the margin unless it is in the divisor.</p>
+  <p>With the optional 25% material markup, an itemized proposal could show materials at $650.00 × 1.25 = $812.50 and $8,569.85 for equipment, labor and installation. The bid total is the same either way.</p>
+
+  <h2>Why material costs on a bid go stale</h2>
+  <p>A bid is built from the equipment and material costs you have on record when you write it. Once the customer accepts, the price is fixed. If the supplier's price has gone up, either before the bid because your pricebook still showed an older cost, or between the bid and the purchase, the difference comes out of net profit. Fees, overhead and reserve do not shrink to make room for it.</p>
+  <p>In the worked example, if the equipment was costed at $5,200.00 but the invoice comes in at $5,460.00 (5% higher), net profit falls by $260.00, from $938.24 to $678.24, and the net margin from 10% to 7.23%. Nobody decided to take a lower margin; the cost in the bid was out of date.</p>
+  <p>Two habits help. Check the cost you are about to bid against the most recent supplier invoice for that item, and keep the costs in your pricebook current so the next bid starts from the right number. Compare a supplier invoice with your pricebook line by line with the <a href="pricebook-unit-cost-checker.html">free pricebook unit-cost checker</a>. For service and repair tasks priced from the pricebook, see the <a href="https://getstockstart.com/flat-rate-pricing-calculator.html">flat rate pricing calculator</a>.</p>
+
+  <h2>Questions</h2>
+  <h3>How do I calculate a bid price from a target margin?</h3>
+  <p>Add up every cost of the job, then divide by (1 minus the target margin). With fees and a reserve that are a percentage of the price, divide by (1 minus the margin minus those percentages). A job costing $7,975.00 with a 10% target margin, a 2% reserve and a 3% card fee is priced at $7,975.00 / 0.85 = $9,382.35.</p>
+  <h3>Why not just add 10% to the cost?</h3>
+  <p>Adding 10% to cost is a 10% markup, and margin is measured on the price. $1,000.00 cost plus 10% is $1,100.00, which is a 9.09% margin. For a true 10% margin the price is $1,000.00 / 0.9 = $1,111.11.</p>
+  <h3>How should card or financing fees be handled in a bid?</h3>
+  <p>A fee charged as a percentage of what the customer pays grows with the price, so it belongs in the divisor: price = cost / (1 − margin − fee %). If you price for the margin first and the fee is taken afterwards, the net margin falls by the fee percentage. In the worked example, a bid priced for 10% without the 3% fee ends up at 7%.</p>
+  <h3>Should overhead be a percent of cost or an hourly rate?</h3>
+  <p>Either can work. A percentage of direct cost loads more overhead onto jobs with expensive equipment. An hourly rate (monthly overhead divided by billable crew-hours) loads overhead by the time a job takes. Use the method that matches how your overhead is actually spent, and use the same one on every bid.</p>
+  <h3>Why does the bid lose margin when supplier prices change?</h3>
+  <p>The bid price is fixed once the customer accepts it, so any increase in what you pay for equipment or materials after that comes out of net profit. If the costs used to build the bid were already out of date, the margin was lower than calculated from the start.</p>
+
+  <div class="cta">
+    <p class="eyebrow"><span class="dot"></span> FROM THE INVOICE ITSELF</p>
+    <h2>Bid from costs that match your latest invoices.</h2>
+    <p>StockStart reads your supplier invoices against your exported pricebook and shows which material costs changed, old cost next to new, for you to review and import yourself. $129.00/month, 30-day trial, no card required.</p>
+    <a class="btn" href="https://app.getstockstart.com/signup?utm_source=install-bid-calculator&utm_medium=cta">Start your free trial ↗</a>
+  </div>
+</main>
+<script>
+function parseNum(v){var s=String(v==null?'':v).replace(/[\s$,%]/g,'');if(s===''||!/^-?\d*\.?\d+$/.test(s))return null;return Number(s)}
+function money(v){return (v<0?'-$':'$')+(Math.round(Math.abs(v)*100)/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function pct(v){return (Math.round(v*100)/100).toLocaleString('en-US',{maximumFractionDigits:2})+'%'}
+/* Pure math. i = {equip, mat, matMarkup (null if blank), hours, crew, laborRate, permits, disposal, sub,
+   ohMode:'pct'|'hourly', ohPct, ohMonthly, ohHours, reservePct, feePct, marginPct}. Percents are whole numbers.
+   Reserve and fee are percentages of the bid price. Returns null when margin + reserve + fee >= 100%. */
+function bidCalc(i){
+  var labor=i.hours*i.crew*i.laborRate;
+  var direct=i.equip+i.mat+labor+i.permits+i.disposal+i.sub;
+  var jobHours=i.hours*i.crew;
+  var ohRate=i.ohMode==='hourly'?i.ohMonthly/i.ohHours:null;
+  var overhead=i.ohMode==='pct'?direct*i.ohPct/100:ohRate*jobHours;
+  var base=direct+overhead;
+  var m=i.marginPct/100,w=(i.reservePct||0)/100,f=(i.feePct||0)/100;
+  var dp=100-i.marginPct-(i.reservePct||0)-(i.feePct||0);if(!(dp>1e-9))return null;var d=dp/100;
+  var price=base/d,reserve=price*w,fee=price*f,net=price-base-reserve-fee;
+  var naive=1-m-w>0?base/(1-m-w):null;
+  var naiveNet=naive===null?null:naive*(1-w-f)-base;
+  var matLine=i.matMarkup==null?null:i.mat*(1+i.matMarkup/100);
+  return {labor:labor,direct:direct,jobHours:jobHours,ohRate:ohRate,overhead:overhead,base:base,divisor:d,price:price,
+    reserve:reserve,fee:fee,net:net,netMargin:price>0?net/price*100:null,gross:price-direct,grossMargin:price>0?(price-direct)/price*100:null,
+    markupDirect:direct>0?(price/direct-1)*100:null,markupBase:base>0?(price/base-1)*100:null,
+    naivePrice:naive,naiveNet:naiveNet,naiveMargin:naive>0?naiveNet/naive*100:null,
+    matLine:matLine,restLine:matLine===null?null:price-matLine}
+}
+if(typeof module!=='undefined')module.exports={bidCalc:bidCalc,parseNum:parseNum,money:money,pct:pct};
+if(typeof document!=='undefined')(function(){
+  function $(id){return document.getElementById(id)}
+  function used(){try{document.dispatchEvent(new Event('ppg-tool-result'))}catch(e){}}
+  function row(k,v){return '<tr><td>'+k+'</td><td><b>'+v+'</b></td></tr>'}
+  function syncOh(){var h=$('ohmode').value==='hourly';$('ohPctBox').hidden=h;$('ohMonBox').hidden=!h;$('ohHrsBox').hidden=!h}
+  $('ohmode').addEventListener('change',syncOh);syncOh();
+  $('run').addEventListener('click',function(){
+    var out=$('out'),bad=function(m){out.innerHTML='<p class="bad">'+m+'</p>'};
+    function req(id,name){var v=$(id).value.trim();var x=v===''?0:parseNum(v);if(x===null||x<0){bad('Enter '+name+' of 0 or more, or leave it blank.');return null}return x}
+    var equip=req('equip','an equipment cost');if(equip===null)return;
+    var mat=req('mat','a materials cost');if(mat===null)return;
+    var mv=$('mmu').value.trim(),mmu=mv===''?null:parseNum(mv);
+    if(mv!==''&&(mmu===null||mmu<0))return bad('Enter a material markup of 0 or more, or leave it blank.');
+    var hours=req('hours','labor hours');if(hours===null)return;
+    var crew=req('crew','a crew size');if(crew===null)return;
+    var lrate=req('lrate','a loaded hourly cost');if(lrate===null)return;
+    var permit=req('permit','permit fees');if(permit===null)return;
+    var disp=req('disp','a disposal cost');if(disp===null)return;
+    var sub=req('sub','a subcontract cost');if(sub===null)return;
+    var ohMode=$('ohmode').value,ohPct=0,ohMon=0,ohHrs=1;
+    if(ohMode==='pct'){ohPct=req('ohpct','an overhead percent');if(ohPct===null)return}
+    else{
+      ohMon=req('ohmon','a monthly overhead');if(ohMon===null)return;
+      ohHrs=parseNum($('ohhrs').value);
+      if(ohMon>0&&(ohHrs===null||ohHrs<=0))return bad('Enter billable crew-hours per month above 0.');
+      if(ohHrs===null||ohHrs<=0)ohHrs=1;
+    }
+    var resv=req('resv','a reserve percent');if(resv===null)return;
+    var fee=req('fee','a fee percent');if(fee===null)return;
+    var mg=parseNum($('margin').value);
+    if(mg===null||mg<0)return bad('Enter a target net margin of 0 or more.');
+    var r=bidCalc({equip:equip,mat:mat,matMarkup:mmu,hours:hours,crew:crew,laborRate:lrate,permits:permit,disposal:disp,sub:sub,
+      ohMode:ohMode,ohPct:ohPct,ohMonthly:ohMon,ohHours:ohHrs,reservePct:resv,feePct:fee,marginPct:mg});
+    if(r===null)return bad('Margin + reserve + fee must add up to less than 100%. They add up to '+pct(mg+resv+fee)+'.');
+    if(!(r.base>0))return bad('The job cost comes to $0.00. Enter equipment, materials, labor or other costs.');
+    var ohLabel=ohMode==='pct'?'Overhead ('+pct(ohPct)+' of direct cost)':'Overhead ('+money(r.ohRate)+'/h × '+r.jobHours.toLocaleString('en-US',{maximumFractionDigits:2})+' crew-hours)';
+    var h='<div class="scroll"><table><tbody>'+
+      row('Equipment',money(equip))+row('Materials',money(mat))+
+      row('Labor ('+hours+' h × '+crew+' × '+money(lrate)+')',money(r.labor))+
+      row('Permits + disposal',money(permit+disp))+row('Subcontracts',money(sub))+
+      row('Direct cost',money(r.direct))+row(ohLabel,money(r.overhead))+
+      row('Cost before price-based items',money(r.base))+
+      row('Warranty / callback reserve ('+pct(resv)+' of price)',money(r.reserve))+
+      (fee>0?row('Card / financing fee ('+pct(fee)+' of price)',money(r.fee)):'')+
+      row('Net profit','<span class="ok">'+money(r.net)+' · '+pct(r.netMargin)+'</span>')+
+      row('Bid price','<span class="ok">'+money(r.price)+'</span>')+
+      row('Gross profit over direct cost',money(r.gross)+' · '+pct(r.grossMargin)+' of price')+
+      (r.markupDirect!==null?row('Effective markup on direct cost',pct(r.markupDirect)):'')+
+      row('Effective markup on cost incl. overhead',pct(r.markupBase))+
+      (r.matLine!==null?row('Itemized: materials at '+pct(mmu)+' markup',money(r.matLine)+' (everything else '+money(r.restLine)+')'):'')+
+      '</tbody></table></div>'+
+      '<p class="formula">bid price = '+money(r.base)+' / (1 − '+pct(mg)+' − '+pct(resv)+' − '+pct(fee)+') = '+money(r.base)+' / '+(Math.round(r.divisor*10000)/10000)+' = '+money(r.price)+'</p>';
+    if(fee>0&&r.naivePrice!==null)h+='<p class="warn">If the fee were left out of the divisor, the price would be '+money(r.naivePrice)+' and the net margin after the fee only '+pct(r.naiveMargin)+'.</p>';
+    if(r.matLine!==null&&r.restLine<0)h+='<p class="bad">The marked-up materials line is more than the whole bid price. Lower the material markup for the itemized proposal.</p>';
+    out.innerHTML=h;
+    used();
+  });
+})();
+</script>
+<footer class="wrap"><div class="footer-top"><a class="brand" href="./"><img src="./mark.svg" width="32" height="32" alt=""><span>StockStart<small>BY PROFITPIN</small></span></a><p>Practical software. A clearer way forward.</p><div class="legal-links"><a href="./terms.html">Terms</a><a href="./privacy.html">Privacy</a><a href="./refunds.html">Refunds &amp; cancellation</a><a href="./licenses.html">Third-party notices</a><a href="mailto:support@getstockstart.com">Contact</a></div></div><div class="footer-bottom"><span>© 2026 Profitpin LLC. StockStart.</span><span>ServiceTitan is a trademark of its respective owner. StockStart is independent software and is not affiliated with, endorsed by, or certified by ServiceTitan. It prepares reviewed data; it does not write to your ServiceTitan account.</span></div></footer>
+<script src="/lead-source.js" defer></script><div id="ppg-trial-bar" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:760px;margin:0 auto;background:#173f2c;color:#fff;border-radius:12px;padding:14px 44px 14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.25);font:15px/1.45 system-ui,sans-serif">
+<button type="button" aria-label="Close" onclick="this.parentNode.hidden=true;try{sessionStorage.setItem('ppgbar','x')}catch(e){}" style="position:absolute;top:6px;right:8px;background:none;border:0;color:#fff;font-size:22px;cursor:pointer">&times;</button>
+<strong>See which supplier costs changed against your pricebook export.</strong> No card needed.
+<span style="display:inline-flex;flex-wrap:wrap;gap:10px;margin-top:8px;align-items:center"><a href="https://app.getstockstart.com/signup?utm_source=tool&utm_medium=bar" style="background:#fff;color:#173f2c;padding:8px 14px;border-radius:8px;font-weight:700;text-decoration:none">Start the free 30-day trial</a>
+<a href="https://apps.microsoft.com/detail/9PK7HXBCMQW8?mode=direct&cid=ss-tool-bar" style="color:#fff">or get StockStart from the Microsoft Store</a></span></div>
+<script>(function(){var b=document.getElementById('ppg-trial-bar');if(!b)return;var done=false;function used(){try{var k='pp_used_'+location.pathname;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');if(/^(localhost|127\.)/.test(location.hostname))return;var u='',c='';try{var L=JSON.parse(localStorage.getItem('profitpin_lead')||'null')||{};u=L.utm_source||'';c=/^e-[a-z0-9-]{3,60}$/.test(L.ref||'')?L.ref:''}catch(e){}var p='/tool-used'+location.pathname.replace(/\.html$/,''),h=function(x){return 'https://license.getsaleledger.com/growth/hit?'+new URLSearchParams({s:location.hostname,p:x,f:'0',r:'',u:u,t:String(Date.now())})};new Image().src=h(p);if(c)new Image().src=h('/@co/'+c+p)}catch(e){}}document.addEventListener('ppg-tool-result',used);function show(){if(done)return;done=true;try{if(sessionStorage.getItem('ppgbar'))return}catch(e){}setTimeout(function(){b.hidden=false},2500)}var m=document.querySelector('main')||document.body;var n=0;m.addEventListener('change',function(){if(++n>=4)show()});m.addEventListener('click',function(e){if(e.target.closest('button'))show()});})();</script>
+</body>
+</html>
