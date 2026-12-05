@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="./styles.css">
+<title>Material Markup Tiers Calculator: Sliding-Scale Pricebook Markup Table</title>
+<meta name="description" content="Free tiered material markup builder for HVAC, plumbing and electrical pricebooks. Edit your cost tiers, price any part cost, test a pasted list of costs, find price inversions at tier boundaries with the break-even cost, and copy the table as CSV. Nothing is uploaded.">
+<link rel="canonical" href="https://getstockstart.com/material-markup-tiers-calculator.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="StockStart"><meta property="og:title" content="Material Markup Tiers Calculator: Sliding-Scale Pricebook Markup Table"><meta property="og:description" content="Free tiered material markup builder for HVAC, plumbing and electrical pricebooks. Edit your cost tiers, price any part cost, test a pasted list of costs, find price inversions at tier boundaries with the break-even cost, and copy the table as CSV. Nothing is uploaded."><meta property="og:url" content="https://getstockstart.com/material-markup-tiers-calculator.html">
+<style>
+  .g{max-width:860px;margin:0 auto;padding:40px 20px 80px;line-height:1.6}
+  .g h1{font-size:38px;line-height:1.1;margin:8px 0 14px}.g h2{font-size:24px;margin:40px 0 10px}.g h3{font-size:18px;margin:26px 0 6px}
+  .g p,.g li{max-width:720px}.g ul,.g ol{padding-left:22px}.g li{margin-bottom:7px}
+  .g .lede{font-size:18px;opacity:.85;max-width:720px}
+  .g table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 6px;background:rgba(255,255,255,.55)}
+  .g th,.g td{text-align:left;padding:9px 11px;border-bottom:1px solid rgba(0,0,0,.15);vertical-align:top}.g th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.75;font-weight:600}
+  .g .note{border-left:3px solid currentColor;padding:10px 14px;margin:14px 0;max-width:720px;background:rgba(0,0,0,.04);font-size:15px}
+  .g .formula{font-family:ui-monospace,Consolas,monospace;font-size:15px;background:rgba(0,0,0,.04);padding:10px 14px;border-radius:6px;max-width:720px;overflow-x:auto}
+  .g .cta{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:24px 26px;margin-top:36px;background:rgba(255,255,255,.6)}
+  .g .cta h2{margin-top:0}.g .cta .btn{display:inline-block;padding:11px 20px;border-radius:6px;background:#173e32;color:#fff !important;text-decoration:none;font-weight:600;margin-top:8px}
+  @media print{header,footer,.g .cta{display:none}.g{padding:0}}
+  @media (max-width:560px){.g h1{font-size:30px}}
+</style>
+<style>
+  .tool{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:20px 22px;margin:18px 0;background:rgba(255,255,255,.6)}
+  .tool h2{margin-top:0}.tool h3{margin:20px 0 8px}
+  .tool label{display:block;font-size:14px;font-weight:600;margin:0 0 4px}
+  .tool input,.tool select,.tool textarea{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(0,0,0,.3);border-radius:6px;font:inherit;background:#fff}
+  .tool textarea{font-family:ui-monospace,Consolas,monospace;font-size:14px}
+  .tool .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+  .tool small{display:block;font-size:13px;opacity:.75;margin-top:3px}
+  .tool button{margin-top:14px;padding:11px 20px;border:0;border-radius:6px;background:#173e32;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+  .tool .tier{display:grid;grid-template-columns:44px 1fr 1fr 1.3fr 1fr auto;gap:8px;align-items:center;margin-bottom:8px}
+  .tool .tierhead{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.75;font-weight:600;margin-bottom:4px}
+  .tool .tier .tn{font-weight:600;font-size:14px}
+  .tool .tier button,.tool button.sec{margin-top:0;padding:8px 12px;background:transparent;color:inherit;border:1px solid rgba(0,0,0,.3);font-weight:600}
+  .tool button.sec{margin-top:4px}
+  .tool .btns{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .result{margin-top:16px}.result table{margin-top:6px}
+  .ok{color:#1d5c3f;font-weight:600}.bad{color:#7a2626;font-weight:600}.warn{color:#7a5310;font-weight:600}
+  .scroll{overflow-x:auto}
+  @media print{.tool button{display:none}}
+  @media (max-width:640px){.tool .tier{grid-template-columns:34px 1fr 1fr;}.tool .tierhead{display:none}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Material markup tiers calculator", "url": "https://getstockstart.com/material-markup-tiers-calculator.html", "description": "Free tiered material markup builder for HVAC, plumbing and electrical pricebooks. Edit your cost tiers, price any part cost, test a pasted list of costs, find price inversions at tier boundaries with the break-even cost, and copy the table as CSV. Nothing is uploaded.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Profitpin LLC"}}</script>
+<link rel="apple-touch-icon" href="/icon-512.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a tiered material markup?", "acceptedAnswer": {"@type": "Answer", "text": "It is a table that sets a different markup or target margin for different ranges of part cost. Each part is priced with the rate of the tier its cost falls in. The tiers on this page are placeholders for you to replace with your own."}}, {"@type": "Question", "name": "What is the difference between markup and margin?", "acceptedAnswer": {"@type": "Answer", "text": "Markup is profit as a percent of cost. Margin is profit as a percent of the sell price. A $40.00 part sold for $60.00 has $20.00 of profit: that is a 50% markup and a 33.33% margin. Margin = markup / (1 + markup), and markup = margin / (1 - margin)."}}, {"@type": "Question", "name": "What is a price inversion in a markup table?", "acceptedAnswer": {"@type": "Answer", "text": "It is when a part that costs a little more lands in the next tier, gets a lower rate, and ends up with a lower sell price than a cheaper part at the top of the tier below. With tiers that share a boundary, any step down in rate makes a dip at that boundary. The dip is the boundary cost times the difference between the two multipliers."}}, {"@type": "Question", "name": "How is the break-even cost at a tier boundary worked out?", "acceptedAnswer": {"@type": "Answer", "text": "Take the highest sell price any cheaper cost can reach in the tiers below, and divide it by this tier's multiplier. Costs in this tier from its start up to that break-even cost sell for less than that cheaper part. Above it, prices climb past it again."}}, {"@type": "Question", "name": "Does StockStart apply these markups in ServiceTitan?", "acceptedAnswer": {"@type": "Answer", "text": "No. This calculator only does the math on the tiers you type here, in your browser. StockStart reads supplier invoices against your exported ServiceTitan pricebook and, for items you approve, updates the Cost to the invoice cost with the old and new cost shown, for you to import yourself. It does not write to your ServiceTitan account."}}, {"@type": "Question", "name": "Are the starting tiers a recommendation?", "acceptedAnswer": {"@type": "Answer", "text": "No. They are placeholders so the page has something to calculate. They are not a suggestion, a typical figure or a benchmark. Replace them with your own tiers."}}]}</script>
+</head>
+<body><div id="ppg-home-strip" style="background:#173f2c;color:#fff;font:600 15px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;padding:10px 16px;text-align:center;display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;align-items:center"><span>Free 30-day trial. No card, no automatic charge.</span><a href="https://app.getstockstart.com/signup?utm_source=home&utm_medium=strip" style="background:#fff;color:#173f2c;padding:7px 14px;border-radius:6px;text-decoration:none;font-weight:700">Start free trial</a><a href="https://apps.microsoft.com/detail/9PK7HXBCMQW8?mode=direct&amp;cid=ss-strip-material-markup-tiers-calculator" style="color:#fff;text-decoration:underline;text-underline-offset:3px">or get it from the Microsoft Store</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header wrap"><a class="brand" href="./" aria-label="StockStart home"><img src="./mark.svg" width="38" height="38" alt=""><span>StockStart<small>BY PROFITPIN</small></span></a><nav aria-label="Main navigation"><a href="./#product">The product</a><a href="./#how-it-works">How it works</a><a href="./#pricing">Pricing</a><a href="./#questions">Questions</a></nav><a class="button small dark" href="https://app.getstockstart.com/signup">Start free trial <span aria-hidden="true">↗</span></a></header>
+<main class="g" id="main">
+  <p class="eyebrow"><span class="dot"></span> STOCKSTART · FREE TOOL</p>
+  <h1>Material markup tiers calculator.</h1>
+  <p class="lede">Build a sliding-scale material markup table for your pricebook from your own numbers. Set each tier as a cost range with a markup or a target margin. Price any part cost, test a pasted list of costs, find the price inversions where a slightly dearer part sells for less than a cheaper one, and copy the table as CSV. It runs in your browser. Nothing is uploaded and there is no sign-up.</p>
+
+  <div class="tool" id="calc">
+    <h2>Your markup tiers</h2>
+    <p class="warn" style="margin:0 0 8px;font-size:14px">The starting tiers are placeholders, not recommendations. Replace them with your own.</p>
+    <p style="margin:0 0 10px;font-size:14px;opacity:.8">Each tier covers cost from ≤ part cost ≤ cost to. Leave cost to blank on the top tier for no upper limit. If two tiers share a boundary number, a cost exactly on it uses the lower tier. Choose markup or target margin for each tier.</p>
+    <div class="tier tierhead" aria-hidden="true"><span>#</span><span>Cost from ($)</span><span>Cost to ($)</span><span>Method</span><span>Percent</span><span></span></div>
+    <div id="tiers"></div>
+    <div class="btns"><button type="button" class="sec" id="addTier">+ Add a tier</button><button type="button" class="sec" id="copyCsv">Copy tiers as CSV</button></div>
+    <div id="csvOut" aria-live="polite"></div>
+
+    <h3>1. Price one part cost</h3>
+    <div class="grid">
+      <div><label for="oneCost">Part cost ($)</label><input id="oneCost" value="11" inputmode="decimal"><small>What you pay for the part.</small></div>
+    </div>
+    <button type="button" id="runOne">Price this cost</button>
+    <div class="result" id="outOne" aria-live="polite"></div>
+
+    <h3>2. Test a list of part costs</h3>
+    <label for="list">Part costs, one per line</label>
+    <textarea id="list" rows="8">9.99
+10
+11
+12
+49.99
+55
+199
+230
+999
+1050</textarea>
+    <small>Dollar signs and commas are fine. Blank lines are skipped.</small>
+    <button type="button" id="runList">Test these costs</button>
+    <div class="result" id="outList" aria-live="polite"></div>
+
+    <h3>3. Check the table for price inversions</h3>
+    <p style="margin:0;font-size:14px;opacity:.8">Looks at every tier boundary and shows where a part that costs more sells for less than a cheaper part in a lower tier, with the break-even cost.</p>
+    <button type="button" id="runInv">Check for inversions</button>
+    <div class="result" id="outInv" aria-live="polite"></div>
+  </div>
+  <div class="note">This does the arithmetic on the numbers you enter. Results are rounded to the cent for display. It is not financial, legal or tax advice, and none of the starting tiers or example values is a recommendation, a typical figure or a benchmark.</div>
+
+  <h2>Margin vs markup, plainly</h2>
+  <p>Both describe the same profit dollars, measured against different things. <b>Markup</b> is the profit as a percent of what the part <b>cost you</b>. <b>Margin</b> is the profit as a percent of what you <b>sell it for</b>. Because the sell price is bigger than the cost, the margin percent is always smaller than the markup percent on the same part.</p>
+  <p>Example: a part costs $40.00 and you sell it for $60.00. Profit is $20.00. Markup = $20.00 / $40.00 = 50%. Margin = $20.00 / $60.00 = 33.33%. If you wanted a 50% margin instead, you would divide the cost by 0.50 and sell it for $80.00, which is a 100% markup.</p>
+  <p class="formula">markup multiplier = 1 + markup %<br>margin multiplier = 1 / (1 − target margin %)<br>sell price = part cost × multiplier<br>markup % = (sell − cost) / cost<br>margin % = (sell − cost) / sell<br>margin = markup / (1 + markup)&nbsp;&nbsp;·&nbsp;&nbsp;markup = margin / (1 − margin)</p>
+
+  <h2>How the inversion check works</h2>
+  <p>A sliding scale usually lowers the rate as the cost goes up. Where two tiers meet, the part just above the boundary gets the lower rate, so it can sell for less than the part just below it. That is a price inversion. A customer comparing two similar parts would see the dearer part priced lower, and your pricebook would earn less on it than on the cheaper part.</p>
+  <p class="formula">highest cheaper price = largest (cost to × multiplier) among the tiers below<br>lowest price in this tier = start cost × this multiplier<br>inversion if lowest price in this tier &lt; highest cheaper price<br>price dip = highest cheaper price − lowest price in this tier<br>break-even cost = highest cheaper price / this multiplier<br>rate needed for no dip = highest cheaper price / start cost</p>
+  <p>Costs in the tier from its start up to the break-even cost sell for less than the top of the tier below. Above the break-even cost, prices are higher again. When two tiers share a boundary, any step down in rate makes a dip there: the dip is the boundary cost × (lower tier multiplier − upper tier multiplier). Ways people deal with it, which are your choice, not a recommendation:</p>
+  <ul>
+    <li><b>Use a floor.</b> Price costs between the boundary and the break-even cost at the highest cheaper price, so prices never go down as cost goes up.</li>
+    <li><b>Make the steps smaller.</b> A smaller change in rate between tiers makes a smaller dip and a lower break-even cost.</li>
+    <li><b>Accept it.</b> If the dip is a few cents, you may decide it does not matter. The check shows the size so you can decide.</li>
+  </ul>
+
+  <h3>Worked example</h3>
+  <p>These are the placeholder tiers the page starts with. They are made up for the example and are not a suggestion or a typical table: $0–$10 at 100% markup, $10–$50 at 70%, $50–$200 at 50%, $200–$1,000 at 35%, and $1,000 and up at 25%.</p>
+  <div class="scroll"><table><tbody>
+    <tr><th>Step</th><th>Calculation</th><th>Result</th></tr>
+    <tr><td>$10.00 part (tier 1, on the boundary)</td><td>$10.00 × 2.00</td><td>$20.00 (margin 50%)</td></tr>
+    <tr><td>$11.00 part (tier 2)</td><td>$11.00 × 1.70</td><td>$18.70 (margin 41.18%)</td></tr>
+    <tr><td>Price dip at $10</td><td>$10.00 × (2.00 − 1.70)</td><td>$3.00</td></tr>
+    <tr><td><b>Break-even cost</b></td><td>$20.00 / 1.70</td><td><b>$11.76</b></td></tr>
+    <tr><td>Dip at $50</td><td>$85.00 top of tier 2 − ($50.00 × 1.50 = $75.00)</td><td>$10.00, break-even $85.00 / 1.50 = $56.67</td></tr>
+    <tr><td>Dip at $200</td><td>$300.00 − ($200.00 × 1.35 = $270.00)</td><td>$30.00, break-even $300.00 / 1.35 = $222.22</td></tr>
+    <tr><td>Dip at $1,000</td><td>$1,350.00 − ($1,000.00 × 1.25 = $1,250.00)</td><td>$100.00, break-even $1,350.00 / 1.25 = $1,080.00</td></tr>
+  </tbody></table></div>
+  <p>So with these placeholder tiers, an $11.00 part sells for $1.30 less than a $10.00 part, and every part from just over $10.00 up to $11.76 sells for less than $20.00. The same pattern repeats at each boundary, and the dollar dip grows with the boundary cost.</p>
+
+  <h2>Related calculators</h2>
+  <p>To compare a single markup with the margin it really produces, use the <a href="https://getstockstart.com/hvac-markup-margin-calculator.html">markup and margin calculator</a>. To see how much margin a supplier price increase takes if your sell prices stay the same, use the <a href="https://getstockstart.com/supplier-price-increase-margin-calculator.html">supplier price increase calculator</a>, and to check invoice unit costs against your pricebook, the <a href="https://getstockstart.com/pricebook-unit-cost-checker.html">pricebook unit cost checker</a>.</p>
+
+  <h2>Questions</h2>
+  <h3>What is a tiered material markup?</h3>
+  <p>It is a table that sets a different markup or target margin for different ranges of part cost. Each part is priced with the rate of the tier its cost falls in. The tiers on this page are placeholders for you to replace with your own.</p>
+  <h3>What is the difference between markup and margin?</h3>
+  <p>Markup is profit as a percent of cost. Margin is profit as a percent of the sell price. A $40.00 part sold for $60.00 has $20.00 of profit: that is a 50% markup and a 33.33% margin. Margin = markup / (1 + markup), and markup = margin / (1 - margin).</p>
+  <h3>What is a price inversion in a markup table?</h3>
+  <p>It is when a part that costs a little more lands in the next tier, gets a lower rate, and ends up with a lower sell price than a cheaper part at the top of the tier below. With tiers that share a boundary, any step down in rate makes a dip at that boundary. The dip is the boundary cost times the difference between the two multipliers.</p>
+  <h3>How is the break-even cost at a tier boundary worked out?</h3>
+  <p>Take the highest sell price any cheaper cost can reach in the tiers below, and divide it by this tier's multiplier. Costs in this tier from its start up to that break-even cost sell for less than that cheaper part. Above it, prices climb past it again.</p>
+  <h3>Does StockStart apply these markups in ServiceTitan?</h3>
+  <p>No. This calculator only does the math on the tiers you type here, in your browser. StockStart reads supplier invoices against your exported ServiceTitan pricebook and, for items you approve, updates the Cost to the invoice cost with the old and new cost shown, for you to import yourself. It does not write to your ServiceTitan account.</p>
+  <h3>Are the starting tiers a recommendation?</h3>
+  <p>No. They are placeholders so the page has something to calculate. They are not a suggestion, a typical figure or a benchmark. Replace them with your own tiers.</p>
+
+  <div class="cta">
+    <p class="eyebrow"><span class="dot"></span> FROM THE INVOICE ITSELF</p>
+    <h2>A markup table is only as good as the costs under it.</h2>
+    <p>StockStart reads your supplier invoices against your exported ServiceTitan pricebook and shows which material costs changed, old cost next to new, for you to review and import yourself. $129.00/month, 30-day trial, no card required. Not affiliated with ServiceTitan.</p>
+    <a class="btn" href="https://app.getstockstart.com/signup?utm_source=markup-tiers-calculator&utm_medium=cta">Start your free trial ↗</a>
+  </div>
+</main>
+<script>
+function parseNum(v){var s=String(v==null?'':v).replace(/[\s$,%]/g,'');if(s===''||!/^-?\d*\.?\d+$/.test(s))return null;return Number(s)}
+function money(v){return (v<0?'−':'')+'$'+(Math.round(Math.abs(v)*100)/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function pct(v){return (Math.round(v*100)/100).toLocaleString('en-US',{maximumFractionDigits:2})+'%'}
+/* Pure math. A tier is {from, to (null = no limit), mode:'markup'|'margin', pct}. Whole-number percents. */
+function tierMult(t){return t.mode==='margin'?1/(1-t.pct/100):1+t.pct/100}
+function sortTiers(tiers){return tiers.map(function(t,i){return {from:t.from,to:t.to,mode:t.mode,pct:t.pct,idx:i}}).sort(function(a,b){return a.from-b.from||a.idx-b.idx})}
+/* Problems with the table: errors stop the math, warnings are shown. Tiers must already be sorted. */
+function checkTiers(s){
+  var errors=[],warnings=[];
+  if(!s.length)errors.push('Add at least one tier.');
+  for(var i=0;i<s.length;i++){
+    var t=s[i],n='Tier '+(i+1);
+    if(!(t.from>=0))errors.push(n+': enter a cost from of 0 or more.');
+    if(t.to!==null&&!(t.to>t.from))errors.push(n+': cost to must be above cost from.');
+    if(t.to===null&&i<s.length-1)errors.push(n+': only the top tier can have a blank cost to.');
+    if(t.mode==='margin'){if(!(t.pct>=0&&t.pct<100))errors.push(n+': enter a target margin of 0% or more and below 100%.')}
+    else if(!(t.pct>=0))errors.push(n+': enter a markup of 0% or more.');
+    if(i>0&&s[i-1].to!==null){
+      var p=s[i-1];
+      if(t.from>p.to+1e-9)warnings.push('Gap: costs above '+money(p.to)+' and below '+money(t.from)+' are in no tier.');
+      else if(t.from<p.to-1e-9)warnings.push('Overlap: tiers '+i+' and '+(i+1)+' both cover '+money(t.from)+' to '+money(Math.min(p.to,t.to===null?p.to:t.to))+'. Costs there use the lower tier.');
+    }
+  }
+  if(s.length&&s[0].from>1e-9)warnings.push('Costs below '+money(s[0].from)+' are in no tier.');
+  return {errors:errors,warnings:warnings};
+}
+/* Index into sorted tiers of the tier a cost hits, or -1. Lower tier wins at a shared boundary. */
+function findTier(s,cost){
+  for(var i=0;i<s.length;i++){if(cost>=s[i].from-1e-9&&(s[i].to===null||cost<=s[i].to+1e-9))return i}
+  return -1;
+}
+function priceCost(s,cost){
+  var i=findTier(s,cost);if(i<0)return {tier:-1,cost:cost};
+  var m=tierMult(s[i]),sell=cost*m,gp=sell-cost;
+  return {tier:i,cost:cost,mult:m,sell:sell,profit:gp,markup:cost>0?gp/cost*100:null,margin:sell>0?gp/sell*100:null};
+}
+/* One entry per tier above the first: where cheaper parts in lower tiers can outsell parts at the start of this tier. */
+function inversions(s){
+  var res=[],hiSell=-Infinity,hiTier=-1,hiTo=0;
+  for(var i=0;i<s.length;i++){
+    var t=s[i],m=tierMult(t);
+    if(i>0){
+      var start=Math.max(t.from,hiTo),used=t.to===null||start<t.to-1e-9;
+      var low=start*m,r={tier:i,start:start,mult:m,lowSell:low,hiSell:hiSell,hiTier:hiTier,used:used,inverted:false};
+      if(used&&low<hiSell-1e-9){
+        r.inverted=true;r.dip=hiSell-low;r.breakEven=hiSell/m;
+        r.wholeTier=t.to!==null&&r.breakEven>t.to+1e-9;
+        r.needMult=start>0?hiSell/start:Infinity;
+        r.needPct=t.mode==='margin'?(1-1/r.needMult)*100:(r.needMult-1)*100;
+      }
+      res.push(r);
+    }
+    if(t.to!==null){var top=t.to*m;if(top>hiSell){hiSell=top;hiTier=i}if(t.to>hiTo)hiTo=t.to}
+  }
+  return res;
+}
+/* True if this priced cost sells for less than some cheaper cost in a lower tier. */
+function isInverted(s,p){
+  if(p.tier<1)return false;
+  var hi=-Infinity;for(var j=0;j<p.tier;j++)if(s[j].to!==null&&s[j].to<=p.cost+1e-9)hi=Math.max(hi,s[j].to*tierMult(s[j]));
+  return p.sell<hi-1e-9?hi:false;
+}
+function tiersCsv(s){
+  var lines=['tier,cost_from,cost_to,method,percent,multiplier,markup_pct,margin_pct'];
+  s.forEach(function(t,i){var m=tierMult(t);lines.push([i+1,t.from.toFixed(2),t.to===null?'':t.to.toFixed(2),t.mode,t.pct,m.toFixed(6),((m-1)*100).toFixed(4),((1-1/m)*100).toFixed(4)].join(','))});
+  return lines.join('\n');
+}
+function parseList(text){
+  var out=[],bad=[];String(text||'').split(/\r?\n/).forEach(function(line,k){var l=line.trim();if(!l)return;var v=parseNum(l);if(v===null||v<0)bad.push(k+1);else out.push(v)});
+  return {costs:out,bad:bad};
+}
+if(typeof module!=='undefined')module.exports={parseNum:parseNum,money:money,tierMult:tierMult,sortTiers:sortTiers,checkTiers:checkTiers,findTier:findTier,priceCost:priceCost,inversions:inversions,isInverted:isInverted,tiersCsv:tiersCsv,parseList:parseList};
+if(typeof document!=='undefined')(function(){
+  function $(id){return document.getElementById(id)}
+  function used(){try{document.dispatchEvent(new Event('ppg-tool-result'))}catch(e){}}
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function n2(v){return (Math.round(v*10000)/10000).toLocaleString('en-US',{maximumFractionDigits:4})}
+  function rangeTxt(t){return money(t.from)+(t.to===null?' and up':' to '+money(t.to))}
+  function rateTxt(t){return pct(t.pct)+(t.mode==='margin'?' margin':' markup')}
+  function renumber(){var rows=$('tiers').querySelectorAll('.tier');for(var i=0;i<rows.length;i++)rows[i].querySelector('.tn').textContent=String(i+1)}
+  function addTier(from,to,mode,p){
+    var d=document.createElement('div');d.className='tier';
+    d.innerHTML='<span class="tn"></span><input aria-label="Cost from ($)" class="tf" inputmode="decimal" value="'+esc(from)+'"><input aria-label="Cost to ($), blank for no limit" class="tt" inputmode="decimal" placeholder="no limit" value="'+esc(to)+'"><select aria-label="Method" class="tm"><option value="markup">Markup %</option><option value="margin">Target margin %</option></select><input aria-label="Percent" class="tp" inputmode="decimal" value="'+esc(p)+'"><button type="button" aria-label="Remove this tier">Remove</button>';
+    d.querySelector('.tm').value=mode==='margin'?'margin':'markup';
+    d.querySelector('button').addEventListener('click',function(){d.parentNode.removeChild(d);renumber()});
+    $('tiers').appendChild(d);renumber();
+  }
+  /* Placeholder tiers only. Not a recommendation. */
+  [['0','10','markup','100'],['10','50','markup','70'],['50','200','markup','50'],['200','1000','markup','35'],['1000','','markup','25']].forEach(function(x){addTier(x[0],x[1],x[2],x[3])});
+  $('addTier').addEventListener('click',function(){addTier('','','markup','')});
+  /* Reads the editor. Returns {s} sorted tiers, or {err} html. */
+  function readTiers(){
+    var rows=$('tiers').querySelectorAll('.tier'),raw=[],errs=[];
+    for(var i=0;i<rows.length;i++){
+      var f=rows[i].querySelector('.tf').value,to=rows[i].querySelector('.tt').value,p=rows[i].querySelector('.tp').value;
+      if(String(f).trim()===''&&String(to).trim()===''&&String(p).trim()==='')continue;
+      var fv=parseNum(f),tv=String(to).trim()===''?null:parseNum(to),pv=parseNum(p);
+      if(fv===null)errs.push('Row '+(i+1)+': enter a cost from.');
+      if(String(to).trim()!==''&&tv===null)errs.push('Row '+(i+1)+': cost to is not a number.');
+      if(pv===null)errs.push('Row '+(i+1)+': enter a percent.');
+      raw.push({from:fv===null?NaN:fv,to:tv,mode:rows[i].querySelector('.tm').value==='margin'?'margin':'markup',pct:pv===null?NaN:pv});
+    }
+    if(errs.length)return {err:errs};
+    var s=sortTiers(raw),c=checkTiers(s);
+    if(c.errors.length)return {err:c.errors};
+    return {s:s,warnings:c.warnings};
+  }
+  function errHtml(list){return list.map(function(m){return '<p class="bad">'+esc(m)+'</p>'}).join('')}
+  function warnHtml(r){return (r.warnings||[]).map(function(m){return '<p class="warn">'+esc(m)+'</p>'}).join('')}
+  function tierName(s,i){return 'Tier '+(i+1)+' ('+rangeTxt(s[i])+', '+rateTxt(s[i])+')'}
+  $('runOne').addEventListener('click',function(){
+    var out=$('outOne'),r=readTiers();if(r.err){out.innerHTML=errHtml(r.err);return}
+    var c=parseNum($('oneCost').value);if(c===null||c<0){out.innerHTML='<p class="bad">Enter a part cost of 0 or more.</p>';return}
+    var s=r.s,p=priceCost(s,c);
+    if(p.tier<0){out.innerHTML=warnHtml(r)+'<p class="bad">'+money(c)+' is not in any tier. Check the cost from and cost to values.</p>';return}
+    var t=s[p.tier],calc=t.mode==='margin'?money(c)+' / '+n2(1-t.pct/100):money(c)+' × '+n2(p.mult);
+    var h=warnHtml(r)+'<div class="scroll"><table><tbody><tr><th>Line</th><th>Calculation</th><th>Result</th></tr>'+
+      '<tr><td>Tier hit</td><td>'+esc(tierName(s,p.tier))+'</td><td><b>Tier '+(p.tier+1)+'</b></td></tr>'+
+      '<tr><td>Sell price</td><td>'+calc+'</td><td><b class="ok">'+money(p.sell)+'</b></td></tr>'+
+      '<tr><td>Profit</td><td>'+money(p.sell)+' − '+money(c)+'</td><td><b>'+money(p.profit)+'</b></td></tr>'+
+      '<tr><td>Markup</td><td>'+money(p.profit)+' / '+money(c)+'</td><td><b>'+(p.markup===null?'n/a (cost is $0)':pct(p.markup))+'</b></td></tr>'+
+      '<tr><td>Margin</td><td>'+money(p.profit)+' / '+money(p.sell)+'</td><td><b>'+(p.margin===null?'n/a':pct(p.margin))+'</b></td></tr>'+
+      '</tbody></table></div>';
+    var inv=isInverted(s,p);
+    if(inv!==false)h+='<p class="warn">Price inversion: a cheaper part at the top of a lower tier sells for '+money(inv)+', more than this part. See the inversion check below.</p>';
+    out.innerHTML=h;used();
+  });
+  $('runList').addEventListener('click',function(){
+    var out=$('outList'),r=readTiers();if(r.err){out.innerHTML=errHtml(r.err);return}
+    var L=parseList($('list').value);
+    if(L.bad.length){out.innerHTML='<p class="bad">Line'+(L.bad.length>1?'s ':' ')+L.bad.slice(0,10).join(', ')+(L.bad.length>10?' and more':'')+' could not be read as a cost of 0 or more.</p>';return}
+    if(!L.costs.length){out.innerHTML='<p class="bad">Paste at least one part cost, one per line.</p>';return}
+    var s=r.s,nInv=0,nNone=0;
+    var rows=L.costs.map(function(c){
+      var p=priceCost(s,c);
+      if(p.tier<0){nNone++;return '<tr><td>'+money(c)+'</td><td class="bad">no tier</td><td></td><td></td><td></td><td></td></tr>'}
+      var inv=isInverted(s,p);if(inv!==false)nInv++;
+      return '<tr><td>'+money(c)+'</td><td>'+(p.tier+1)+' <small>'+esc(rangeTxt(s[p.tier]))+'</small></td><td><b>'+money(p.sell)+'</b></td><td>'+(p.markup===null?'n/a':pct(p.markup))+'</td><td>'+(p.margin===null?'n/a':pct(p.margin))+'</td><td>'+(inv!==false?'<span class="warn">sells below '+money(inv)+'</span>':'<span class="ok">ok</span>')+'</td></tr>';
+    }).join('');
+    out.innerHTML=warnHtml(r)+'<p>'+L.costs.length+' cost'+(L.costs.length>1?'s':'')+' tested. '+(nInv?'<span class="warn">'+nInv+' inverted</span>':'<span class="ok">No inversions</span>')+(nNone?', <span class="bad">'+nNone+' in no tier</span>':'')+'.</p><div class="scroll"><table><tbody><tr><th>Cost</th><th>Tier</th><th>Sell price</th><th>Markup</th><th>Margin</th><th>Inversion</th></tr>'+rows+'</tbody></table></div><p style="font-size:14px;opacity:.8">Inverted means a cheaper part at the top of a lower tier sells for the price shown, more than this part.</p>';
+    used();
+  });
+  $('runInv').addEventListener('click',function(){
+    var out=$('outInv'),r=readTiers();if(r.err){out.innerHTML=errHtml(r.err);return}
+    var s=r.s;if(s.length<2){out.innerHTML=warnHtml(r)+'<p class="ok">One tier has no boundaries, so there is nothing to invert.</p>';used();return}
+    var list=inversions(s),n=0;
+    var rows=list.map(function(x){
+      var t=s[x.tier];
+      if(!x.used)return '<tr><td>'+(x.tier+1)+'</td><td>'+money(x.start)+'</td><td colspan="5" class="warn">Never used: lower tiers already cover all of it.</td></tr>';
+      if(!x.inverted)return '<tr><td>'+(x.tier+1)+'</td><td>'+money(x.start)+'</td><td>'+money(x.hiSell)+'</td><td>'+money(x.lowSell)+'</td><td colspan="3" class="ok">No inversion</td></tr>';
+      n++;
+      var need=isFinite(x.needPct)?pct(x.needPct)+(t.mode==='margin'?' margin':' markup'):'n/a';
+      return '<tr><td>'+(x.tier+1)+'</td><td>'+money(x.start)+'</td><td>'+money(x.hiSell)+' <small>top of tier '+(x.hiTier+1)+'</small></td><td>'+money(x.lowSell)+'</td><td class="bad">'+money(x.dip)+'</td><td><b>'+money(x.breakEven)+'</b>'+(x.wholeTier?' <small class="warn">above this tier, so the whole tier sells below '+money(x.hiSell)+'</small>':'')+'</td><td>'+need+'</td></tr>';
+    }).join('');
+    out.innerHTML=warnHtml(r)+'<p>'+(n?'<span class="warn">'+n+' boundar'+(n>1?'ies have':'y has')+' a price inversion.</span>':'<span class="ok">No price inversions found.</span>')+'</p><div class="scroll"><table><tbody><tr><th>Tier</th><th>Starts at cost</th><th>Highest cheaper price</th><th>Lowest price in tier</th><th>Price dip</th><th>Break-even cost</th><th>Rate needed for no dip</th></tr>'+rows+'</tbody></table></div>'+
+      (n?'<p style="font-size:14px;opacity:.8">Costs from the tier start up to the break-even cost sell for less than the highest cheaper price. A floor at the highest cheaper price for those costs, or a smaller step in rate, removes the dip. The rate needed for no dip applies to the whole tier, so it raises every price in it.</p>':'');
+    used();
+  });
+  $('copyCsv').addEventListener('click',function(){
+    var out=$('csvOut'),r=readTiers();if(r.err){out.innerHTML=errHtml(r.err);return}
+    var csv=tiersCsv(r.s);
+    out.innerHTML=warnHtml(r)+'<label for="csvText" style="margin-top:12px">Tier table as CSV (sorted by cost from)</label><textarea id="csvText" rows="'+(r.s.length+2)+'" readonly></textarea><small id="csvMsg"></small>';
+    var ta=$('csvText');ta.value=csv;
+    function fallback(){try{ta.focus();ta.select();var ok=document.execCommand('copy');$('csvMsg').textContent=ok?'Copied to the clipboard.':'Select the text above and copy it.'}catch(e){$('csvMsg').textContent='Select the text above and copy it.'}}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(csv).then(function(){$('csvMsg').textContent='Copied to the clipboard.'},fallback)}else fallback();
+    used();
+  });
+})();
+</script>
+<footer class="wrap"><div class="footer-top"><a class="brand" href="./"><img src="./mark.svg" width="32" height="32" alt=""><span>StockStart<small>BY PROFITPIN</small></span></a><p>Practical software. A clearer way forward.</p><div class="legal-links"><a href="./terms.html">Terms</a><a href="./privacy.html">Privacy</a><a href="./refunds.html">Refunds &amp; cancellation</a><a href="./licenses.html">Third-party notices</a><a href="mailto:support@getstockstart.com">Contact</a></div></div><div class="footer-bottom"><span>© 2026 Profitpin LLC. StockStart.</span><span>ServiceTitan is a trademark of its respective owner. StockStart is independent software and is not affiliated with, endorsed by, or certified by ServiceTitan. It prepares reviewed data; it does not write to your ServiceTitan account.</span></div></footer>
+<script src="/lead-source.js" defer></script><div id="ppg-trial-bar" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:760px;margin:0 auto;background:#173f2c;color:#fff;border-radius:12px;padding:14px 44px 14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.25);font:15px/1.45 system-ui,sans-serif">
+<button type="button" aria-label="Close" onclick="this.parentNode.hidden=true;try{sessionStorage.setItem('ppgbar','x')}catch(e){}" style="position:absolute;top:6px;right:8px;background:none;border:0;color:#fff;font-size:22px;cursor:pointer">&times;</button>
+<strong>See which supplier costs changed against your pricebook export.</strong> No card needed.
+<span style="display:inline-flex;flex-wrap:wrap;gap:10px;margin-top:8px;align-items:center"><a href="https://app.getstockstart.com/signup?utm_source=tool&utm_medium=bar" style="background:#fff;color:#173f2c;padding:8px 14px;border-radius:8px;font-weight:700;text-decoration:none">Start the free 30-day trial</a>
+<a href="https://apps.microsoft.com/detail/9PK7HXBCMQW8?mode=direct&cid=ss-tool-bar" style="color:#fff">or get StockStart from the Microsoft Store</a></span></div>
+<script>(function(){var b=document.getElementById('ppg-trial-bar');if(!b)return;var done=false;function used(){try{var k='pp_used_'+location.pathname;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');if(/^(localhost|127\.)/.test(location.hostname))return;var u='',c='';try{var L=JSON.parse(localStorage.getItem('profitpin_lead')||'null')||{};u=L.utm_source||'';c=/^e-[a-z0-9-]{3,60}$/.test(L.ref||'')?L.ref:''}catch(e){}var p='/tool-used'+location.pathname.replace(/\.html$/,''),h=function(x){return 'https://license.getsaleledger.com/growth/hit?'+new URLSearchParams({s:location.hostname,p:x,f:'0',r:'',u:u,t:String(Date.now())})};new Image().src=h(p);if(c)new Image().src=h('/@co/'+c+p)}catch(e){}}document.addEventListener('ppg-tool-result',used);function show(){if(done)return;done=true;try{if(sessionStorage.getItem('ppgbar'))return}catch(e){}setTimeout(function(){b.hidden=false},2500)}var m=document.querySelector('main')||document.body;var n=0;m.addEventListener('change',function(){if(++n>=4)show()});m.addEventListener('click',function(e){if(e.target.closest('button'))show()});})();</script>
+</body>
+</html>
