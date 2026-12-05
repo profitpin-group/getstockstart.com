@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="./styles.css">
+<title>Drain Cleaning Price Calculator for Plumbers: Flat Rate Task Prices</title>
+<meta name="description" content="Free flat-rate calculator for drain cleaning tasks: sink lines, main lines, hydro-jetting and camera add-ons. Enter labor hours, equipment cost per use, materials and a difficulty multiplier to get a flat price, gross profit, margin and a CSV to copy. Nothing is uploaded.">
+<link rel="canonical" href="https://getstockstart.com/drain-cleaning-price-calculator.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="StockStart"><meta property="og:title" content="Drain Cleaning Price Calculator for Plumbers: Flat Rate Task Prices"><meta property="og:description" content="Free flat-rate calculator for drain cleaning tasks: sink lines, main lines, hydro-jetting and camera add-ons. Enter labor hours, equipment cost per use, materials and a difficulty multiplier to get a flat price, gross profit, margin and a CSV to copy. Nothing is uploaded."><meta property="og:url" content="https://getstockstart.com/drain-cleaning-price-calculator.html">
+<style>
+  .g{max-width:860px;margin:0 auto;padding:40px 20px 80px;line-height:1.6}
+  .g h1{font-size:38px;line-height:1.1;margin:8px 0 14px}.g h2{font-size:24px;margin:40px 0 10px}.g h3{font-size:18px;margin:26px 0 6px}
+  .g p,.g li{max-width:720px}.g ul,.g ol{padding-left:22px}.g li{margin-bottom:7px}
+  .g .lede{font-size:18px;opacity:.85;max-width:720px}
+  .g table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 6px;background:rgba(255,255,255,.55)}
+  .g th,.g td{text-align:left;padding:9px 11px;border-bottom:1px solid rgba(0,0,0,.15);vertical-align:top}.g th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.75;font-weight:600}
+  .g .note{border-left:3px solid currentColor;padding:10px 14px;margin:14px 0;max-width:720px;background:rgba(0,0,0,.04);font-size:15px}
+  .g .formula{font-family:ui-monospace,Consolas,monospace;font-size:15px;background:rgba(0,0,0,.04);padding:10px 14px;border-radius:6px;max-width:720px;overflow-x:auto}
+  .g .cta{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:24px 26px;margin-top:36px;background:rgba(255,255,255,.6)}
+  .g .cta h2{margin-top:0}.g .cta .btn{display:inline-block;padding:11px 20px;border-radius:6px;background:#173e32;color:#fff !important;text-decoration:none;font-weight:600;margin-top:8px}
+  @media print{header,footer,.g .cta{display:none}.g{padding:0}}
+  @media (max-width:560px){.g h1{font-size:30px}}
+</style>
+<style>
+  .tool{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:20px 22px;margin:18px 0;background:rgba(255,255,255,.6)}
+  .tool h2{margin-top:0}.tool h3{margin:20px 0 8px}
+  .tool label{display:block;font-size:14px;font-weight:600;margin:0 0 4px}
+  .tool input,.tool select,.tool textarea{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(0,0,0,.3);border-radius:6px;font:inherit;background:#fff}
+  .tool textarea{font-family:ui-monospace,Consolas,monospace;font-size:13px;min-height:150px;white-space:pre;overflow-x:auto}
+  .tool .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+  .tool small{display:block;font-size:13px;opacity:.75;margin-top:3px}
+  .tool button{margin-top:14px;padding:11px 20px;border:0;border-radius:6px;background:#173e32;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+  .tool .tasks{width:100%;border-collapse:collapse;min-width:640px}
+  .tool .tasks th,.tool .tasks td{padding:5px 4px;border-bottom:0}
+  .tool .tasks td:first-child{min-width:200px}
+  .tool .tasks input{padding:7px 8px}
+  .tool .tasks button,.tool button.sec{margin-top:0;padding:8px 12px;background:transparent;color:inherit;border:1px solid rgba(0,0,0,.3);font-weight:600}
+  .tool button.sec{margin-top:4px}
+  .result{margin-top:16px}.result table{margin-top:6px}
+  .ok{color:#1d5c3f;font-weight:600}.bad{color:#7a2626;font-weight:600}.warn{color:#7a5310;font-weight:600}
+  .scroll{overflow-x:auto}
+  @media print{.tool button{display:none}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Drain cleaning flat rate price calculator", "url": "https://getstockstart.com/drain-cleaning-price-calculator.html", "description": "Free flat-rate calculator for drain cleaning tasks: sink lines, main lines, hydro-jetting and camera add-ons. Enter labor hours, equipment cost per use, materials and a difficulty multiplier to get a flat price, gross profit, margin and a CSV to copy. Nothing is uploaded.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Profitpin LLC"}}</script>
+<link rel="apple-touch-icon" href="/icon-512.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I set a flat rate price for a drain cleaning task?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply the task's expected labor hours by its difficulty multiplier to get adjusted hours. Bill the adjusted hours at your hourly rate, then add the equipment cost per use and the materials, priced with your markup or target margin. If you would rather price the whole task to one gross margin, divide the task's total cost by (1 minus the target margin). The result is the flat price."}}, {"@type": "Question", "name": "What should I put in equipment cost per use?", "acceptedAnswer": {"@type": "Answer", "text": "Your own estimate of what one use of the machine costs you, for example cutter heads and cable wear, jetter fuel and nozzle wear, or camera wear and repairs spread over the uses you expect. This page does not suggest a figure. One way to estimate it is a cost divided by the number of jobs it lasts."}}, {"@type": "Question", "name": "How does the after-hours multiplier work?", "acceptedAnswer": {"@type": "Answer", "text": "It multiplies each standard flat price to give a second, after-hours price. Costs stay the same, so the extra price is all gross profit. If your after-hours labor costs you more, for example overtime, run the calculator again with that higher loaded labor cost."}}, {"@type": "Question", "name": "What is the difficulty multiplier for?", "acceptedAnswer": {"@type": "Answer", "text": "It scales the labor hours for a task that takes longer than the base version, such as a main line reached through a roof vent instead of a cleanout. A multiplier of 1.25 turns 2 hours into 2.5. Leave it blank or at 1 when it does not apply. Equipment and materials are not scaled."}}, {"@type": "Question", "name": "Can I import the CSV straight into ServiceTitan?", "acceptedAnswer": {"@type": "Answer", "text": "The CSV is plain text with one row per task, for you to paste into a spreadsheet and copy into your own pricebook layout. It is not formatted as a ServiceTitan import file. StockStart itself works with materials costs from supplier invoices, not with service task prices."}}]}</script>
+</head>
+<body><div id="ppg-home-strip" style="background:#173f2c;color:#fff;font:600 15px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;padding:10px 16px;text-align:center;display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;align-items:center"><span>Free 30-day trial. No card, no automatic charge.</span><a href="https://app.getstockstart.com/signup?utm_source=home&utm_medium=strip" style="background:#fff;color:#173f2c;padding:7px 14px;border-radius:6px;text-decoration:none;font-weight:700">Start free trial</a><a href="https://apps.microsoft.com/detail/9PK7HXBCMQW8?mode=direct&amp;cid=ss-strip-drain-cleaning-price-calculator" style="color:#fff;text-decoration:underline;text-underline-offset:3px">or get it from the Microsoft Store</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header wrap"><a class="brand" href="./" aria-label="StockStart home"><img src="./mark.svg" width="38" height="38" alt=""><span>StockStart<small>BY PROFITPIN</small></span></a><nav aria-label="Main navigation"><a href="./#product">The product</a><a href="./#how-it-works">How it works</a><a href="./#pricing">Pricing</a><a href="./#questions">Questions</a></nav><a class="button small dark" href="https://app.getstockstart.com/signup">Start free trial <span aria-hidden="true">↗</span></a></header>
+<main class="g" id="main">
+  <p class="eyebrow"><span class="dot"></span> STOCKSTART · FREE TOOL</p>
+  <h1>Drain cleaning price calculator.</h1>
+  <p class="lede">Set flat-rate prices for your drain cleaning tasks from your own numbers: labor hours, what each use of the machine costs you, materials and a difficulty multiplier for the harder versions. See the flat price, gross profit and margin for every task, an optional after-hours price, and a CSV you can copy into your pricebook spreadsheet. It runs in your browser. Nothing is uploaded and there is no sign-up.</p>
+
+  <div class="tool" id="calc">
+    <h2>Price your drain cleaning tasks</h2>
+    <h3>Tasks</h3>
+    <p style="margin:0 0 8px;font-size:14px;opacity:.8">The starting rows and numbers are placeholders to show how the table works, not suggested hours, costs or prices. Replace them with your own, add the tasks you sell and remove the ones you do not.</p>
+    <div class="scroll"><table class="tasks"><thead><tr><th>Task name</th><th>Labor hours</th><th>Equipment cost per use ($)</th><th>Materials ($)</th><th>Difficulty ×</th><th></th></tr></thead><tbody id="tasks"></tbody></table></div>
+    <small>Equipment cost per use is your own estimate of cutter heads and cable wear, jetter fuel and wear, camera wear and similar, per job. Difficulty × scales the labor hours only; leave it blank for 1.</small>
+    <button type="button" class="sec" id="addTask" style="margin-top:10px">+ Add a task</button>
+
+    <h3>Rates and pricing</h3>
+    <div class="grid">
+      <div><label for="rate">Billable labor rate ($/hour)</label><input id="rate" value="150" inputmode="decimal"><small>What you charge per hour.</small></div>
+      <div><label for="loaded">Loaded labor cost ($/hour)</label><input id="loaded" value="45" inputmode="decimal"><small>Wage plus burden. Used for gross profit.</small></div>
+      <div><label for="mode">Price tasks by</label><select id="mode"><option value="markup">Billable rate + markup on equipment and materials</option><option value="margin">Billable rate + target margin on equipment and materials</option><option value="job">Target gross margin on the whole task</option></select></div>
+      <div><label for="pctIn" id="pctLabel">Markup on equipment and materials (%)</label><input id="pctIn" value="50" inputmode="decimal"><small id="pctHelp">Percent added to equipment and materials cost.</small></div>
+      <div><label for="ah">After-hours multiplier (optional)</label><input id="ah" value="1.5" inputmode="decimal"><small>Multiplies each flat price for an after-hours column. Blank or 1 to skip.</small></div>
+      <div><label for="rnd">Round prices up to</label><select id="rnd"><option value="0">No rounding (to the cent)</option><option value="1">Next $1</option><option value="5">Next $5</option><option value="10">Next $10</option></select></div>
+    </div>
+    <button type="button" id="run">Calculate flat prices</button>
+    <div class="result" id="out" aria-live="polite"></div>
+  </div>
+  <div class="note">This does the arithmetic on the numbers you enter. Results are rounded to the cent unless you pick a rounding step. It is not financial, legal or tax advice, and none of the starting values is a recommendation, a typical figure or a market price.</div>
+
+  <h2>How the flat price is calculated</h2>
+  <p>Each task's labor hours are scaled by its difficulty multiplier. You can then price the task in one of three ways: bill the adjusted hours at your billable rate and add equipment and materials with a markup, bill the hours and price equipment and materials to a target margin, or ignore the billable rate and price the whole task to one target gross margin on its total cost.</p>
+  <p class="formula">adjusted hours = labor hours × difficulty (blank = 1)<br>equipment + materials = equipment cost per use + materials<br>task cost = adjusted hours × loaded cost + equipment + materials<br><br>by markup:&nbsp;&nbsp;price = adjusted hours × billable rate + (equipment + materials) × (1 + markup)<br>by margin:&nbsp;&nbsp;price = adjusted hours × billable rate + (equipment + materials) / (1 − margin)<br>whole task: price = task cost / (1 − target gross margin)<br><br>flat price = price, rounded up to your step (if any)<br>after-hours price = price × after-hours multiplier, rounded up to your step (if any)<br>gross profit = flat price − task cost<br>gross margin = gross profit / flat price</p>
+  <p>The after-hours price uses the same task cost, so the whole difference is gross profit. If your after-hours labor costs more (overtime or call-out pay), run the calculator again with that loaded cost.</p>
+
+  <h3>Worked example</h3>
+  <p>These numbers are made up for the example. They are not a suggestion, not a typical price and not a statement of how long any job takes. Billable rate $150.00 an hour, loaded labor cost $45.00 an hour, a 50% markup on equipment and materials, an after-hours multiplier of 1.5 and no rounding. The task is a main line with no cleanout, cleared through a roof vent: 2.5 labor hours, a difficulty multiplier of 1.2, $35.00 equipment cost per use and $20.00 of materials.</p>
+  <div class="scroll"><table><tbody>
+    <tr><th>Step</th><th>Calculation</th><th>Result</th></tr>
+    <tr><td>Adjusted hours</td><td>2.5 × 1.2</td><td>3</td></tr>
+    <tr><td>Labor price</td><td>3 × $150.00</td><td>$450.00</td></tr>
+    <tr><td>Equipment + materials price</td><td>($35.00 + $20.00) × 1.50</td><td>$82.50</td></tr>
+    <tr><td><b>Flat price</b></td><td>$450.00 + $82.50</td><td><b>$532.50</b></td></tr>
+    <tr><td>Task cost</td><td>(3 × $45.00) + $35.00 + $20.00</td><td>$190.00</td></tr>
+    <tr><td><b>Gross profit</b></td><td>$532.50 − $190.00</td><td><b>$342.50</b></td></tr>
+    <tr><td>Gross margin</td><td>$342.50 / $532.50</td><td>64.32%</td></tr>
+    <tr><td>After-hours price</td><td>$532.50 × 1.5</td><td>$798.75</td></tr>
+    <tr><td>After-hours gross profit</td><td>$798.75 − $190.00</td><td>$608.75 (76.21%)</td></tr>
+  </tbody></table></div>
+  <p>Priced instead to a 60% target gross margin on the whole task, the same task would be $190.00 / 0.40 = $475.00, with gross profit of $285.00. The full made-up task list, priced with the settings above, comes out like this:</p>
+  <div class="scroll"><table><tbody>
+    <tr><th>Task</th><th>Hours × difficulty</th><th>Equipment + materials</th><th>Flat price</th><th>Gross profit</th><th>Margin</th></tr>
+    <tr><td>Sink line clearing</td><td>1 × 1</td><td>$15.00 + $5.00</td><td>$180.00</td><td>$115.00</td><td>63.89%</td></tr>
+    <tr><td>Main line via cleanout</td><td>1.5 × 1</td><td>$35.00 + $0.00</td><td>$277.50</td><td>$175.00</td><td>63.06%</td></tr>
+    <tr><td>Main line, no cleanout (roof vent)</td><td>2.5 × 1.2</td><td>$35.00 + $20.00</td><td>$532.50</td><td>$342.50</td><td>64.32%</td></tr>
+    <tr><td>Hydro-jetting</td><td>3 × 1</td><td>$60.00 + $0.00</td><td>$540.00</td><td>$345.00</td><td>63.89%</td></tr>
+    <tr><td>Camera inspection add-on</td><td>0.75 × 1</td><td>$25.00 + $0.00</td><td>$150.00</td><td>$91.25</td><td>60.83%</td></tr>
+  </tbody></table></div>
+
+  <h2>Things to check before the prices go in your pricebook</h2>
+  <ul>
+    <li><b>Equipment is a real cost.</b> Cables, cutter heads, jetter nozzles and camera repairs wear out. If you leave equipment cost per use at 0, gross profit looks higher than it is.</li>
+    <li><b>Add-ons are their own rows.</b> A camera inspection sold with a main line clearing can be priced as its own task so it can be added or left off.</li>
+    <li><b>Harder access, higher hours.</b> Use the difficulty multiplier, or a separate task row, for the versions of a job that take longer, so the easy version does not carry the hard one.</li>
+    <li><b>Whole-task margin ignores your hourly rate.</b> In that mode the billable rate is not used. Compare both modes on the same tasks to see which price you are comfortable with.</li>
+  </ul>
+
+  <h2>Related calculators</h2>
+  <p>Your billable rate and loaded cost come from the <a href="https://getstockstart.com/hvac-labor-rate-calculator.html">HVAC &amp; plumbing labor rate calculator</a>. For other repeat tasks, use the <a href="https://getstockstart.com/flat-rate-pricing-calculator.html">flat rate pricing calculator</a>, and to set what you charge just to show up, the <a href="https://getstockstart.com/service-call-fee-calculator.html">service call fee calculator</a>.</p>
+
+  <h2>Questions</h2>
+  <h3>How do I set a flat rate price for a drain cleaning task?</h3>
+  <p>Multiply the task's expected labor hours by its difficulty multiplier to get adjusted hours. Bill the adjusted hours at your hourly rate, then add the equipment cost per use and the materials, priced with your markup or target margin. If you would rather price the whole task to one gross margin, divide the task's total cost by (1 minus the target margin). The result is the flat price.</p>
+  <h3>What should I put in equipment cost per use?</h3>
+  <p>Your own estimate of what one use of the machine costs you, for example cutter heads and cable wear, jetter fuel and nozzle wear, or camera wear and repairs spread over the uses you expect. This page does not suggest a figure. One way to estimate it is a cost divided by the number of jobs it lasts.</p>
+  <h3>How does the after-hours multiplier work?</h3>
+  <p>It multiplies each standard flat price to give a second, after-hours price. Costs stay the same, so the extra price is all gross profit. If your after-hours labor costs you more, for example overtime, run the calculator again with that higher loaded labor cost.</p>
+  <h3>What is the difficulty multiplier for?</h3>
+  <p>It scales the labor hours for a task that takes longer than the base version, such as a main line reached through a roof vent instead of a cleanout. A multiplier of 1.25 turns 2 hours into 2.5. Leave it blank or at 1 when it does not apply. Equipment and materials are not scaled.</p>
+  <h3>Can I import the CSV straight into ServiceTitan?</h3>
+  <p>The CSV is plain text with one row per task, for you to paste into a spreadsheet and copy into your own pricebook layout. It is not formatted as a ServiceTitan import file. StockStart itself works with materials costs from supplier invoices, not with service task prices.</p>
+
+  <div class="cta">
+    <p class="eyebrow"><span class="dot"></span> FROM THE INVOICE ITSELF</p>
+    <h2>Keep your materials costs current in your pricebook.</h2>
+    <p>StockStart reads your supplier invoices against your exported ServiceTitan pricebook and shows which material costs changed, old cost next to new, for you to review and import yourself. $129.00/month, 30-day trial, no card required. Not affiliated with ServiceTitan.</p>
+    <a class="btn" href="https://app.getstockstart.com/signup?utm_source=drain-cleaning-calculator&utm_medium=cta">Start your free trial ↗</a>
+  </div>
+</main>
+<script>
+function parseNum(v){var s=String(v==null?'':v).replace(/[\s$,%]/g,'');if(s===''||!/^-?\d*\.?\d+$/.test(s))return null;return Number(s)}
+function money(v){return '$'+(Math.round(v*100)/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function pct(v){return (Math.round(v*100)/100).toLocaleString('en-US',{maximumFractionDigits:2})+'%'}
+function cents(v){return Math.round(v*100)/100}
+function roundUp(v,step){v=cents(v);if(!step)return v;return Math.ceil(v/step-1e-9)*step}
+/* Pure math. t = {hours, equip, materials, diff}; g = {rate, loaded, mode:'markup'|'margin'|'job', pct, ah, step}. Whole-number percents. */
+function drainTaskPrice(t,g){
+  var adjHours=t.hours*t.diff;
+  var em=t.equip+t.materials;
+  var laborCost=adjHours*g.loaded;
+  var cost=laborCost+em;
+  var laborPrice=g.mode==='job'?0:adjHours*g.rate;
+  var emPrice=g.mode==='job'?0:(g.mode==='margin'?em/(1-g.pct/100):em*(1+g.pct/100));
+  var base=g.mode==='job'?cost/(1-g.pct/100):laborPrice+emPrice;
+  var price=roundUp(base,g.step);
+  var gp=price-cost;
+  var ahPrice=roundUp(base*g.ah,g.step);
+  var ahGp=ahPrice-cost;
+  return {adjHours:adjHours,em:em,laborCost:laborCost,cost:cost,laborPrice:laborPrice,emPrice:emPrice,base:base,price:price,gp:gp,margin:price>0?gp/price*100:0,ahPrice:ahPrice,ahGp:ahGp,ahMargin:ahPrice>0?ahGp/ahPrice*100:0};
+}
+function csvCell(v){var s=String(v);return /[",\n\r]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s}
+function drainCsv(rows,showAh){
+  var head=['Task','Adjusted hours','Equipment cost','Materials cost','Task cost','Flat price','Gross profit','Gross margin %'];
+  if(showAh)head.push('After-hours price','After-hours gross profit');
+  var lines=[head.map(csvCell).join(',')];
+  rows.forEach(function(x){
+    var r=x.r,c=[x.name,cents(r.adjHours),cents(x.equip).toFixed(2),cents(x.materials).toFixed(2),cents(r.cost).toFixed(2),cents(r.price).toFixed(2),cents(r.gp).toFixed(2),cents(r.margin).toFixed(2)];
+    if(showAh)c.push(cents(r.ahPrice).toFixed(2),cents(r.ahGp).toFixed(2));
+    lines.push(c.map(csvCell).join(','));
+  });
+  return lines.join('\n');
+}
+if(typeof module!=='undefined')module.exports={drainTaskPrice:drainTaskPrice,drainCsv:drainCsv,parseNum:parseNum,money:money,roundUp:roundUp};
+if(typeof document!=='undefined')(function(){
+  function $(id){return document.getElementById(id)}
+  function used(){try{document.dispatchEvent(new Event('ppg-tool-result'))}catch(e){}}
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function n2(v){return (Math.round(v*100)/100).toLocaleString('en-US',{maximumFractionDigits:2})}
+  function addTask(name,hours,equip,mat,diff){
+    var tr=document.createElement('tr');tr.className='task';
+    tr.innerHTML='<td><input aria-label="Task name" class="tn" value="'+esc(name)+'"></td>'+
+      '<td><input aria-label="Labor hours" class="th" inputmode="decimal" value="'+esc(hours)+'"></td>'+
+      '<td><input aria-label="Equipment cost per use ($)" class="te" inputmode="decimal" value="'+esc(equip)+'"></td>'+
+      '<td><input aria-label="Materials ($)" class="tm" inputmode="decimal" value="'+esc(mat)+'"></td>'+
+      '<td><input aria-label="Difficulty multiplier" class="td" inputmode="decimal" value="'+esc(diff)+'" placeholder="1"></td>'+
+      '<td><button type="button" aria-label="Remove this task">Remove</button></td>';
+    tr.querySelector('button').addEventListener('click',function(){tr.parentNode.removeChild(tr)});
+    $('tasks').appendChild(tr);
+  }
+  [['Sink line clearing','1','15','5',''],['Main line via cleanout','1.5','35','0',''],['Main line, no cleanout (roof vent)','2.5','35','20','1.2'],['Hydro-jetting','3','60','0',''],['Camera inspection add-on','0.75','25','0','']].forEach(function(x){addTask(x[0],x[1],x[2],x[3],x[4])});
+  $('addTask').addEventListener('click',function(){addTask('','','','','')});
+  function syncMode(){
+    var m=$('mode').value;
+    $('pctLabel').textContent=m==='job'?'Target gross margin on the task (%)':m==='margin'?'Target margin on equipment and materials (%)':'Markup on equipment and materials (%)';
+    $('pctHelp').textContent=m==='job'?'As a percent of the flat price. Must be below 100%. The billable rate is not used.':m==='margin'?'As a percent of their price. Must be below 100%.':'Percent added to equipment and materials cost.';
+  }
+  $('mode').addEventListener('change',syncMode);syncMode();
+  $('run').addEventListener('click',function(){
+    var out=$('out'),bad=function(m){out.innerHTML='<p class="bad">'+m+'</p>'};
+    var mode=$('mode').value;if(mode!=='margin'&&mode!=='job')mode='markup';
+    var rate=parseNum($('rate').value),loaded=parseNum($('loaded').value),p=parseNum($('pctIn').value),ah=parseNum($('ah').value),step=Number($('rnd').value)||0;
+    if(String($('ah').value).trim()==='')ah=1;
+    if(mode!=='job'&&(rate===null||rate<0))return bad('Enter a billable labor rate of 0 or more.');
+    if(mode==='job'&&rate===null)rate=0;
+    if(loaded===null||loaded<0)return bad('Enter a loaded labor cost of 0 or more.');
+    if(mode==='markup'){if(p===null||p<0)return bad('Enter a markup of 0% or more.')}
+    else if(p===null||p<0||p>=100)return bad('Enter a target margin of 0% or more and below 100%.');
+    if(ah===null||ah<=0)return bad('Enter an after-hours multiplier above 0, or leave it blank.');
+    var g={rate:rate,loaded:loaded,mode:mode,pct:p,ah:ah,step:step};
+    var rows=[],trs=$('tasks').querySelectorAll('.task');
+    for(var j=0;j<trs.length;j++){
+      var q=function(c){return trs[j].querySelector(c).value};
+      var nm=q('.tn').trim(),hr=q('.th'),er=q('.te'),mr=q('.tm'),dr=q('.td');
+      if(!nm&&String(hr).trim()===''&&String(er).trim()===''&&String(mr).trim()==='')continue;
+      var label='task '+(j+1)+(nm?' ('+esc(nm)+')':'');
+      var h=parseNum(hr),e=String(er).trim()===''?0:parseNum(er),m=String(mr).trim()===''?0:parseNum(mr),d=String(dr).trim()===''?1:parseNum(dr);
+      if(h===null||h<0)return bad('Enter labor hours of 0 or more for '+label+'.');
+      if(e===null||e<0)return bad('Enter an equipment cost of 0 or more for '+label+'.');
+      if(m===null||m<0)return bad('Enter a materials cost of 0 or more for '+label+'.');
+      if(d===null||d<=0)return bad('Enter a difficulty multiplier above 0 for '+label+', or leave it blank.');
+      rows.push({name:nm||('Task '+(j+1)),hours:h,equip:e,materials:m,diff:d,r:drainTaskPrice({hours:h,equip:e,materials:m,diff:d},g)});
+    }
+    if(!rows.length)return bad('Add at least one task with labor hours.');
+    var showAh=ah!==1;
+    var hd='<tr><th>Task</th><th>Adj. hours</th><th>Task cost</th><th>Flat price</th><th>Gross profit</th><th>Margin</th>'+(showAh?'<th>After-hours price</th><th>After-hours GP</th>':'')+'</tr>';
+    var body=rows.map(function(x){var r=x.r;return '<tr><td>'+esc(x.name)+'</td><td>'+n2(r.adjHours)+'</td><td>'+money(r.cost)+'</td><td><b>'+money(r.price)+'</b></td><td><span class="'+(r.gp>=0?'ok':'bad')+'">'+money(r.gp)+'</span></td><td>'+pct(r.margin)+'</td>'+(showAh?'<td>'+money(r.ahPrice)+'</td><td>'+money(r.ahGp)+'</td>':'')+'</tr>'}).join('');
+    var f=rows[0],r=f.r,how;
+    if(mode==='job')how=money(r.cost)+' / '+n2(1-p/100);
+    else how=n2(r.adjHours)+' h × '+money(rate)+' + '+money(r.em)+(mode==='margin'?' / '+n2(1-p/100):' × '+n2(1+p/100));
+    var h='<h3>Flat prices</h3><div class="scroll"><table><tbody>'+hd+body+'</tbody></table></div>'+
+      '<p style="font-size:14px;opacity:.8;margin:4px 0 0">Math for '+esc(f.name)+': task cost = '+n2(r.adjHours)+' h × '+money(loaded)+' + '+money(f.equip)+' + '+money(f.materials)+' = '+money(r.cost)+'; price = '+how+' = '+money(cents(r.base))+(step?' → rounded up to '+money(r.price):'')+(showAh?'; after-hours = '+money(cents(r.base))+' × '+n2(ah)+(step?', rounded up':'')+' = '+money(r.ahPrice):'')+'.</p>';
+    if(rows.some(function(x){return x.r.gp<0}))h+='<p class="bad">At least one task has a negative gross profit at these settings.</p>';
+    if(loaded===0)h+='<p class="warn">Loaded labor cost is 0, so gross profit does not subtract any labor cost.</p>';
+    if(showAh&&ah<1)h+='<p class="warn">The after-hours multiplier is below 1, so after-hours prices are lower than standard prices.</p>';
+    h+='<h3>Pricebook-ready CSV</h3><p style="font-size:14px;opacity:.8;margin:0 0 6px">One row per task. Paste it into a spreadsheet, then copy the columns into your own pricebook layout. It is not a ServiceTitan import file.</p>'+
+      '<textarea id="csv" readonly aria-label="CSV of task prices"></textarea><button type="button" id="copyCsv">Copy CSV</button> <span id="copyMsg" aria-live="polite" style="font-size:14px;margin-left:8px"></span>';
+    out.innerHTML=h;
+    $('csv').value=drainCsv(rows,showAh);
+    $('copyCsv').addEventListener('click',function(){
+      var ta=$('csv'),msg=$('copyMsg');
+      function fallback(){try{ta.focus();ta.select();var ok=document.execCommand('copy');msg.textContent=ok?'Copied.':'Select the text and copy it.'}catch(e){msg.textContent='Select the text and copy it.'}}
+      if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(ta.value).then(function(){msg.textContent='Copied.'},fallback);else fallback();
+    });
+    used();
+  });
+})();
+</script>
+<footer class="wrap"><div class="footer-top"><a class="brand" href="./"><img src="./mark.svg" width="32" height="32" alt=""><span>StockStart<small>BY PROFITPIN</small></span></a><p>Practical software. A clearer way forward.</p><div class="legal-links"><a href="./terms.html">Terms</a><a href="./privacy.html">Privacy</a><a href="./refunds.html">Refunds &amp; cancellation</a><a href="./licenses.html">Third-party notices</a><a href="mailto:support@getstockstart.com">Contact</a></div></div><div class="footer-bottom"><span>© 2026 Profitpin LLC. StockStart.</span><span>ServiceTitan is a trademark of its respective owner. StockStart is independent software and is not affiliated with, endorsed by, or certified by ServiceTitan. It prepares reviewed data; it does not write to your ServiceTitan account.</span></div></footer>
+<script src="/lead-source.js" defer></script><div id="ppg-trial-bar" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:760px;margin:0 auto;background:#173f2c;color:#fff;border-radius:12px;padding:14px 44px 14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.25);font:15px/1.45 system-ui,sans-serif">
+<button type="button" aria-label="Close" onclick="this.parentNode.hidden=true;try{sessionStorage.setItem('ppgbar','x')}catch(e){}" style="position:absolute;top:6px;right:8px;background:none;border:0;color:#fff;font-size:22px;cursor:pointer">&times;</button>
+<strong>See which supplier costs changed against your pricebook export.</strong> No card needed.
+<span style="display:inline-flex;flex-wrap:wrap;gap:10px;margin-top:8px;align-items:center"><a href="https://app.getstockstart.com/signup?utm_source=tool&utm_medium=bar" style="background:#fff;color:#173f2c;padding:8px 14px;border-radius:8px;font-weight:700;text-decoration:none">Start the free 30-day trial</a>
+<a href="https://apps.microsoft.com/detail/9PK7HXBCMQW8?mode=direct&cid=ss-tool-bar" style="color:#fff">or get StockStart from the Microsoft Store</a></span></div>
+<script>(function(){var b=document.getElementById('ppg-trial-bar');if(!b)return;var done=false;function used(){try{var k='pp_used_'+location.pathname;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');if(/^(localhost|127\.)/.test(location.hostname))return;var u='',c='';try{var L=JSON.parse(localStorage.getItem('profitpin_lead')||'null')||{};u=L.utm_source||'';c=/^e-[a-z0-9-]{3,60}$/.test(L.ref||'')?L.ref:''}catch(e){}var p='/tool-used'+location.pathname.replace(/\.html$/,''),h=function(x){return 'https://license.getsaleledger.com/growth/hit?'+new URLSearchParams({s:location.hostname,p:x,f:'0',r:'',u:u,t:String(Date.now())})};new Image().src=h(p);if(c)new Image().src=h('/@co/'+c+p)}catch(e){}}document.addEventListener('ppg-tool-result',used);function show(){if(done)return;done=true;try{if(sessionStorage.getItem('ppgbar'))return}catch(e){}setTimeout(function(){b.hidden=false},2500)}var m=document.querySelector('main')||document.body;var n=0;m.addEventListener('change',function(){if(++n>=4)show()});m.addEventListener('click',function(e){if(e.target.closest('button'))show()});})();</script>
+</body>
+</html>

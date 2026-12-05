@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="./styles.css">
+<title>Technician Commission &amp; Spiff Calculator for HVAC, Plumbing &amp; Electrical</title>
+<meta name="description" content="Free calculator for technician commission and spiffs on a flat-rate job: hourly pay, commission on the full sale or on the sale minus materials, spiff and payroll burden. See tech earnings, what is left for the company and up to 3 pay plans side by side. Nothing is uploaded.">
+<link rel="canonical" href="https://getstockstart.com/technician-commission-calculator.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="StockStart"><meta property="og:title" content="Technician Commission &amp; Spiff Calculator for HVAC, Plumbing &amp; Electrical"><meta property="og:description" content="Free calculator for technician commission and spiffs on a flat-rate job: hourly pay, commission on the full sale or on the sale minus materials, spiff and payroll burden. See tech earnings, what is left for the company and up to 3 pay plans side by side. Nothing is uploaded."><meta property="og:url" content="https://getstockstart.com/technician-commission-calculator.html">
+<style>
+  .g{max-width:860px;margin:0 auto;padding:40px 20px 80px;line-height:1.6}
+  .g h1{font-size:38px;line-height:1.1;margin:8px 0 14px}.g h2{font-size:24px;margin:40px 0 10px}.g h3{font-size:18px;margin:26px 0 6px}
+  .g p,.g li{max-width:720px}.g ul,.g ol{padding-left:22px}.g li{margin-bottom:7px}
+  .g .lede{font-size:18px;opacity:.85;max-width:720px}
+  .g table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 6px;background:rgba(255,255,255,.55)}
+  .g th,.g td{text-align:left;padding:9px 11px;border-bottom:1px solid rgba(0,0,0,.15);vertical-align:top}.g th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.75;font-weight:600}
+  .g .note{border-left:3px solid currentColor;padding:10px 14px;margin:14px 0;max-width:720px;background:rgba(0,0,0,.04);font-size:15px}
+  .g .formula{font-family:ui-monospace,Consolas,monospace;font-size:15px;background:rgba(0,0,0,.04);padding:10px 14px;border-radius:6px;max-width:720px;overflow-x:auto}
+  .g .cta{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:24px 26px;margin-top:36px;background:rgba(255,255,255,.6)}
+  .g .cta h2{margin-top:0}.g .cta .btn{display:inline-block;padding:11px 20px;border-radius:6px;background:#173e32;color:#fff !important;text-decoration:none;font-weight:600;margin-top:8px}
+  @media print{header,footer,.g .cta{display:none}.g{padding:0}}
+  @media (max-width:560px){.g h1{font-size:30px}}
+</style>
+<style>
+  .tool{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:20px 22px;margin:18px 0;background:rgba(255,255,255,.6)}
+  .tool h2{margin-top:0}.tool h3{margin:20px 0 8px}
+  .tool label{display:block;font-size:14px;font-weight:600;margin:0 0 4px}
+  .tool input,.tool select{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(0,0,0,.3);border-radius:6px;font:inherit;background:#fff}
+  .tool .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+  .tool small{display:block;font-size:13px;opacity:.75;margin-top:3px}
+  .tool button{margin-top:14px;padding:11px 20px;border:0;border-radius:6px;background:#173e32;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+  .tool .plan{border-top:1px solid rgba(0,0,0,.12);padding-top:12px;margin-top:12px}
+  .tool .plan h4{margin:0 0 8px;font-size:15px}
+  .result{margin-top:16px}.result table{margin-top:6px}
+  .ok{color:#1d5c3f;font-weight:600}.bad{color:#7a2626;font-weight:600}.warn{color:#7a5310;font-weight:600}
+  .scroll{overflow-x:auto}
+  @media print{.tool button{display:none}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Technician commission and spiff calculator", "url": "https://getstockstart.com/technician-commission-calculator.html", "description": "Free calculator for technician commission and spiffs on a flat-rate job: hourly pay, commission on the full sale or on the sale minus materials, spiff and payroll burden. See tech earnings, what is left for the company and up to 3 pay plans side by side. Nothing is uploaded.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Profitpin LLC"}}</script>
+<link rel="apple-touch-icon" href="/icon-512.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate a technician's commission on a flat-rate job?", "acceptedAnswer": {"@type": "Answer", "text": "Pick the commission base: the full sale, or the sale minus materials. Multiply that base by the commission percent. Add the tech's hourly pay (hourly wage times hours on the job) and any flat spiff to get the tech's earnings for the job."}}, {"@type": "Question", "name": "What does the company keep after paying the tech?", "acceptedAnswer": {"@type": "Answer", "text": "This calculator takes the job price and subtracts materials, other job costs, and the tech's total pay plus payroll burden on that pay. What is left is the company's gross profit on the job. Divide it by the job price for the gross margin. Overhead such as rent, trucks and office staff is not subtracted."}}, {"@type": "Question", "name": "Should commission be paid on the full sale or on the sale minus materials?", "acceptedAnswer": {"@type": "Answer", "text": "This page does not recommend either. It shows the math for both so you can compare them with your own numbers. Paying on the sale minus materials means the commission does not grow when materials cost more; paying on the full sale does."}}, {"@type": "Question", "name": "What payroll burden percent should I enter?", "acceptedAnswer": {"@type": "Answer", "text": "Enter your own figure. Burden is what your company pays on top of wages, such as employer payroll taxes, workers' compensation and benefits, as a percent of pay. This page does not supply a typical value. Your payroll provider or accountant can help you work out yours."}}, {"@type": "Question", "name": "Does this calculator work out overtime?", "acceptedAnswer": {"@type": "Answer", "text": "No. It looks at one job, not a workweek. Under the federal Fair Labor Standards Act, commissions are generally included in the regular rate used for overtime (29 CFR 778.117 to 778.122), and overtime depends on all hours and pay in the workweek. Check federal and state rules with your own payroll or employment law advisor."}}]}</script>
+</head>
+<body><div id="ppg-home-strip" style="background:#173f2c;color:#fff;font:600 15px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;padding:10px 16px;text-align:center;display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;align-items:center"><span>Free 30-day trial. No card, no automatic charge.</span><a href="https://app.getstockstart.com/signup?utm_source=home&utm_medium=strip" style="background:#fff;color:#173f2c;padding:7px 14px;border-radius:6px;text-decoration:none;font-weight:700">Start free trial</a><a href="https://apps.microsoft.com/detail/9PK7HXBCMQW8?mode=direct&amp;cid=ss-strip-technician-commission-calc" style="color:#fff;text-decoration:underline;text-underline-offset:3px">or get it from the Microsoft Store</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header wrap"><a class="brand" href="./" aria-label="StockStart home"><img src="./mark.svg" width="38" height="38" alt=""><span>StockStart<small>BY PROFITPIN</small></span></a><nav aria-label="Main navigation"><a href="./#product">The product</a><a href="./#how-it-works">How it works</a><a href="./#pricing">Pricing</a><a href="./#questions">Questions</a></nav><a class="button small dark" href="https://app.getstockstart.com/signup">Start free trial <span aria-hidden="true">↗</span></a></header>
+<main class="g" id="main">
+  <p class="eyebrow"><span class="dot"></span> STOCKSTART · FREE TOOL</p>
+  <h1>Technician commission and spiff calculator.</h1>
+  <p class="lede">Work out what a technician earns on a flat-rate job, from hourly pay, commission and a spiff, and what is left for the company after that pay, payroll burden, materials and other job costs. Compare up to three pay plans on the same job. It uses only the numbers you enter, runs in your browser, and nothing is uploaded.</p>
+
+  <div class="tool" id="calc">
+    <h2>Work out tech pay on one job</h2>
+    <h3>The job</h3>
+    <div class="grid">
+      <div><label for="price">Job price ($)</label><input id="price" value="1800" inputmode="decimal"><small>The flat-rate price the customer pays.</small></div>
+      <div><label for="mat">Materials cost ($)</label><input id="mat" value="400" inputmode="decimal"><small>What the parts cost you.</small></div>
+      <div><label for="other">Other job costs ($)</label><input id="other" value="50" inputmode="decimal"><small>Permits, disposal, other direct costs. 0 if none.</small></div>
+      <div><label for="hours">Tech hours on the job</label><input id="hours" value="3" inputmode="decimal"><small>Paid hours for this job.</small></div>
+      <div><label for="burden">Payroll burden (% of tech pay)</label><input id="burden" value="20" inputmode="decimal"><small>Your own figure for employer taxes, workers' comp, benefits. Applied to all tech pay.</small></div>
+    </div>
+
+    <h3>Pay plans</h3>
+    <p style="margin:0 0 8px;font-size:14px;opacity:.8">Plan 1 is required. Leave a plan's name blank to skip it. Each plan is run on the same job, so only the pay changes.</p>
+    <div id="plans"></div>
+    <button type="button" id="run">Calculate tech pay</button>
+    <div class="result" id="out" aria-live="polite"></div>
+  </div>
+  <div class="note">This does the arithmetic on the numbers you enter. Results are rounded to the cent. It is not financial, legal or tax advice, and none of the starting values is a recommendation, a typical commission rate or a typical burden. It works on one job and does not calculate overtime, minimum wage or any other wage and hour requirement.</div>
+
+  <h2>How the numbers are calculated</h2>
+  <p>The commission base is either the full job price or the job price minus materials, as you choose for each plan. If materials cost more than the price, the "sale minus materials" base is set to $0.00 rather than a negative number. Payroll burden is applied as a percent of all the tech's pay on the job: hourly, commission and spiff. Gross profit here is what is left before overhead such as rent, trucks and office staff.</p>
+  <p class="formula">commission base = job price<br>&nbsp;&nbsp;(or) commission base = max(job price − materials, 0)<br>commission = commission base × commission %<br>hourly pay = hourly wage × hours<br>tech earnings = hourly pay + commission + spiff<br>payroll burden = tech earnings × burden %<br>tech labor cost = tech earnings + payroll burden<br>gross profit = job price − materials − other job costs − tech labor cost<br>gross margin = gross profit / job price<br>tech earnings as % of price = tech earnings / job price</p>
+
+  <h3>Worked example</h3>
+  <p>These numbers are made up for the example. They are not a suggestion, a typical rate or a benchmark. A job priced at $1,800.00 with $400.00 of materials, $50.00 of other job costs, 3 tech hours and a 20% payroll burden. The plan pays $25.00 an hour, 10% commission on the sale minus materials, and a $25.00 spiff.</p>
+  <div class="scroll"><table><tbody>
+    <tr><th>Step</th><th>Calculation</th><th>Result</th></tr>
+    <tr><td>Commission base</td><td>$1,800.00 − $400.00</td><td>$1,400.00</td></tr>
+    <tr><td>Commission</td><td>$1,400.00 × 10%</td><td>$140.00</td></tr>
+    <tr><td>Hourly pay</td><td>3 × $25.00</td><td>$75.00</td></tr>
+    <tr><td><b>Tech earnings</b></td><td>$75.00 + $140.00 + $25.00</td><td><b>$240.00</b></td></tr>
+    <tr><td>Payroll burden</td><td>$240.00 × 20%</td><td>$48.00</td></tr>
+    <tr><td>Tech labor cost</td><td>$240.00 + $48.00</td><td>$288.00</td></tr>
+    <tr><td><b>Gross profit</b></td><td>$1,800.00 − $400.00 − $50.00 − $288.00</td><td><b>$1,062.00</b></td></tr>
+    <tr><td>Gross margin</td><td>$1,062.00 / $1,800.00</td><td>59%</td></tr>
+  </tbody></table></div>
+  <p>On the same made-up job, a plan of $20.00 an hour plus 5% of the full sale and no spiff pays the tech $150.00 ($60.00 hourly + $90.00 commission) and leaves a gross profit of $1,170.00 (65%). A plan of $35.00 an hour with no commission and a $50.00 spiff pays $155.00 and leaves $1,164.00 (64.67%). If the first plan paid 10% on the full $1,800.00 sale instead, the commission would be $180.00, tech earnings $280.00, and gross profit $1,014.00 (56.33%).</p>
+
+  <h2>Full sale or sale minus materials</h2>
+  <p>The base changes who carries a material price change. With commission on the full sale, a job with more expensive parts pays the tech more commission, even when the extra price only covers the extra parts. With commission on the sale minus materials, the commission follows the part of the price that is not materials. This page does not say which is right for your shop; run both on your own jobs and compare the side-by-side table.</p>
+  <p>Either way, the materials cost on the job should match what you really pay your supplier now. If supplier costs have gone up since your pricebook was last updated, a "sale minus materials" commission and the company's gross profit are both worked out on an old cost.</p>
+
+  <h2>Wage and hour questions on commission pay plans</h2>
+  <p>Hourly-plus-commission and spiff plans raise wage and hour law questions. One of them is overtime. A few points from the U.S. Department of Labor and the federal regulations, stated briefly:</p>
+  <ul>
+    <li>Under the Fair Labor Standards Act (FLSA), covered, non-exempt employees must get overtime for hours over 40 in a workweek at not less than one and one-half times their regular rate of pay, and the regular rate includes all pay for employment except payments the Act itself excludes (<a href="https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay" rel="noopener">DOL Wage and Hour Division, Fact Sheet #23</a>).</li>
+    <li>Commissions are generally payments for hours worked and must be included in the regular rate, whether the commission is the only pay or is paid on top of an hourly wage or salary (<a href="https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-B/part-778/subpart-C/subject-group-ECFR6f8bd0f3ad2a8bf/section-778.117" rel="noopener">29 CFR 778.117</a>). Sections 778.118 to 778.122 cover how that works when commissions are paid weekly, deferred, adjusted later, or handled with an established basic rate.</li>
+    <li>DOL's overview of the regular rate says that the label or the reason given for a bonus does not by itself decide whether it can be left out of the regular rate (<a href="https://www.dol.gov/agencies/whd/fact-sheets/56a-regular-rate" rel="noopener">Fact Sheet #56A</a>). That matters for spiffs and other incentive payments.</li>
+  </ul>
+  <p>This calculator works on a single job, not a workweek, so it does not calculate overtime or check any pay plan against the law. Exemptions, state overtime rules, minimum wage and pay plan agreements can all change the answer. Check federal and state law with your own payroll provider or employment law advisor before you set or change a pay plan.</p>
+
+  <h2>Related calculators</h2>
+  <p>To set the hourly rate you bill, use the <a href="https://getstockstart.com/hvac-labor-rate-calculator.html">HVAC &amp; plumbing labor rate calculator</a>. To build the flat-rate price that this page starts from, use the <a href="https://getstockstart.com/flat-rate-pricing-calculator.html">flat rate pricing calculator</a>, and to see the margin a supplier price increase takes out of a job, the <a href="https://getstockstart.com/supplier-price-increase-margin-calculator.html">supplier price increase margin calculator</a>.</p>
+
+  <h2>Questions</h2>
+  <h3>How do I calculate a technician's commission on a flat-rate job?</h3>
+  <p>Pick the commission base: the full sale, or the sale minus materials. Multiply that base by the commission percent. Add the tech's hourly pay (hourly wage times hours on the job) and any flat spiff to get the tech's earnings for the job.</p>
+  <h3>What does the company keep after paying the tech?</h3>
+  <p>This calculator takes the job price and subtracts materials, other job costs, and the tech's total pay plus payroll burden on that pay. What is left is the company's gross profit on the job. Divide it by the job price for the gross margin. Overhead such as rent, trucks and office staff is not subtracted.</p>
+  <h3>Should commission be paid on the full sale or on the sale minus materials?</h3>
+  <p>This page does not recommend either. It shows the math for both so you can compare them with your own numbers. Paying on the sale minus materials means the commission does not grow when materials cost more; paying on the full sale does.</p>
+  <h3>What payroll burden percent should I enter?</h3>
+  <p>Enter your own figure. Burden is what your company pays on top of wages, such as employer payroll taxes, workers' compensation and benefits, as a percent of pay. This page does not supply a typical value. Your payroll provider or accountant can help you work out yours.</p>
+  <h3>Does this calculator work out overtime?</h3>
+  <p>No. It looks at one job, not a workweek. Under the federal Fair Labor Standards Act, commissions are generally included in the regular rate used for overtime (29 CFR 778.117 to 778.122), and overtime depends on all hours and pay in the workweek. Check federal and state rules with your own payroll or employment law advisor.</p>
+
+  <div class="cta">
+    <p class="eyebrow"><span class="dot"></span> FROM THE INVOICE ITSELF</p>
+    <h2>Keep the materials cost behind every commission current.</h2>
+    <p>StockStart reads your supplier invoices against your exported ServiceTitan pricebook and shows which material costs changed, old cost next to new, for you to review and import yourself. $129.00/month, 30-day trial, no card required. Not affiliated with ServiceTitan.</p>
+    <a class="btn" href="https://app.getstockstart.com/signup?utm_source=commission-calculator&utm_medium=cta">Start your free trial ↗</a>
+  </div>
+</main>
+<script>
+function parseNum(v){var s=String(v==null?'':v).replace(/[\s$,%]/g,'');if(s===''||!/^-?\d*\.?\d+$/.test(s))return null;return Number(s)}
+function money(v){return '$'+(Math.round(v*100)/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function pct(v){return (Math.round(v*100)/100).toLocaleString('en-US',{maximumFractionDigits:2})+'%'}
+/* Pure math. job = {price, materials, other, hours, burden}; plan = {wage, basis:'sale'|'net', comm, spiff}. Whole-number percents. */
+function techCommission(job,plan){
+  var base=plan.basis==='net'?Math.max(job.price-job.materials,0):job.price;
+  var commission=base*plan.comm/100;
+  var hourly=plan.wage*job.hours;
+  var earnings=hourly+commission+plan.spiff;
+  var burden=earnings*job.burden/100;
+  var laborCost=earnings+burden;
+  var gp=job.price-job.materials-job.other-laborCost;
+  return {base:base,commission:commission,hourly:hourly,earnings:earnings,burden:burden,laborCost:laborCost,gp:gp,
+    margin:job.price>0?gp/job.price*100:0,techPct:job.price>0?earnings/job.price*100:0};
+}
+if(typeof module!=='undefined')module.exports={techCommission:techCommission,parseNum:parseNum,money:money};
+if(typeof document!=='undefined')(function(){
+  function $(id){return document.getElementById(id)}
+  function used(){try{document.dispatchEvent(new Event('ppg-tool-result'))}catch(e){}}
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function row(k,c,v){return '<tr><td>'+k+'</td><td>'+c+'</td><td><b>'+v+'</b></td></tr>'}
+  function n2(v){return (Math.round(v*100)/100).toLocaleString('en-US',{maximumFractionDigits:2})}
+  var defaults=[['Plan A','25','net','10','25'],['Plan B','20','sale','5','0'],['Plan C','35','net','0','50']];
+  defaults.forEach(function(d,i){
+    var n=i+1,el=document.createElement('div');el.className='plan';
+    el.innerHTML='<h4>Plan '+n+(n>1?' (optional)':'')+'</h4><div class="grid">'+
+      '<div><label for="p'+n+'n">Plan name</label><input id="p'+n+'n" value="'+esc(d[0])+'"></div>'+
+      '<div><label for="p'+n+'w">Hourly wage ($/hour)</label><input id="p'+n+'w" value="'+d[1]+'" inputmode="decimal"><small>0 for commission only.</small></div>'+
+      '<div><label for="p'+n+'b">Commission paid on</label><select id="p'+n+'b"><option value="net">Sale minus materials</option><option value="sale">Full sale</option></select></div>'+
+      '<div><label for="p'+n+'c">Commission (%)</label><input id="p'+n+'c" value="'+d[3]+'" inputmode="decimal"></div>'+
+      '<div><label for="p'+n+'s">Flat spiff ($)</label><input id="p'+n+'s" value="'+d[4]+'" inputmode="decimal"><small>0 if none.</small></div>'+
+      '</div>';
+    $('plans').appendChild(el);
+    $('p'+n+'b').value=d[2];
+  });
+  $('run').addEventListener('click',function(){
+    var out=$('out'),bad=function(m){out.innerHTML='<p class="bad">'+m+'</p>'};
+    var blank=function(id){return String($(id).value).trim()===''};
+    var price=parseNum($('price').value),materials=parseNum($('mat').value),other=blank('other')?0:parseNum($('other').value),
+      hours=parseNum($('hours').value),burden=blank('burden')?0:parseNum($('burden').value);
+    if(price===null||price<=0)return bad('Enter a job price above 0.');
+    if(materials===null||materials<0)return bad('Enter a materials cost of 0 or more.');
+    if(other===null||other<0)return bad('Enter other job costs of 0 or more.');
+    if(hours===null||hours<0)return bad('Enter tech hours of 0 or more.');
+    if(burden===null||burden<0)return bad('Enter a payroll burden of 0% or more.');
+    var job={price:price,materials:materials,other:other,hours:hours,burden:burden},plans=[];
+    for(var n=1;n<=3;n++){
+      var nm=$('p'+n+'n').value.trim();
+      if(nm===''){if(n===1)return bad('Enter a name for plan 1.');continue}
+      var w=blank('p'+n+'w')?0:parseNum($('p'+n+'w').value),c=blank('p'+n+'c')?0:parseNum($('p'+n+'c').value),s=blank('p'+n+'s')?0:parseNum($('p'+n+'s').value);
+      if(w===null||w<0)return bad('Enter an hourly wage of 0 or more for '+esc(nm)+'.');
+      if(c===null||c<0||c>100)return bad('Enter a commission from 0% to 100% for '+esc(nm)+'.');
+      if(s===null||s<0)return bad('Enter a spiff of 0 or more for '+esc(nm)+'.');
+      var plan={wage:w,basis:$('p'+n+'b').value==='sale'?'sale':'net',comm:c,spiff:s};
+      plans.push({name:nm,plan:plan,r:techCommission(job,plan)});
+    }
+    var a=plans[0],p=a.plan,r=a.r;
+    var baseCalc=p.basis==='net'?money(price)+' − '+money(materials)+(price<materials?' (below 0, set to $0.00)':''):'full sale';
+    var h='<h3>'+esc(a.name)+'</h3><div class="scroll"><table><tbody><tr><th>Line</th><th>Calculation</th><th>Result</th></tr>'+
+      row('Commission base ('+(p.basis==='net'?'sale minus materials':'full sale')+')',baseCalc,money(r.base))+
+      row('Commission',money(r.base)+' × '+pct(p.comm),money(r.commission))+
+      row('Hourly pay',n2(hours)+' h × '+money(p.wage),money(r.hourly))+
+      row('Spiff','flat',money(p.spiff))+
+      row('Tech earnings',money(r.hourly)+' + '+money(r.commission)+' + '+money(p.spiff),'<span class="ok">'+money(r.earnings)+'</span>')+
+      row('Payroll burden',money(r.earnings)+' × '+pct(burden),money(r.burden))+
+      row('Tech labor cost',money(r.earnings)+' + '+money(r.burden),money(r.laborCost))+
+      row('Gross profit',money(price)+' − '+money(materials)+' materials − '+money(other)+' other − '+money(r.laborCost)+' tech','<span class="'+(r.gp>=0?'ok':'bad')+'">'+money(r.gp)+'</span>')+
+      row('Gross margin',money(r.gp)+' / '+money(price),pct(r.margin))+
+      row('Tech earnings as % of price',money(r.earnings)+' / '+money(price),pct(r.techPct))+
+      '</tbody></table></div>';
+    if(burden===0)h+='<p class="warn">Payroll burden is 0%, so no employer cost on top of pay is subtracted.</p>';
+    if(plans.some(function(x){return x.r.gp<0}))h+='<p class="bad">At least one plan leaves a negative gross profit on this job.</p>';
+    if(plans.length>1){
+      h+='<h3>Plans side by side</h3><p style="font-size:14px;opacity:.8;margin:0">Same job price, materials, other costs, hours and burden for each plan; only the pay changes.</p><div class="scroll"><table><tbody><tr><th>Plan</th><th>Pay terms</th><th>Tech earnings</th><th>Tech labor cost</th><th>Gross profit</th><th>Margin</th></tr>'+
+        plans.map(function(x){var q=x.plan;return '<tr><td>'+esc(x.name)+'</td><td>'+money(q.wage)+'/h + '+pct(q.comm)+' of '+(q.basis==='net'?'sale minus materials':'full sale')+' + '+money(q.spiff)+' spiff</td><td><b>'+money(x.r.earnings)+'</b></td><td>'+money(x.r.laborCost)+'</td><td>'+money(x.r.gp)+'</td><td>'+pct(x.r.margin)+'</td></tr>'}).join('')+
+        '</tbody></table></div>';
+    }
+    h+='<p style="font-size:14px;opacity:.8">One job only. This does not calculate overtime or check a pay plan against wage and hour law.</p>';
+    out.innerHTML=h;
+    used();
+  });
+})();
+</script>
+<footer class="wrap"><div class="footer-top"><a class="brand" href="./"><img src="./mark.svg" width="32" height="32" alt=""><span>StockStart<small>BY PROFITPIN</small></span></a><p>Practical software. A clearer way forward.</p><div class="legal-links"><a href="./terms.html">Terms</a><a href="./privacy.html">Privacy</a><a href="./refunds.html">Refunds &amp; cancellation</a><a href="./licenses.html">Third-party notices</a><a href="mailto:support@getstockstart.com">Contact</a></div></div><div class="footer-bottom"><span>© 2026 Profitpin LLC. StockStart.</span><span>ServiceTitan is a trademark of its respective owner. StockStart is independent software and is not affiliated with, endorsed by, or certified by ServiceTitan. It prepares reviewed data; it does not write to your ServiceTitan account.</span></div></footer>
+<script src="/lead-source.js" defer></script><div id="ppg-trial-bar" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:760px;margin:0 auto;background:#173f2c;color:#fff;border-radius:12px;padding:14px 44px 14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.25);font:15px/1.45 system-ui,sans-serif">
+<button type="button" aria-label="Close" onclick="this.parentNode.hidden=true;try{sessionStorage.setItem('ppgbar','x')}catch(e){}" style="position:absolute;top:6px;right:8px;background:none;border:0;color:#fff;font-size:22px;cursor:pointer">&times;</button>
+<strong>See which supplier costs changed against your pricebook export.</strong> No card needed.
+<span style="display:inline-flex;flex-wrap:wrap;gap:10px;margin-top:8px;align-items:center"><a href="https://app.getstockstart.com/signup?utm_source=tool&utm_medium=bar" style="background:#fff;color:#173f2c;padding:8px 14px;border-radius:8px;font-weight:700;text-decoration:none">Start the free 30-day trial</a>
+<a href="https://apps.microsoft.com/detail/9PK7HXBCMQW8?mode=direct&cid=ss-tool-bar" style="color:#fff">or get StockStart from the Microsoft Store</a></span></div>
+<script>(function(){var b=document.getElementById('ppg-trial-bar');if(!b)return;var done=false;function used(){try{var k='pp_used_'+location.pathname;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');if(/^(localhost|127\.)/.test(location.hostname))return;var u='',c='';try{var L=JSON.parse(localStorage.getItem('profitpin_lead')||'null')||{};u=L.utm_source||'';c=/^e-[a-z0-9-]{3,60}$/.test(L.ref||'')?L.ref:''}catch(e){}var p='/tool-used'+location.pathname.replace(/\.html$/,''),h=function(x){return 'https://license.getsaleledger.com/growth/hit?'+new URLSearchParams({s:location.hostname,p:x,f:'0',r:'',u:u,t:String(Date.now())})};new Image().src=h(p);if(c)new Image().src=h('/@co/'+c+p)}catch(e){}}document.addEventListener('ppg-tool-result',used);function show(){if(done)return;done=true;try{if(sessionStorage.getItem('ppgbar'))return}catch(e){}setTimeout(function(){b.hidden=false},2500)}var m=document.querySelector('main')||document.body;var n=0;m.addEventListener('change',function(){if(++n>=4)show()});m.addEventListener('click',function(e){if(e.target.closest('button'))show()});})();</script>
+</body>
+</html>
