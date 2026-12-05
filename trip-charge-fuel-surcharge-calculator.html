@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="./styles.css">
+<title>Trip Charge, Zone Pricing &amp; Fuel Surcharge Calculator for Contractors</title>
+<meta name="description" content="Free trip charge calculator for HVAC, plumbing and electrical contractors: truck cost per mile, drive time at your loaded labor cost and your target margin give a trip charge for each zone you define, plus a fuel surcharge from the change in fuel price. Copy the zone table as CSV. Nothing is uploaded.">
+<link rel="canonical" href="https://getstockstart.com/trip-charge-fuel-surcharge-calculator.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="StockStart"><meta property="og:title" content="Trip Charge, Zone Pricing &amp; Fuel Surcharge Calculator for Contractors"><meta property="og:description" content="Free trip charge calculator for HVAC, plumbing and electrical contractors: truck cost per mile, drive time at your loaded labor cost and your target margin give a trip charge for each zone you define, plus a fuel surcharge from the change in fuel price. Copy the zone table as CSV. Nothing is uploaded."><meta property="og:url" content="https://getstockstart.com/trip-charge-fuel-surcharge-calculator.html">
+<style>
+  .g{max-width:860px;margin:0 auto;padding:40px 20px 80px;line-height:1.6}
+  .g h1{font-size:38px;line-height:1.1;margin:8px 0 14px}.g h2{font-size:24px;margin:40px 0 10px}.g h3{font-size:18px;margin:26px 0 6px}
+  .g p,.g li{max-width:720px}.g ul,.g ol{padding-left:22px}.g li{margin-bottom:7px}
+  .g .lede{font-size:18px;opacity:.85;max-width:720px}
+  .g table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 6px;background:rgba(255,255,255,.55)}
+  .g th,.g td{text-align:left;padding:9px 11px;border-bottom:1px solid rgba(0,0,0,.15);vertical-align:top}.g th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.75;font-weight:600}
+  .g .note{border-left:3px solid currentColor;padding:10px 14px;margin:14px 0;max-width:720px;background:rgba(0,0,0,.04);font-size:15px}
+  .g .formula{font-family:ui-monospace,Consolas,monospace;font-size:15px;background:rgba(0,0,0,.04);padding:10px 14px;border-radius:6px;max-width:720px;overflow-x:auto}
+  .g .cta{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:24px 26px;margin-top:36px;background:rgba(255,255,255,.6)}
+  .g .cta h2{margin-top:0}.g .cta .btn{display:inline-block;padding:11px 20px;border-radius:6px;background:#173e32;color:#fff !important;text-decoration:none;font-weight:600;margin-top:8px}
+  @media print{header,footer,.g .cta{display:none}.g{padding:0}}
+  @media (max-width:560px){.g h1{font-size:30px}}
+</style>
+<style>
+  .tool{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:20px 22px;margin:18px 0;background:rgba(255,255,255,.6)}
+  .tool h2{margin-top:0}.tool h3{margin:20px 0 8px}
+  .tool label{display:block;font-size:14px;font-weight:600;margin:0 0 4px}
+  .tool input,.tool select,.tool textarea{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(0,0,0,.3);border-radius:6px;font:inherit;background:#fff}
+  .tool textarea{font-family:ui-monospace,Consolas,monospace;font-size:13px;min-height:120px}
+  .tool .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+  .tool small{display:block;font-size:13px;opacity:.75;margin-top:3px}
+  .tool button{margin-top:14px;padding:11px 20px;border:0;border-radius:6px;background:#173e32;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+  .tool .zone{display:grid;grid-template-columns:1fr 120px 120px auto;gap:8px;align-items:center;margin-bottom:8px}
+  .tool .zhead{display:grid;grid-template-columns:1fr 120px 120px auto;gap:8px;font-size:13px;font-weight:600;opacity:.75;margin-bottom:4px}
+  .tool .zone button,.tool button.sec{margin-top:0;padding:8px 12px;background:transparent;color:inherit;border:1px solid rgba(0,0,0,.3);font-weight:600}
+  .tool button.sec{margin-top:4px}
+  .result{margin-top:16px}.result table{margin-top:6px}
+  .ok{color:#1d5c3f;font-weight:600}.bad{color:#7a2626;font-weight:600}.warn{color:#7a5310;font-weight:600}
+  .scroll{overflow-x:auto}
+  @media print{.tool button{display:none}}
+  @media (max-width:560px){.tool .zone,.tool .zhead{grid-template-columns:1fr 70px 70px auto}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Trip charge, zone pricing and fuel surcharge calculator", "url": "https://getstockstart.com/trip-charge-fuel-surcharge-calculator.html", "description": "Free trip charge calculator for HVAC, plumbing and electrical contractors: truck cost per mile, drive time at your loaded labor cost and your target margin give a trip charge for each zone you define, plus a fuel surcharge from the change in fuel price. Copy the zone table as CSV. Nothing is uploaded.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Profitpin LLC"}}</script>
+<link rel="apple-touch-icon" href="/icon-512.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is the trip charge for a zone calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Truck cost per mile is your base fuel price divided by your miles per gallon, plus your maintenance and tires per mile, plus any depreciation per mile you enter. Multiply that by the zone's round-trip miles for the vehicle cost, and add the zone's round-trip minutes divided by 60 times your loaded labor cost per hour. That is the trip cost. Divide the trip cost by (1 minus your target margin) to get the trip charge."}}, {"@type": "Question", "name": "How is the fuel surcharge calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Fuel surcharge per trip = (today's fuel price minus the fuel price your base prices were set at) times the zone's round-trip miles divided by your miles per gallon. It is the extra fuel cost of that trip at today's price. If today's price is at or below the base price, the surcharge is $0.00."}}, {"@type": "Question", "name": "Why does the trip cost use the base fuel price and not today's price?", "acceptedAnswer": {"@type": "Answer", "text": "So fuel is not counted twice. The trip charge is your standing price, built at the fuel price you set your prices at. The surcharge then covers only the change from that price, and you can drop it when fuel comes back down without reprinting your zone prices."}}, {"@type": "Question", "name": "Is the fuel surcharge marked up by the target margin?", "acceptedAnswer": {"@type": "Answer", "text": "No. This page shows the surcharge as the extra fuel cost only, with no margin added. If you want to add margin to it, that is your decision, and you would divide it by (1 minus your margin) yourself."}}, {"@type": "Question", "name": "Can I charge a trip charge or fuel surcharge where I work?", "acceptedAnswer": {"@type": "Answer", "text": "This page does not say. Whether and how you may charge and show these fees can depend on local rules and your contracts. It does the arithmetic on your numbers and is not financial, legal or tax advice."}}]}</script>
+</head>
+<body><div id="ppg-home-strip" style="background:#173f2c;color:#fff;font:600 15px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;padding:10px 16px;text-align:center;display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;align-items:center"><span>Free 30-day trial. No card, no automatic charge.</span><a href="https://app.getstockstart.com/signup?utm_source=home&utm_medium=strip" style="background:#fff;color:#173f2c;padding:7px 14px;border-radius:6px;text-decoration:none;font-weight:700">Start free trial</a><a href="https://apps.microsoft.com/detail/9PK7HXBCMQW8?mode=direct&amp;cid=ss-strip-trip-charge-fuel-surcharge-calculator" style="color:#fff;text-decoration:underline;text-underline-offset:3px">or get it from the Microsoft Store</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header wrap"><a class="brand" href="./" aria-label="StockStart home"><img src="./mark.svg" width="38" height="38" alt=""><span>StockStart<small>BY PROFITPIN</small></span></a><nav aria-label="Main navigation"><a href="./#product">The product</a><a href="./#how-it-works">How it works</a><a href="./#pricing">Pricing</a><a href="./#questions">Questions</a></nav><a class="button small dark" href="https://app.getstockstart.com/signup">Start free trial <span aria-hidden="true">↗</span></a></header>
+<main class="g" id="main">
+  <p class="eyebrow"><span class="dot"></span> STOCKSTART · FREE TOOL</p>
+  <h1>Trip charge, zone pricing &amp; fuel surcharge calculator.</h1>
+  <p class="lede">Set a trip charge for each service zone from your own numbers: what your truck costs per mile, the drive time at your loaded labor cost, and your target margin. Then see the fuel surcharge per trip when fuel moves away from the price you set your prices at. Copy the zone table as CSV. It runs in your browser. Nothing is uploaded and there is no sign-up.</p>
+
+  <div class="tool" id="calc">
+    <h2>Price your trip zones</h2>
+    <p class="warn" style="margin:0 0 6px;font-size:14px">Every starting value below is a placeholder so the calculator runs. None is a typical cost, a recommendation or a market figure. Replace each one with your own numbers.</p>
+
+    <h3>Truck cost per mile</h3>
+    <div class="grid">
+      <div><label for="fuelBase">Base fuel price ($/gallon)</label><input id="fuelBase" value="3.50" inputmode="decimal"><small>Placeholder. The fuel price your zone prices are set at.</small></div>
+      <div><label for="mpg">Truck miles per gallon</label><input id="mpg" value="12" inputmode="decimal"><small>Placeholder. Your own truck figure.</small></div>
+      <div><label for="maint">Maintenance and tires ($/mile)</label><input id="maint" value="0.15" inputmode="decimal"><small>Placeholder. From your own records.</small></div>
+      <div><label for="depr">Depreciation ($/mile, optional)</label><input id="depr" value="0.20" inputmode="decimal"><small>Placeholder. Enter 0 to leave it out.</small></div>
+    </div>
+
+    <h3>Drive time and margin</h3>
+    <div class="grid">
+      <div><label for="loaded">Loaded labor cost ($/hour)</label><input id="loaded" value="45" inputmode="decimal"><small>Placeholder. Wage plus burden for the tech in the truck.</small></div>
+      <div><label for="margin">Target margin (%)</label><input id="margin" value="40" inputmode="decimal"><small>Placeholder. Percent of the trip charge. Must be below 100%.</small></div>
+      <div><label for="fuelNow">Today&#39;s fuel price ($/gallon)</label><input id="fuelNow" value="4.00" inputmode="decimal"><small>Placeholder. Used only for the fuel surcharge.</small></div>
+    </div>
+
+    <h3>Your zones</h3>
+    <p style="margin:0 0 8px;font-size:14px;opacity:.8">Placeholders. Name each zone and enter its round-trip miles and round-trip drive minutes from the shop (or wherever trucks start) and back. Add or remove lines to match how you split your area.</p>
+    <div class="zhead" aria-hidden="true"><span>Zone name</span><span>Round-trip miles</span><span>Round-trip minutes</span><span></span></div>
+    <div id="zones"></div>
+    <button type="button" class="sec" id="addZone">+ Add a zone</button>
+    <br>
+    <button type="button" id="run">Calculate trip charges</button>
+    <div class="result" id="out" aria-live="polite"></div>
+  </div>
+  <div class="note">This does the arithmetic on the numbers you enter. Results are rounded to the cent for display; the math uses the unrounded values. It is not financial, legal or tax advice, and none of the starting values is a recommendation or a typical figure. Whether and how you may charge a trip fee or fuel surcharge can depend on local rules and your contracts.</div>
+
+  <h2>How the trip charge and surcharge are calculated</h2>
+  <p>The truck cost per mile is built from three numbers you enter: fuel (at the base fuel price), maintenance and tires, and optional depreciation. Each zone&#39;s trip cost is the truck cost for its round-trip miles plus the drive time at your loaded labor cost. The trip charge prices that cost at your target margin. The fuel surcharge is separate: it is only the extra fuel the trip burns at today&#39;s price compared with the base price.</p>
+  <p class="formula">truck cost per mile = base fuel price / mpg + maintenance per mile + depreciation per mile<br>vehicle cost = round-trip miles × truck cost per mile<br>drive labor cost = round-trip minutes / 60 × loaded labor cost per hour<br>trip cost = vehicle cost + drive labor cost<br>trip charge = trip cost / (1 − target margin)<br>fuel surcharge per trip = (today&#39;s fuel price − base fuel price) × round-trip miles / mpg<br>&nbsp;&nbsp;(shown as $0.00 when today&#39;s price is at or below the base price)<br>trip charge with surcharge = trip charge + fuel surcharge</p>
+  <p>The base fuel price is used inside the trip charge and today&#39;s price only in the surcharge, so fuel is not counted twice. The surcharge has no margin added. If you want margin on it, that is your call.</p>
+
+  <h3>Worked example</h3>
+  <p>These numbers are made up for the example. They are not a suggestion, not a typical cost and not a market price. A base fuel price of $3.50 a gallon, a truck that gets 12 miles per gallon, $0.15 a mile for maintenance and tires, $0.20 a mile depreciation, a loaded labor cost of $45.00 an hour, a 40% target margin, and today&#39;s fuel at $4.00 a gallon. The zone is 40 round-trip miles and 70 round-trip minutes.</p>
+  <div class="scroll"><table><tbody>
+    <tr><th>Step</th><th>Calculation</th><th>Result</th></tr>
+    <tr><td>Fuel per mile</td><td>$3.50 / 12</td><td>$0.2917</td></tr>
+    <tr><td>Truck cost per mile</td><td>$0.2917 + $0.15 + $0.20</td><td>$0.6417</td></tr>
+    <tr><td>Vehicle cost</td><td>40 × $0.6417</td><td>$25.67</td></tr>
+    <tr><td>Drive labor cost</td><td>70 / 60 × $45.00</td><td>$52.50</td></tr>
+    <tr><td>Trip cost</td><td>$25.67 + $52.50</td><td>$78.17</td></tr>
+    <tr><td><b>Trip charge</b></td><td>$78.17 / 0.60</td><td><b>$130.28</b></td></tr>
+    <tr><td>Fuel surcharge per trip</td><td>($4.00 − $3.50) × 40 / 12</td><td>$1.67</td></tr>
+    <tr><td>Trip charge with surcharge</td><td>$130.28 + $1.67</td><td>$131.94</td></tr>
+  </tbody></table></div>
+  <p>The per-mile figures are shown to four places; the calculator carries the full values, so the cent results above come from unrounded math ($78.1667 / 0.60 = $130.2778, and $130.2778 + $1.6667 = $131.9444). With the same inputs, a zone of 20 round-trip miles and 40 minutes gives a trip charge of $71.39 and a $0.83 surcharge, and a zone of 60 miles and 100 minutes gives $189.17 and a $2.50 surcharge.</p>
+
+  <h2>Using the zone table</h2>
+  <ul>
+    <li><b>Round trip, not one way.</b> Enter the miles and minutes out and back. If you only know the one-way figures, double them.</li>
+    <li><b>Zone edges.</b> Use the miles and minutes to the far edge of a zone if you want the charge to cover every job in it, or a middle point if you would rather average. The calculator uses whatever you enter.</li>
+    <li><b>CSV copy.</b> The table copies as comma-separated text you can paste into a spreadsheet or keep with your pricebook notes. Copying does not send anything anywhere.</li>
+  </ul>
+
+  <h2>Related calculators</h2>
+  <p>To turn a trip charge into a full diagnostic or service call fee, use the <a href="https://getstockstart.com/service-call-fee-calculator.html">service call fee calculator</a>. Your loaded labor cost and billable rate come from the <a href="https://getstockstart.com/hvac-labor-rate-calculator.html">HVAC &amp; plumbing labor rate calculator</a>, and for the tasks you do once you arrive, the <a href="https://getstockstart.com/flat-rate-pricing-calculator.html">flat rate pricing calculator</a>.</p>
+
+  <h2>Questions</h2>
+  <h3>How is the trip charge for a zone calculated?</h3>
+  <p>Truck cost per mile is your base fuel price divided by your miles per gallon, plus your maintenance and tires per mile, plus any depreciation per mile you enter. Multiply that by the zone&#39;s round-trip miles for the vehicle cost, and add the zone&#39;s round-trip minutes divided by 60 times your loaded labor cost per hour. That is the trip cost. Divide the trip cost by (1 minus your target margin) to get the trip charge.</p>
+  <h3>How is the fuel surcharge calculated?</h3>
+  <p>Fuel surcharge per trip = (today&#39;s fuel price minus the fuel price your base prices were set at) times the zone&#39;s round-trip miles divided by your miles per gallon. It is the extra fuel cost of that trip at today&#39;s price. If today&#39;s price is at or below the base price, the surcharge is $0.00.</p>
+  <h3>Why does the trip cost use the base fuel price and not today&#39;s price?</h3>
+  <p>So fuel is not counted twice. The trip charge is your standing price, built at the fuel price you set your prices at. The surcharge then covers only the change from that price, and you can drop it when fuel comes back down without reprinting your zone prices.</p>
+  <h3>Is the fuel surcharge marked up by the target margin?</h3>
+  <p>No. This page shows the surcharge as the extra fuel cost only, with no margin added. If you want to add margin to it, that is your decision, and you would divide it by (1 minus your margin) yourself.</p>
+  <h3>Can I charge a trip charge or fuel surcharge where I work?</h3>
+  <p>This page does not say. Whether and how you may charge and show these fees can depend on local rules and your contracts. It does the arithmetic on your numbers and is not financial, legal or tax advice.</p>
+
+  <div class="cta">
+    <p class="eyebrow"><span class="dot"></span> FROM THE INVOICE ITSELF</p>
+    <h2>Keep material costs current in your pricebook.</h2>
+    <p>StockStart reads your supplier invoices against your exported ServiceTitan pricebook and shows which material costs changed, old cost next to new, for you to review and import yourself. $129.00/month, 30-day trial, no card required. Not affiliated with ServiceTitan.</p>
+    <a class="btn" href="https://app.getstockstart.com/signup?utm_source=trip-charge-calculator&utm_medium=cta">Start your free trial ↗</a>
+  </div>
+</main>
+<script>
+function parseNum(v){var s=String(v==null?'':v).replace(/[\s$,%]/g,'');if(s===''||!/^-?\d*\.?\d+$/.test(s))return null;return Number(s)}
+function money(v){return '$'+(Math.round(v*100)/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function pct(v){return (Math.round(v*100)/100).toLocaleString('en-US',{maximumFractionDigits:2})+'%'}
+/* Pure math. i = {fuelBase, fuelNow, mpg, maint, depr, loaded, margin (whole-number percent), zones:[{name, miles, minutes}]}. */
+function tripZones(i){
+  var fuelPerMile=i.fuelBase/i.mpg;
+  var perMile=fuelPerMile+i.maint+i.depr;
+  var rows=i.zones.map(function(z){
+    var vehicle=z.miles*perMile;
+    var labor=z.minutes/60*i.loaded;
+    var cost=vehicle+labor;
+    var charge=cost/(1-i.margin/100);
+    var rawSurcharge=(i.fuelNow-i.fuelBase)*z.miles/i.mpg;
+    var surcharge=rawSurcharge>0?rawSurcharge:0;
+    return {name:z.name,miles:z.miles,minutes:z.minutes,vehicle:vehicle,labor:labor,cost:cost,charge:charge,rawSurcharge:rawSurcharge,surcharge:surcharge,total:charge+surcharge};
+  });
+  return {fuelPerMile:fuelPerMile,perMile:perMile,rows:rows};
+}
+function csvCell(v){var s=String(v);return /[",\r\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s}
+function zonesCsv(r){
+  var c2=function(v){return (Math.round(v*100)/100).toFixed(2)};
+  var lines=[['Zone','Round-trip miles','Round-trip minutes','Vehicle cost','Drive labor cost','Trip cost','Trip charge','Fuel surcharge per trip','Trip charge with surcharge'].join(',')];
+  r.rows.forEach(function(x){lines.push([csvCell(x.name),x.miles,x.minutes,c2(x.vehicle),c2(x.labor),c2(x.cost),c2(x.charge),c2(x.surcharge),c2(x.total)].join(','))});
+  return lines.join('\r\n');
+}
+if(typeof module!=='undefined')module.exports={tripZones:tripZones,zonesCsv:zonesCsv,csvCell:csvCell,parseNum:parseNum,money:money};
+if(typeof document!=='undefined')(function(){
+  function $(id){return document.getElementById(id)}
+  function used(){try{document.dispatchEvent(new Event('ppg-tool-result'))}catch(e){}}
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function n2(v){return (Math.round(v*100)/100).toLocaleString('en-US',{maximumFractionDigits:2})}
+  function n4(v){return '$'+(Math.round(v*10000)/10000).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:4})}
+  function addZone(name,miles,mins){
+    var d=document.createElement('div');d.className='zone';
+    d.innerHTML='<input aria-label="Zone name" class="zn" value="'+esc(name)+'"><input aria-label="Round-trip miles" class="zm" inputmode="decimal" value="'+esc(miles)+'"><input aria-label="Round-trip minutes" class="zt" inputmode="decimal" value="'+esc(mins)+'"><button type="button" aria-label="Remove this zone">Remove</button>';
+    d.querySelector('button').addEventListener('click',function(){d.parentNode.removeChild(d)});
+    $('zones').appendChild(d);
+  }
+  [['Zone 1 (placeholder)','20','40'],['Zone 2 (placeholder)','40','70'],['Zone 3 (placeholder)','60','100']].forEach(function(x){addZone(x[0],x[1],x[2])});
+  $('addZone').addEventListener('click',function(){addZone('','','')});
+  var lastCsv='';
+  $('run').addEventListener('click',function(){
+    var out=$('out'),bad=function(m){out.innerHTML='<p class="bad">'+m+'</p>'};
+    var fuelBase=parseNum($('fuelBase').value),fuelNow=parseNum($('fuelNow').value),mpg=parseNum($('mpg').value),
+      maint=parseNum($('maint').value),depr=parseNum($('depr').value),loaded=parseNum($('loaded').value),margin=parseNum($('margin').value);
+    if(String($('depr').value).trim()==='')depr=0;
+    if(fuelBase===null||fuelBase<0)return bad('Enter a base fuel price of 0 or more.');
+    if(mpg===null||mpg<=0)return bad('Enter miles per gallon above 0.');
+    if(maint===null||maint<0)return bad('Enter maintenance and tires per mile of 0 or more.');
+    if(depr===null||depr<0)return bad('Enter depreciation per mile of 0 or more, or leave it blank.');
+    if(loaded===null||loaded<0)return bad('Enter a loaded labor cost of 0 or more.');
+    if(margin===null||margin<0||margin>=100)return bad('Enter a target margin of 0% or more and below 100%.');
+    if(fuelNow===null||fuelNow<0)return bad('Enter today\'s fuel price of 0 or more.');
+    var zones=[],lines=$('zones').querySelectorAll('.zone');
+    for(var j=0;j<lines.length;j++){
+      var zn=lines[j].querySelector('.zn').value.trim(),zmRaw=lines[j].querySelector('.zm').value,ztRaw=lines[j].querySelector('.zt').value;
+      if(zn===''&&String(zmRaw).trim()===''&&String(ztRaw).trim()==='')continue;
+      var label=zn||('Zone '+(j+1));
+      var zm=parseNum(zmRaw),zt=parseNum(ztRaw);
+      if(zm===null||zm<0)return bad('Enter round-trip miles of 0 or more for '+esc(label)+'.');
+      if(zt===null||zt<0)return bad('Enter round-trip minutes of 0 or more for '+esc(label)+'.');
+      zones.push({name:label,miles:zm,minutes:zt});
+    }
+    if(!zones.length)return bad('Add at least one zone with its round-trip miles and minutes.');
+    var r=tripZones({fuelBase:fuelBase,fuelNow:fuelNow,mpg:mpg,maint:maint,depr:depr,loaded:loaded,margin:margin,zones:zones});
+    var h='<h3>Truck cost per mile</h3><p>'+money(fuelBase)+' / '+n2(mpg)+' mpg = '+n4(r.fuelPerMile)+' fuel, + '+n4(maint)+' maintenance and tires, + '+n4(depr)+' depreciation = <b>'+n4(r.perMile)+' per mile</b>.</p>';
+    h+='<h3>Trip charge by zone</h3><div class="scroll"><table><tbody><tr><th>Zone</th><th>Miles / min</th><th>Vehicle cost</th><th>Drive labor</th><th>Trip cost</th><th>Trip charge</th><th>Fuel surcharge</th><th>With surcharge</th></tr>'+
+      r.rows.map(function(x){return '<tr><td>'+esc(x.name)+'</td><td>'+n2(x.miles)+' / '+n2(x.minutes)+'</td><td>'+money(x.vehicle)+'</td><td>'+money(x.labor)+'</td><td>'+money(x.cost)+'</td><td><b class="ok">'+money(x.charge)+'</b></td><td>'+money(x.surcharge)+'</td><td><b>'+money(x.total)+'</b></td></tr>'}).join('')+
+      '</tbody></table></div>';
+    var f=r.rows[0];
+    h+='<p style="font-size:14px">Math for '+esc(f.name)+': vehicle '+n2(f.miles)+' × '+n4(r.perMile)+' = '+money(f.vehicle)+'; drive labor '+n2(f.minutes)+' / 60 × '+money(loaded)+' = '+money(f.labor)+'; trip charge '+money(f.cost)+' / '+n2(1-margin/100)+' = '+money(f.charge)+'; fuel surcharge ('+money(fuelNow)+' − '+money(fuelBase)+') × '+n2(f.miles)+' / '+n2(mpg)+' = '+money(f.surcharge)+'.</p>';
+    if(fuelNow<=fuelBase)h+='<p class="warn">Today\'s fuel price is at or below the base fuel price, so the fuel surcharge is $0.00 for every zone.</p>';
+    if(loaded===0)h+='<p class="warn">Loaded labor cost is 0, so the trip charge covers truck cost only, not drive time.</p>';
+    lastCsv=zonesCsv(r);
+    h+='<h3>CSV copy of the zone table</h3><textarea id="csvOut" readonly aria-label="Zone table as CSV">'+esc(lastCsv)+'</textarea><button type="button" class="sec" id="copyCsv" style="margin-top:8px">Copy CSV</button> <span id="copyMsg" style="font-size:14px"></span>';
+    out.innerHTML=h;
+    $('copyCsv').addEventListener('click',function(){
+      var msg=$('copyMsg'),ta=$('csvOut');
+      function fallback(){try{ta.focus();ta.select();var ok=document.execCommand('copy');msg.textContent=ok?'Copied.':'Select the text and copy it.'}catch(e){msg.textContent='Select the text and copy it.'}}
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(lastCsv).then(function(){msg.textContent='Copied.'},fallback)}else fallback();
+    });
+    used();
+  });
+})();
+</script>
+<footer class="wrap"><div class="footer-top"><a class="brand" href="./"><img src="./mark.svg" width="32" height="32" alt=""><span>StockStart<small>BY PROFITPIN</small></span></a><p>Practical software. A clearer way forward.</p><div class="legal-links"><a href="./terms.html">Terms</a><a href="./privacy.html">Privacy</a><a href="./refunds.html">Refunds &amp; cancellation</a><a href="./licenses.html">Third-party notices</a><a href="mailto:support@getstockstart.com">Contact</a></div></div><div class="footer-bottom"><span>© 2026 Profitpin LLC. StockStart.</span><span>ServiceTitan is a trademark of its respective owner. StockStart is independent software and is not affiliated with, endorsed by, or certified by ServiceTitan. It prepares reviewed data; it does not write to your ServiceTitan account.</span></div></footer>
+<script src="/lead-source.js" defer></script><div id="ppg-trial-bar" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:760px;margin:0 auto;background:#173f2c;color:#fff;border-radius:12px;padding:14px 44px 14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.25);font:15px/1.45 system-ui,sans-serif">
+<button type="button" aria-label="Close" onclick="this.parentNode.hidden=true;try{sessionStorage.setItem('ppgbar','x')}catch(e){}" style="position:absolute;top:6px;right:8px;background:none;border:0;color:#fff;font-size:22px;cursor:pointer">&times;</button>
+<strong>See which supplier costs changed against your pricebook export.</strong> No card needed.
+<span style="display:inline-flex;flex-wrap:wrap;gap:10px;margin-top:8px;align-items:center"><a href="https://app.getstockstart.com/signup?utm_source=tool&utm_medium=bar" style="background:#fff;color:#173f2c;padding:8px 14px;border-radius:8px;font-weight:700;text-decoration:none">Start the free 30-day trial</a>
+<a href="https://apps.microsoft.com/detail/9PK7HXBCMQW8?mode=direct&cid=ss-tool-bar" style="color:#fff">or get StockStart from the Microsoft Store</a></span></div>
+<script>(function(){var b=document.getElementById('ppg-trial-bar');if(!b)return;var done=false;function used(){try{var k='pp_used_'+location.pathname;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');if(/^(localhost|127\.)/.test(location.hostname))return;var u='',c='';try{var L=JSON.parse(localStorage.getItem('profitpin_lead')||'null')||{};u=L.utm_source||'';c=/^e-[a-z0-9-]{3,60}$/.test(L.ref||'')?L.ref:''}catch(e){}var p='/tool-used'+location.pathname.replace(/\.html$/,''),h=function(x){return 'https://license.getsaleledger.com/growth/hit?'+new URLSearchParams({s:location.hostname,p:x,f:'0',r:'',u:u,t:String(Date.now())})};new Image().src=h(p);if(c)new Image().src=h('/@co/'+c+p)}catch(e){}}document.addEventListener('ppg-tool-result',used);function show(){if(done)return;done=true;try{if(sessionStorage.getItem('ppgbar'))return}catch(e){}setTimeout(function(){b.hidden=false},2500)}var m=document.querySelector('main')||document.body;var n=0;m.addEventListener('change',function(){if(++n>=4)show()});m.addEventListener('click',function(e){if(e.target.closest('button'))show()});})();</script>
+</body>
+</html>
