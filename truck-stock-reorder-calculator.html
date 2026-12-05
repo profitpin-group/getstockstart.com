@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="./styles.css">
+<title>Truck Stock Reorder Point &amp; Min/Max Calculator for Service Vans</title>
+<meta name="description" content="Free reorder point and min/max calculator for HVAC, plumbing and electrical service van stock: enter each part's daily usage, supplier lead time, safety days and unit cost to get the reorder point, a suggested max and the dollars on each van and across the fleet. Nothing is uploaded.">
+<link rel="canonical" href="https://getstockstart.com/truck-stock-reorder-calculator.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="StockStart"><meta property="og:title" content="Truck Stock Reorder Point &amp; Min/Max Calculator for Service Vans"><meta property="og:description" content="Free reorder point and min/max calculator for HVAC, plumbing and electrical service van stock: enter each part's daily usage, supplier lead time, safety days and unit cost to get the reorder point, a suggested max and the dollars on each van and across the fleet. Nothing is uploaded."><meta property="og:url" content="https://getstockstart.com/truck-stock-reorder-calculator.html">
+<style>
+  .g{max-width:860px;margin:0 auto;padding:40px 20px 80px;line-height:1.6}
+  .g h1{font-size:38px;line-height:1.1;margin:8px 0 14px}.g h2{font-size:24px;margin:40px 0 10px}.g h3{font-size:18px;margin:26px 0 6px}
+  .g p,.g li{max-width:720px}.g ul,.g ol{padding-left:22px}.g li{margin-bottom:7px}
+  .g .lede{font-size:18px;opacity:.85;max-width:720px}
+  .g table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 6px;background:rgba(255,255,255,.55)}
+  .g th,.g td{text-align:left;padding:9px 11px;border-bottom:1px solid rgba(0,0,0,.15);vertical-align:top}.g th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.75;font-weight:600}
+  .g .note{border-left:3px solid currentColor;padding:10px 14px;margin:14px 0;max-width:720px;background:rgba(0,0,0,.04);font-size:15px}
+  .g .formula{font-family:ui-monospace,Consolas,monospace;font-size:15px;background:rgba(0,0,0,.04);padding:10px 14px;border-radius:6px;max-width:720px;overflow-x:auto}
+  .g .cta{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:24px 26px;margin-top:36px;background:rgba(255,255,255,.6)}
+  .g .cta h2{margin-top:0}.g .cta .btn{display:inline-block;padding:11px 20px;border-radius:6px;background:#173e32;color:#fff !important;text-decoration:none;font-weight:600;margin-top:8px}
+  @media print{header,footer,.g .cta{display:none}.g{padding:0}}
+  @media (max-width:560px){.g h1{font-size:30px}}
+</style>
+<style>
+  .tool{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:20px 22px;margin:18px 0;background:rgba(255,255,255,.6)}
+  .tool h2{margin-top:0}.tool h3{margin:20px 0 8px}
+  .tool label{display:block;font-size:14px;font-weight:600;margin:0 0 4px}
+  .tool input,.tool select{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(0,0,0,.3);border-radius:6px;font:inherit;background:#fff}
+  .tool .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+  .tool small{display:block;font-size:13px;opacity:.75;margin-top:3px}
+  .tool button{margin-top:14px;padding:11px 20px;border:0;border-radius:6px;background:#173e32;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+  .tool button.ghost{background:transparent;color:#173e32;border:1px solid #173e32;margin-right:8px}
+  .tool table.parts{min-width:640px}.tool table.parts td{padding:6px 5px}.tool table.parts input{padding:7px 8px}
+  .tool table.parts td:first-child input{min-width:150px}
+  .tool button.rm{margin:0;padding:6px 10px;background:transparent;color:#7a2626;border:1px solid rgba(0,0,0,.25);font-weight:600}
+  .result{margin-top:16px}.result table{margin-top:6px}
+  .ok{color:#1d5c3f;font-weight:600}.bad{color:#7a2626;font-weight:600}.warn{color:#7a5310;font-weight:600}
+  .scroll{overflow-x:auto}
+  @media print{.tool button{display:none}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Truck stock reorder point and min/max calculator", "url": "https://getstockstart.com/truck-stock-reorder-calculator.html", "description": "Free reorder point and min/max calculator for HVAC, plumbing and electrical service van stock: enter each part's daily usage, supplier lead time, safety days and unit cost to get the reorder point, a suggested max and the dollars on each van and across the fleet. Nothing is uploaded.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Profitpin LLC"}}</script>
+<link rel="apple-touch-icon" href="/icon-512.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate a reorder point for truck stock?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply the part's average daily usage by the supplier lead time in days, then add safety stock. Here safety stock is average daily usage times the number of safety days you choose. When the count on the van falls to that number or below, it is time to reorder."}}, {"@type": "Question", "name": "What is the difference between the min and the max?", "acceptedAnswer": {"@type": "Answer", "text": "The min is the reorder point: the count at which you reorder. The max is the most you want on the van. When the count reaches the min, order enough to bring it back up to the max. In this calculator the max is the reorder point plus the usage expected over the days between restocks."}}, {"@type": "Question", "name": "Why are the reorder point and max rounded up?", "acceptedAnswer": {"@type": "Answer", "text": "You cannot stock part of a fitting or a capacitor, so the calculator rounds each quantity up to a whole unit. Rounding up keeps you at or above the buffer you asked for. The dollar totals use the rounded-up max."}}, {"@type": "Question", "name": "Is safety days the same as statistical safety stock?", "acceptedAnswer": {"@type": "Answer", "text": "No. Safety days is a simple time-based buffer: a number of extra days of average usage. Statistical methods size safety stock from how much usage and lead time vary and a chosen service level. Those need your usage history. The time-based buffer is easier to set and explain, but it does not measure that variation."}}, {"@type": "Question", "name": "Does StockStart track the stock on my vans?", "acceptedAnswer": {"@type": "Answer", "text": "No. StockStart is not an inventory system and does not count truck stock. It reads supplier invoices against your exported ServiceTitan pricebook and shows which material costs changed, for you to review and import yourself. The current invoice costs it shows can be used as the unit costs in this calculator."}}]}</script>
+</head>
+<body><div id="ppg-home-strip" style="background:#173f2c;color:#fff;font:600 15px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;padding:10px 16px;text-align:center;display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;align-items:center"><span>Free 30-day trial. No card, no automatic charge.</span><a href="https://app.getstockstart.com/signup?utm_source=home&utm_medium=strip" style="background:#fff;color:#173f2c;padding:7px 14px;border-radius:6px;text-decoration:none;font-weight:700">Start free trial</a><a href="https://apps.microsoft.com/detail/9PK7HXBCMQW8?mode=direct&amp;cid=ss-strip-truck-stock-reorder-calculator" style="color:#fff;text-decoration:underline;text-underline-offset:3px">or get it from the Microsoft Store</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header wrap"><a class="brand" href="./" aria-label="StockStart home"><img src="./mark.svg" width="38" height="38" alt=""><span>StockStart<small>BY PROFITPIN</small></span></a><nav aria-label="Main navigation"><a href="./#product">The product</a><a href="./#how-it-works">How it works</a><a href="./#pricing">Pricing</a><a href="./#questions">Questions</a></nav><a class="button small dark" href="https://app.getstockstart.com/signup">Start free trial <span aria-hidden="true">↗</span></a></header>
+<main class="g" id="main">
+  <p class="eyebrow"><span class="dot"></span> STOCKSTART · FREE TOOL</p>
+  <h1>Truck stock reorder point &amp; min/max calculator.</h1>
+  <p class="lede">Set the min and max for the parts on your HVAC, plumbing or electrical service vans. Enter each part's average daily usage, how many days your supplier takes to deliver, how many days of buffer you want and what one unit costs. You get the reorder point, a suggested max and the dollars sitting on each van and across all of them, with the math shown. It runs in your browser. Nothing is uploaded and there is no sign-up.</p>
+
+  <div class="tool" id="calc">
+    <h2>Work out your van stock levels</h2>
+    <h3>Parts on the van</h3>
+    <div class="scroll"><table class="parts"><thead><tr><th>Part</th><th>Avg. daily usage (units)</th><th>Lead time (days)</th><th>Safety days</th><th>Unit cost ($)</th><th><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Remove</span></th></tr></thead><tbody id="rows"></tbody></table></div>
+    <small>Usage is per van, in the same unit you stock (each, foot, box). Lead time is from placing the order to the part being back on the van. The starting rows are made-up examples, not typical figures.</small>
+    <button type="button" class="ghost" id="add">+ Add a part</button>
+    <h3>Restocking and fleet</h3>
+    <div class="grid">
+      <div><label for="cycle">Days between restocks</label><input id="cycle" value="7" inputmode="decimal"><small>How often each van is normally restocked, in the same kind of days as usage.</small></div>
+      <div><label for="vans">Number of vans</label><input id="vans" value="5" inputmode="decimal"><small>Vans that carry this same list.</small></div>
+    </div>
+    <button type="button" id="run">Calculate reorder points</button>
+    <div class="result" id="out" aria-live="polite"></div>
+  </div>
+  <div class="note">This does the arithmetic on the numbers you enter. Quantities are rounded up to whole units and dollars to the cent. It is not financial, legal or tax advice, and none of the starting values is a recommendation or a typical figure. Count usage and lead time in the same kind of day: if usage is per working day, give lead time in working days too.</div>
+
+  <h2>How the reorder point and max are calculated</h2>
+  <p>A part needs reordering while there is still enough on the van to cover the days until the new stock arrives, plus a buffer for a busier week or a late delivery. That count is the reorder point, and it is the min in a min/max system. The max is the most you want on the van: when the count reaches the min, you order enough to bring it back up to the max.</p>
+  <p class="formula">safety stock = average daily usage × safety days<br>reorder point (min) = average daily usage × lead time days + safety stock<br>suggested max = reorder point + average daily usage × days between restocks<br>min and max are rounded up to whole units<br>dollars per van at max = Σ (max × unit cost)<br>average dollars per van ≈ Σ ((safety stock + usage × days between restocks / 2) × unit cost)<br>dollars across vans = dollars per van × number of vans</p>
+  <p>The reorder point is the standard textbook formula: demand during the lead time plus safety stock. The max adds one restock cycle of usage on top, so a van topped up to the max should last until the next restock and still be at or above the reorder point when it arrives. The average-dollars line is the usual textbook estimate of average stock: the safety stock is always there, and the cycle stock runs from full to empty, so on average about half of it is on the van. Real counts will move around it.</p>
+  <p>Safety days here is a simple time-based buffer. Statistical methods size safety stock from how much usage and lead time vary, which needs your usage history. This calculator does not do that.</p>
+
+  <h3>Worked example</h3>
+  <p>These numbers are made up for the example. They are not a suggestion and not a typical van. Three parts, restocked every 7 days, on 5 vans that carry the same list.</p>
+  <div class="scroll"><table><tbody>
+    <tr><th>Part</th><th>Inputs</th><th>Reorder point (min)</th><th>Suggested max</th><th>$ at max</th></tr>
+    <tr><td>Run capacitor</td><td>0.5/day, 3 days lead, 2 safety days, $12.00</td><td>0.5 × 3 + 0.5 × 2 = 2.5 → <b>3</b></td><td>2.5 + 0.5 × 7 = 6 → <b>6</b></td><td>6 × $12.00 = $72.00</td></tr>
+    <tr><td>1/2" copper elbow</td><td>4/day, 2 days lead, 1 safety day, $1.50</td><td>4 × 2 + 4 × 1 = <b>12</b></td><td>12 + 4 × 7 = <b>40</b></td><td>40 × $1.50 = $60.00</td></tr>
+    <tr><td>Contactor</td><td>0.25/day, 5 days lead, 3 safety days, $18.00</td><td>0.25 × 5 + 0.25 × 3 = <b>2</b></td><td>2 + 0.25 × 7 = 3.75 → <b>4</b></td><td>4 × $18.00 = $72.00</td></tr>
+    <tr><td colspan="4"><b>Per van at max</b></td><td><b>$204.00</b></td></tr>
+    <tr><td colspan="4"><b>Across 5 vans at max</b></td><td><b>$1,020.00</b></td></tr>
+  </tbody></table></div>
+  <p>Average dollars per van: capacitor (1 + 3.5 / 2) × $12.00 = $33.00, elbow (4 + 28 / 2) × $1.50 = $27.00, contactor (0.75 + 1.75 / 2) × $18.00 = $29.25, so about $89.25 per van and $446.25 across 5 vans. In practice: when a van is down to 3 capacitors, reorder; when the order arrives, top it up to 6.</p>
+
+  <h2>Getting the inputs right</h2>
+  <ul>
+    <li><b>Average daily usage.</b> Take the units used over a period and divide by the days in that period. A longer period smooths out one big job. Use the same kind of day everywhere: calendar days or working days, not a mix.</li>
+    <li><b>Lead time.</b> The whole wait, from the moment someone notices the count is low to the part being on the van: ordering, supplier delivery or will-call pickup, and getting it from the shop onto the truck.</li>
+    <li><b>Safety days.</b> Your own choice of how many extra days of usage to carry. More days means fewer stock-outs and more dollars on the van.</li>
+    <li><b>Unit cost.</b> What you paid per unit on the latest supplier invoice. If the cost in your pricebook is out of date, the dollar totals will be too.</li>
+  </ul>
+
+  <h2>Related tools</h2>
+  <p>The dollar totals are only as good as the unit costs. Use the <a href="https://getstockstart.com/pricebook-unit-cost-checker.html">pricebook unit cost checker</a> to compare invoice costs with your pricebook, the <a href="https://getstockstart.com/supplier-price-increase-margin-calculator.html">supplier price increase margin calculator</a> to see what a cost increase does to your margin, and the guide to <a href="https://getstockstart.com/vendor-invoice-pricebook-matching.html">matching supplier invoices to pricebook items</a>.</p>
+
+  <h2>Questions</h2>
+  <h3>How do I calculate a reorder point for truck stock?</h3>
+  <p>Multiply the part's average daily usage by the supplier lead time in days, then add safety stock. Here safety stock is average daily usage times the number of safety days you choose. When the count on the van falls to that number or below, it is time to reorder.</p>
+  <h3>What is the difference between the min and the max?</h3>
+  <p>The min is the reorder point: the count at which you reorder. The max is the most you want on the van. When the count reaches the min, order enough to bring it back up to the max. In this calculator the max is the reorder point plus the usage expected over the days between restocks.</p>
+  <h3>Why are the reorder point and max rounded up?</h3>
+  <p>You cannot stock part of a fitting or a capacitor, so the calculator rounds each quantity up to a whole unit. Rounding up keeps you at or above the buffer you asked for. The dollar totals use the rounded-up max.</p>
+  <h3>Is safety days the same as statistical safety stock?</h3>
+  <p>No. Safety days is a simple time-based buffer: a number of extra days of average usage. Statistical methods size safety stock from how much usage and lead time vary and a chosen service level. Those need your usage history. The time-based buffer is easier to set and explain, but it does not measure that variation.</p>
+  <h3>Does StockStart track the stock on my vans?</h3>
+  <p>No. StockStart is not an inventory system and does not count truck stock. It reads supplier invoices against your exported ServiceTitan pricebook and shows which material costs changed, for you to review and import yourself. The current invoice costs it shows can be used as the unit costs in this calculator.</p>
+
+  <div class="cta">
+    <p class="eyebrow"><span class="dot"></span> FROM THE INVOICE ITSELF</p>
+    <h2>Keep the unit costs behind these numbers current.</h2>
+    <p>StockStart reads your supplier invoices against your exported ServiceTitan pricebook and shows which material costs changed, old cost next to new, for you to review and import yourself. It does not count or track van stock. $129.00/month, 30-day trial, no card required. Not affiliated with ServiceTitan.</p>
+    <a class="btn" href="https://app.getstockstart.com/signup?utm_source=truck-stock-calculator&utm_medium=cta">Start your free trial ↗</a>
+  </div>
+</main>
+<script>
+function parseNum(v){var s=String(v==null?'':v).replace(/[\s$,%]/g,'');if(s===''||!/^-?\d*\.?\d+$/.test(s))return null;return Number(s)}
+function money(v){return '$'+(Math.round(v*100)/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+/* Round up to a whole unit, ignoring floating-point noise such as 2.0000000001. */
+function ceilUnits(x){return Math.max(0,Math.ceil(x-1e-9))}
+/* Pure math. parts = [{name, usage, lead, safety, cost}], cycle = days between restocks, vans = number of vans. */
+function truckStock(parts,cycle,vans){
+  var rows=[],perVanMax=0,perVanAvg=0;
+  for(var k=0;k<parts.length;k++){
+    var p=parts[k];
+    var ss=p.usage*p.safety;
+    var ropRaw=p.usage*p.lead+ss;
+    var cycleQty=p.usage*cycle;
+    var maxRaw=ropRaw+cycleQty;
+    var rop=ceilUnits(ropRaw);
+    var max=Math.max(ceilUnits(maxRaw),rop);
+    var dMax=max*p.cost;
+    var avgUnits=ss+cycleQty/2;
+    var dAvg=avgUnits*p.cost;
+    perVanMax+=dMax;perVanAvg+=dAvg;
+    rows.push({name:p.name,safetyStock:ss,ropRaw:ropRaw,rop:rop,cycleQty:cycleQty,maxRaw:maxRaw,max:max,dollarsAtMax:dMax,avgUnits:avgUnits,dollarsAvg:dAvg});
+  }
+  return {rows:rows,perVanMax:perVanMax,perVanAvg:perVanAvg,fleetMax:perVanMax*vans,fleetAvg:perVanAvg*vans};
+}
+if(typeof module!=='undefined')module.exports={truckStock:truckStock,ceilUnits:ceilUnits,parseNum:parseNum,money:money};
+if(typeof document!=='undefined')(function(){
+  function $(id){return document.getElementById(id)}
+  function used(){try{document.dispatchEvent(new Event('ppg-tool-result'))}catch(e){}}
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+  function n2(v){return (Math.round(v*100)/100).toLocaleString('en-US',{maximumFractionDigits:2})}
+  var seq=0;
+  function addRow(v){
+    v=v||{name:'',usage:'',lead:'',safety:'',cost:''};seq++;
+    var tr=document.createElement('tr');
+    tr.innerHTML='<td><input aria-label="Part name '+seq+'" data-f="name" value="'+esc(v.name)+'"></td>'+
+      '<td><input aria-label="Average daily usage '+seq+'" data-f="usage" inputmode="decimal" value="'+esc(v.usage)+'"></td>'+
+      '<td><input aria-label="Lead time days '+seq+'" data-f="lead" inputmode="decimal" value="'+esc(v.lead)+'"></td>'+
+      '<td><input aria-label="Safety days '+seq+'" data-f="safety" inputmode="decimal" value="'+esc(v.safety)+'"></td>'+
+      '<td><input aria-label="Unit cost '+seq+'" data-f="cost" inputmode="decimal" value="'+esc(v.cost)+'"></td>'+
+      '<td><button type="button" class="rm" aria-label="Remove this part">✕</button></td>';
+    tr.querySelector('.rm').addEventListener('click',function(){tr.parentNode.removeChild(tr)});
+    $('rows').appendChild(tr);
+  }
+  addRow({name:'Run capacitor',usage:'0.5',lead:'3',safety:'2',cost:'12.00'});
+  addRow({name:'1/2" copper elbow',usage:'4',lead:'2',safety:'1',cost:'1.50'});
+  addRow({name:'Contactor',usage:'0.25',lead:'5',safety:'3',cost:'18.00'});
+  $('add').addEventListener('click',function(){addRow();var r=$('rows').lastChild;if(r)r.querySelector('input').focus()});
+  $('run').addEventListener('click',function(){
+    var out=$('out'),bad=function(m){out.innerHTML='<p class="bad">'+m+'</p>'};
+    var cycle=parseNum($('cycle').value),vans=parseNum($('vans').value);
+    var trs=$('rows').querySelectorAll('tr'),parts=[];
+    for(var i=0;i<trs.length;i++){
+      var g=function(f){return trs[i].querySelector('[data-f="'+f+'"]').value};
+      var name=String(g('name')).trim(),raw=[g('usage'),g('lead'),g('safety'),g('cost')];
+      if(!name&&raw.join('').trim()==='')continue;
+      var label=name?'"'+esc(name)+'"':'row '+(i+1);
+      var usage=parseNum(raw[0]),lead=parseNum(raw[1]),safety=parseNum(raw[2]),cost=parseNum(raw[3]);
+      if(usage===null||usage<0)return bad('Enter an average daily usage of 0 or more for '+label+'.');
+      if(lead===null||lead<0)return bad('Enter a lead time of 0 days or more for '+label+'.');
+      if(safety===null||safety<0)return bad('Enter safety days of 0 or more for '+label+'.');
+      if(cost===null||cost<0)return bad('Enter a unit cost of 0 or more for '+label+'.');
+      parts.push({name:name||('Row '+(i+1)),usage:usage,lead:lead,safety:safety,cost:cost});
+    }
+    if(!parts.length)return bad('Add at least one part.');
+    if(cycle===null||cycle<0)return bad('Enter days between restocks of 0 or more.');
+    if(vans===null||vans<=0||Math.floor(vans)!==vans)return bad('Enter a whole number of vans, 1 or more.');
+    var r=truckStock(parts,cycle,vans);
+    var h='<div class="scroll"><table><tbody><tr><th>Part</th><th>Reorder point (min)</th><th>Suggested max</th><th>$ at max per van</th></tr>';
+    for(var j=0;j<r.rows.length;j++){
+      var x=r.rows[j],p=parts[j];
+      h+='<tr><td>'+esc(x.name)+'</td>'+
+        '<td>'+n2(p.usage)+' × '+n2(p.lead)+' + '+n2(p.usage)+' × '+n2(p.safety)+' = '+n2(x.ropRaw)+' → <b>'+x.rop+'</b></td>'+
+        '<td>'+n2(x.ropRaw)+' + '+n2(p.usage)+' × '+n2(cycle)+' = '+n2(x.maxRaw)+' → <b>'+x.max+'</b></td>'+
+        '<td>'+x.max+' × '+money(p.cost)+' = '+money(x.dollarsAtMax)+'</td></tr>';
+    }
+    h+='<tr><td colspan="3"><b>Per van, stocked to max</b></td><td><span class="ok">'+money(r.perVanMax)+'</span></td></tr>'+
+      '<tr><td colspan="3"><b>Across '+n2(vans)+' van'+(vans===1?'':'s')+', stocked to max</b></td><td><span class="ok">'+money(r.fleetMax)+'</span></td></tr>'+
+      '<tr><td colspan="3">Average per van (safety stock + half a restock cycle)</td><td>'+money(r.perVanAvg)+'</td></tr>'+
+      '<tr><td colspan="3">Average across '+n2(vans)+' van'+(vans===1?'':'s')+'</td><td>'+money(r.fleetAvg)+'</td></tr>'+
+      '</tbody></table></div><p>Reorder a part when the count on the van is at or below its min; top it back up to its max.</p>';
+    out.innerHTML=h;
+    used();
+  });
+})();
+</script>
+<footer class="wrap"><div class="footer-top"><a class="brand" href="./"><img src="./mark.svg" width="32" height="32" alt=""><span>StockStart<small>BY PROFITPIN</small></span></a><p>Practical software. A clearer way forward.</p><div class="legal-links"><a href="./terms.html">Terms</a><a href="./privacy.html">Privacy</a><a href="./refunds.html">Refunds &amp; cancellation</a><a href="./licenses.html">Third-party notices</a><a href="mailto:support@getstockstart.com">Contact</a></div></div><div class="footer-bottom"><span>© 2026 Profitpin LLC. StockStart.</span><span>ServiceTitan is a trademark of its respective owner. StockStart is independent software and is not affiliated with, endorsed by, or certified by ServiceTitan. It prepares reviewed data; it does not write to your ServiceTitan account.</span></div></footer>
+<script src="/lead-source.js" defer></script><div id="ppg-trial-bar" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:760px;margin:0 auto;background:#173f2c;color:#fff;border-radius:12px;padding:14px 44px 14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.25);font:15px/1.45 system-ui,sans-serif">
+<button type="button" aria-label="Close" onclick="this.parentNode.hidden=true;try{sessionStorage.setItem('ppgbar','x')}catch(e){}" style="position:absolute;top:6px;right:8px;background:none;border:0;color:#fff;font-size:22px;cursor:pointer">&times;</button>
+<strong>See which supplier costs changed against your pricebook export.</strong> No card needed.
+<span style="display:inline-flex;flex-wrap:wrap;gap:10px;margin-top:8px;align-items:center"><a href="https://app.getstockstart.com/signup?utm_source=tool&utm_medium=bar" style="background:#fff;color:#173f2c;padding:8px 14px;border-radius:8px;font-weight:700;text-decoration:none">Start the free 30-day trial</a>
+<a href="https://apps.microsoft.com/detail/9PK7HXBCMQW8?mode=direct&cid=ss-tool-bar" style="color:#fff">or get StockStart from the Microsoft Store</a></span></div>
+<script>(function(){var b=document.getElementById('ppg-trial-bar');if(!b)return;var done=false;function used(){try{var k='pp_used_'+location.pathname;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');if(/^(localhost|127\.)/.test(location.hostname))return;var u='',c='';try{var L=JSON.parse(localStorage.getItem('profitpin_lead')||'null')||{};u=L.utm_source||'';c=/^e-[a-z0-9-]{3,60}$/.test(L.ref||'')?L.ref:''}catch(e){}var p='/tool-used'+location.pathname.replace(/\.html$/,''),h=function(x){return 'https://license.getsaleledger.com/growth/hit?'+new URLSearchParams({s:location.hostname,p:x,f:'0',r:'',u:u,t:String(Date.now())})};new Image().src=h(p);if(c)new Image().src=h('/@co/'+c+p)}catch(e){}}document.addEventListener('ppg-tool-result',used);function show(){if(done)return;done=true;try{if(sessionStorage.getItem('ppgbar'))return}catch(e){}setTimeout(function(){b.hidden=false},2500)}var m=document.querySelector('main')||document.body;var n=0;m.addEventListener('change',function(){if(++n>=4)show()});m.addEventListener('click',function(e){if(e.target.closest('button'))show()});})();</script>
+</body>
+</html>
