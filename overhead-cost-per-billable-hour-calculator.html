@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="./styles.css">
+<title>Overhead Cost per Billable Hour Calculator for HVAC, Plumbing &amp; Electrical</title>
+<meta name="description" content="Free overhead calculator for service contractors: from monthly overhead, field techs, paid hours and billable-hour efficiency, find overhead cost per billable hour, the break-even hourly rate with tech wage and burden, and the rate for a target net profit. Math shown. Nothing is uploaded.">
+<link rel="canonical" href="https://getstockstart.com/overhead-cost-per-billable-hour-calculator.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="StockStart"><meta property="og:title" content="Overhead Cost per Billable Hour Calculator for HVAC, Plumbing &amp; Electrical"><meta property="og:description" content="Free overhead calculator for service contractors: from monthly overhead, field techs, paid hours and billable-hour efficiency, find overhead cost per billable hour, the break-even hourly rate with tech wage and burden, and the rate for a target net profit. Math shown. Nothing is uploaded."><meta property="og:url" content="https://getstockstart.com/overhead-cost-per-billable-hour-calculator.html">
+<style>
+  .g{max-width:860px;margin:0 auto;padding:40px 20px 80px;line-height:1.6}
+  .g h1{font-size:38px;line-height:1.1;margin:8px 0 14px}.g h2{font-size:24px;margin:40px 0 10px}.g h3{font-size:18px;margin:26px 0 6px}
+  .g p,.g li{max-width:720px}.g ul,.g ol{padding-left:22px}.g li{margin-bottom:7px}
+  .g .lede{font-size:18px;opacity:.85;max-width:720px}
+  .g table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 6px;background:rgba(255,255,255,.55)}
+  .g th,.g td{text-align:left;padding:9px 11px;border-bottom:1px solid rgba(0,0,0,.15);vertical-align:top}.g th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.75;font-weight:600}
+  .g .note{border-left:3px solid currentColor;padding:10px 14px;margin:14px 0;max-width:720px;background:rgba(0,0,0,.04);font-size:15px}
+  .g .formula{font-family:ui-monospace,Consolas,monospace;font-size:15px;background:rgba(0,0,0,.04);padding:10px 14px;border-radius:6px;max-width:720px;overflow-x:auto}
+  .g .cta{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:24px 26px;margin-top:36px;background:rgba(255,255,255,.6)}
+  .g .cta h2{margin-top:0}.g .cta .btn{display:inline-block;padding:11px 20px;border-radius:6px;background:#173e32;color:#fff !important;text-decoration:none;font-weight:600;margin-top:8px}
+  @media print{header,footer,.g .cta{display:none}.g{padding:0}}
+  @media (max-width:560px){.g h1{font-size:30px}}
+</style>
+<style>
+  .tool{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:20px 22px;margin:18px 0;background:rgba(255,255,255,.6)}
+  .tool h2{margin-top:0}.tool h3{margin:20px 0 8px}
+  .tool label{display:block;font-size:14px;font-weight:600;margin:0 0 4px}
+  .tool input,.tool select{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(0,0,0,.3);border-radius:6px;font:inherit;background:#fff}
+  .tool .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+  .tool small{display:block;font-size:13px;opacity:.75;margin-top:3px}
+  .tool button{margin-top:14px;padding:11px 20px;border:0;border-radius:6px;background:#173e32;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+  .result{margin-top:16px}.result table{margin-top:6px}
+  .ok{color:#1d5c3f;font-weight:600}.bad{color:#7a2626;font-weight:600}.warn{color:#7a5310;font-weight:600}
+  .scroll{overflow-x:auto}
+  @media print{.tool button{display:none}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Overhead cost per billable hour calculator", "url": "https://getstockstart.com/overhead-cost-per-billable-hour-calculator.html", "description": "Free overhead calculator for service contractors: from monthly overhead, field techs, paid hours and billable-hour efficiency, find overhead cost per billable hour, the break-even hourly rate with tech wage and burden, and the rate for a target net profit. Math shown. Nothing is uploaded.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Profitpin LLC"}}</script>
+<link rel="apple-touch-icon" href="/icon-512.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is overhead cost per billable hour?", "acceptedAnswer": {"@type": "Answer", "text": "It is your monthly overhead divided by the hours your field techs actually bill in a month. Billable hours are paid tech hours times your billable-hour efficiency. Every billed hour has to carry that much overhead before it pays for the tech or earns a profit."}}, {"@type": "Question", "name": "Why divide by billable hours and not paid hours?", "acceptedAnswer": {"@type": "Answer", "text": "You pay techs for drive time, shop time, training and waiting, but you can only charge customers for billable hours. Overhead and the wages for the unbilled hours have to be recovered through the hours you do bill, so the cost per billable hour is higher than the cost per paid hour."}}, {"@type": "Question", "name": "Is the target net profit a margin or a markup?", "acceptedAnswer": {"@type": "Answer", "text": "On this page the target net profit is a margin: a percent of the price. The rate is break-even divided by (1 minus the margin). The calculator also shows the same result as a markup, which is a percent added on top of break-even cost. A 20% margin is a 25% markup, not a 20% markup."}}, {"@type": "Question", "name": "Does the hourly rate cover materials?", "acceptedAnswer": {"@type": "Answer", "text": "No. This rate covers overhead, tech wages and burden, and profit on labor hours. Price materials separately, or add their cost and markup into your flat-rate tasks."}}, {"@type": "Question", "name": "What should I count as overhead?", "acceptedAnswer": {"@type": "Answer", "text": "Count the monthly costs of running the business that are not field tech wages or job materials: rent, trucks and fuel, insurance, office and management pay, software, phones, marketing, tools, and similar. If an owner draws a salary for office work, include it. Do not count the field tech wages here; they are entered separately."}}]}</script>
+</head>
+<body><div id="ppg-home-strip" style="background:#173f2c;color:#fff;font:600 15px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;padding:10px 16px;text-align:center;display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;align-items:center"><span>Free 30-day trial. No card, no automatic charge.</span><a href="https://app.getstockstart.com/signup?utm_source=home&utm_medium=strip" style="background:#fff;color:#173f2c;padding:7px 14px;border-radius:6px;text-decoration:none;font-weight:700">Start free trial</a><a href="https://apps.microsoft.com/detail/9PK7HXBCMQW8?mode=direct&amp;cid=ss-strip-overhead-per-billable-hour" style="color:#fff;text-decoration:underline;text-underline-offset:3px">or get it from the Microsoft Store</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header wrap"><a class="brand" href="./" aria-label="StockStart home"><img src="./mark.svg" width="38" height="38" alt=""><span>StockStart<small>BY PROFITPIN</small></span></a><nav aria-label="Main navigation"><a href="./#product">The product</a><a href="./#how-it-works">How it works</a><a href="./#pricing">Pricing</a><a href="./#questions">Questions</a></nav><a class="button small dark" href="https://app.getstockstart.com/signup">Start free trial <span aria-hidden="true">↗</span></a></header>
+<main class="g" id="main">
+  <p class="eyebrow"><span class="dot"></span> STOCKSTART · FREE TOOL</p>
+  <h1>Overhead cost per billable hour calculator.</h1>
+  <p class="lede">For HVAC, plumbing and electrical service shops. Enter your monthly overhead, how many field techs you have, their paid hours and how many of those hours you actually bill. See your overhead cost per billable hour, the break-even hourly rate once tech wage and burden are added, and the rate you need for a target net profit, with the math shown. It runs in your browser. Nothing is uploaded and there is no sign-up.</p>
+
+  <div class="tool" id="calc">
+    <h2>Work out your overhead per billable hour</h2>
+    <p style="margin:0 0 8px;font-size:14px;opacity:.8">Every starting value below is a placeholder so the calculator shows a result. None is a typical figure or a recommendation. Replace each one with your own numbers.</p>
+    <h3>Monthly overhead ($/month)</h3>
+    <p style="margin:0 0 8px;font-size:14px;opacity:.8">Costs of running the business that are not field tech wages or job materials. Leave a line blank or 0 if it does not apply.</p>
+    <div class="grid">
+      <div><label for="oRent">Rent and utilities</label><input id="oRent" value="4000" inputmode="decimal"><small>Placeholder.</small></div>
+      <div><label for="oTrucks">Trucks, fuel and upkeep</label><input id="oTrucks" value="3000" inputmode="decimal"><small>Placeholder.</small></div>
+      <div><label for="oIns">Insurance</label><input id="oIns" value="1500" inputmode="decimal"><small>Placeholder.</small></div>
+      <div><label for="oOffice">Office and management pay</label><input id="oOffice" value="6000" inputmode="decimal"><small>Placeholder. Include burden on this pay.</small></div>
+      <div><label for="oSoft">Software and phones</label><input id="oSoft" value="800" inputmode="decimal"><small>Placeholder.</small></div>
+      <div><label for="oOther">Other (marketing, tools, fees)</label><input id="oOther" value="1200" inputmode="decimal"><small>Placeholder.</small></div>
+    </div>
+
+    <h3>Field techs and hours</h3>
+    <div class="grid">
+      <div><label for="techs">Number of field techs</label><input id="techs" value="4" inputmode="decimal"><small>Placeholder. Techs who bill hours to customers.</small></div>
+      <div><label for="paid">Paid hours per tech per month</label><input id="paid" value="173" inputmode="decimal"><small>Placeholder. Weekly hours × 52 / 12 turns a week into a month.</small></div>
+      <div><label for="eff">Billable-hour efficiency (%)</label><input id="eff" value="60" inputmode="decimal"><small>Placeholder. Share of paid hours you bill to customers. Above 0, up to 100.</small></div>
+    </div>
+
+    <h3>Tech pay and profit</h3>
+    <div class="grid">
+      <div><label for="wage">Average tech wage ($/hour)</label><input id="wage" value="30" inputmode="decimal"><small>Placeholder. Per paid hour.</small></div>
+      <div><label for="burden">Payroll burden (%)</label><input id="burden" value="25" inputmode="decimal"><small>Placeholder. Taxes, insurance and benefits as a percent of wages. Enter 0 to leave out.</small></div>
+      <div><label for="profit">Target net profit (% of price, margin)</label><input id="profit" value="15" inputmode="decimal"><small>Placeholder. A margin, not a markup. Must be below 100%.</small></div>
+    </div>
+    <button type="button" id="run">Calculate</button>
+    <div class="result" id="out" aria-live="polite"></div>
+  </div>
+  <div class="note">This does the arithmetic on the numbers you enter. Results are rounded to the cent. The rates cover labor hours only, not materials. It is not financial or tax advice, and none of the starting values is a recommendation or a typical figure.</div>
+
+  <h2>How it is calculated</h2>
+  <p>Techs are paid for more hours than they bill. Overhead and the wages for unbilled hours both have to be recovered through the hours you do bill, so everything is divided by billable hours.</p>
+  <p class="formula">total overhead = sum of the monthly overhead lines<br>paid hours = techs × paid hours per tech<br>billable hours = paid hours × efficiency %<br>overhead per billable hour = total overhead / billable hours<br>loaded wage per paid hour = wage × (1 + burden %)<br>tech cost per billable hour = loaded wage per paid hour / efficiency %<br>break-even rate = overhead per billable hour + tech cost per billable hour<br>rate for target profit = break-even rate / (1 − target net profit %)<br>same rate as a markup on break-even = target % / (1 − target %)</p>
+  <h3>Margin vs markup</h3>
+  <p><b>Margin</b> is profit as a percent of the price. <b>Markup</b> is profit as a percent of the cost. They are not the same number. If break-even is $100.00 and you want a 20% margin, the rate is $100.00 / 0.80 = $125.00; the $25.00 profit is 20% of the $125.00 price but 25% of the $100.00 cost. Adding 20% on top of cost ($120.00) only gives a margin of $20.00 / $120.00 = 16.67%. This page takes your target as a margin and shows the matching markup.</p>
+
+  <h3>Worked example</h3>
+  <p>These numbers are made up for the example. They are not a suggestion and not typical. Overhead of $4,000.00 + $3,000.00 + $1,500.00 + $6,000.00 + $800.00 + $1,200.00 = $16,500.00 a month, 4 techs paid 173 hours a month each, 60% billable-hour efficiency, a $30.00 wage with 25% burden, and a 15% target net profit.</p>
+  <div class="scroll"><table><tbody>
+    <tr><th>Step</th><th>Calculation</th><th>Result</th></tr>
+    <tr><td>Paid hours</td><td>4 × 173</td><td>692 h</td></tr>
+    <tr><td>Billable hours</td><td>692 × 0.60</td><td>415.2 h</td></tr>
+    <tr><td><b>Overhead per billable hour</b></td><td>$16,500.00 / 415.2</td><td><b>$39.74</b></td></tr>
+    <tr><td>Loaded wage per paid hour</td><td>$30.00 × 1.25</td><td>$37.50</td></tr>
+    <tr><td>Tech cost per billable hour</td><td>$37.50 / 0.60</td><td>$62.50</td></tr>
+    <tr><td><b>Break-even rate</b></td><td>$39.74 + $62.50</td><td><b>$102.24</b></td></tr>
+    <tr><td><b>Rate for 15% net profit (margin)</b></td><td>$102.24 / 0.85</td><td><b>$120.28</b></td></tr>
+    <tr><td>Same rate as a markup</td><td>0.15 / 0.85</td><td>17.65% on break-even</td></tr>
+  </tbody></table></div>
+
+  <h2>Related calculators</h2>
+  <p>To build a full labor rate from wage, burden and margin, use the <a href="./hvac-labor-rate-calculator.html">HVAC &amp; plumbing labor rate calculator</a>. To turn an hourly rate into task prices, use the <a href="./flat-rate-pricing-calculator.html">flat-rate pricing calculator</a>.</p>
+
+  <h2>Questions</h2>
+  <h3>What is overhead cost per billable hour?</h3>
+  <p>It is your monthly overhead divided by the hours your field techs actually bill in a month. Billable hours are paid tech hours times your billable-hour efficiency. Every billed hour has to carry that much overhead before it pays for the tech or earns a profit.</p>
+  <h3>Why divide by billable hours and not paid hours?</h3>
+  <p>You pay techs for drive time, shop time, training and waiting, but you can only charge customers for billable hours. Overhead and the wages for the unbilled hours have to be recovered through the hours you do bill, so the cost per billable hour is higher than the cost per paid hour.</p>
+  <h3>Is the target net profit a margin or a markup?</h3>
+  <p>On this page the target net profit is a margin: a percent of the price. The rate is break-even divided by (1 minus the margin). The calculator also shows the same result as a markup, which is a percent added on top of break-even cost. A 20% margin is a 25% markup, not a 20% markup.</p>
+  <h3>Does the hourly rate cover materials?</h3>
+  <p>No. This rate covers overhead, tech wages and burden, and profit on labor hours. Price materials separately, or add their cost and markup into your flat-rate tasks.</p>
+  <h3>What should I count as overhead?</h3>
+  <p>Count the monthly costs of running the business that are not field tech wages or job materials: rent, trucks and fuel, insurance, office and management pay, software, phones, marketing, tools, and similar. If an owner draws a salary for office work, include it. Do not count the field tech wages here; they are entered separately.</p>
+
+  <div class="cta">
+    <p class="eyebrow"><span class="dot"></span> FROM THE INVOICE ITSELF</p>
+    <h2>Keep the material side of your pricebook current.</h2>
+    <p>StockStart reads your supplier invoices against your exported ServiceTitan pricebook and shows which material costs changed, old cost next to new, for you to review and import yourself. $129.00/month, 30-day trial, no card required. Not affiliated with ServiceTitan.</p>
+    <a class="btn" href="https://app.getstockstart.com/signup?utm_source=ss-overhead-per-billable-hour&utm_medium=cta">Start your free trial ↗</a>
+  </div>
+</main>
+<script>
+function parseNum(v){var s=String(v==null?'':v).replace(/[\s$,%]/g,'');if(s===''||!/^-?\d*\.?\d+$/.test(s))return null;return Number(s)}
+function money(v){return '$'+(Math.round(v*100)/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function pct(v){return (Math.round(v*100)/100).toLocaleString('en-US',{maximumFractionDigits:2})+'%'}
+/* Pure math. i = {overhead, techs, paid, eff, wage, burden, profit}. Whole-number percents. */
+function overheadPerBillableHour(i){
+  var e=i.eff/100;
+  var paidHours=i.techs*i.paid;
+  var billHours=paidHours*e;
+  var ohPerHour=i.overhead/billHours;
+  var loadedWage=i.wage*(1+i.burden/100);
+  var techPerHour=loadedWage/e;
+  var breakEven=ohPerHour+techPerHour;
+  var k=1-i.profit/100;
+  var target=breakEven/k;
+  var markup=k>0?i.profit/100/k*100:0;
+  return {paidHours:paidHours,billHours:billHours,ohPerHour:ohPerHour,loadedWage:loadedWage,techPerHour:techPerHour,breakEven:breakEven,target:target,markup:markup,profitPerHour:target-breakEven};
+}
+if(typeof module!=='undefined')module.exports={overheadPerBillableHour:overheadPerBillableHour,parseNum:parseNum,money:money};
+if(typeof document!=='undefined')(function(){
+  function $(id){return document.getElementById(id)}
+  function used(){try{document.dispatchEvent(new Event('ppg-tool-result'))}catch(e){}}
+  function row(k,c,v){return '<tr><td>'+k+'</td><td>'+c+'</td><td><b>'+v+'</b></td></tr>'}
+  function n2(v){return (Math.round(v*100)/100).toLocaleString('en-US',{maximumFractionDigits:2})}
+  function n4(v){return (Math.round(v*10000)/10000).toLocaleString('en-US',{maximumFractionDigits:4})}
+  var lines=[['oRent','rent and utilities'],['oTrucks','trucks'],['oIns','insurance'],['oOffice','office and management pay'],['oSoft','software and phones'],['oOther','other overhead']];
+  $('run').addEventListener('click',function(){
+    var out=$('out'),bad=function(m){out.innerHTML='<p class="bad">'+m+'</p>'};
+    var overhead=0,parts=[];
+    for(var j=0;j<lines.length;j++){
+      var raw=$(lines[j][0]).value;
+      if(String(raw).trim()==='')continue;
+      var v=parseNum(raw);
+      if(v===null||v<0)return bad('Enter 0 or more for '+lines[j][1]+'.');
+      overhead+=v;if(v>0)parts.push(money(v));
+    }
+    var techs=parseNum($('techs').value),paid=parseNum($('paid').value),eff=parseNum($('eff').value),
+      wage=parseNum($('wage').value),burden=parseNum($('burden').value),profit=parseNum($('profit').value);
+    if(String($('burden').value).trim()==='')burden=0;
+    if(techs===null||techs<=0)return bad('Enter a number of field techs above 0.');
+    if(paid===null||paid<=0)return bad('Enter paid hours per tech per month above 0.');
+    if(paid>744)return bad('Paid hours per tech per month cannot be more than the hours in a month (744).');
+    if(eff===null||eff<=0||eff>100)return bad('Enter a billable-hour efficiency above 0% and up to 100%.');
+    if(wage===null||wage<0)return bad('Enter a tech wage of 0 or more.');
+    if(burden===null||burden<0)return bad('Enter a payroll burden of 0% or more.');
+    if(profit===null||profit<0||profit>=100)return bad('Enter a target net profit of 0% or more and below 100%.');
+    var r=overheadPerBillableHour({overhead:overhead,techs:techs,paid:paid,eff:eff,wage:wage,burden:burden,profit:profit});
+    var e=eff/100,k=1-profit/100;
+    var h='<div class="scroll"><table><tbody><tr><th>Line</th><th>Calculation</th><th>Result</th></tr>'+
+      row('Total overhead',parts.length>1?parts.join(' + '):(parts[0]||'no overhead entered'),money(overhead))+
+      row('Paid hours',n2(techs)+' × '+n2(paid),n2(r.paidHours)+' h')+
+      row('Billable hours',n2(r.paidHours)+' × '+n4(e),n2(r.billHours)+' h')+
+      row('Overhead per billable hour',money(overhead)+' / '+n2(r.billHours),'<span class="ok">'+money(r.ohPerHour)+'</span>')+
+      row('Loaded wage per paid hour',money(wage)+' × '+n4(1+burden/100),money(r.loadedWage))+
+      row('Tech cost per billable hour',money(r.loadedWage)+' / '+n4(e),money(r.techPerHour))+
+      row('Break-even rate',money(r.ohPerHour)+' + '+money(r.techPerHour),'<span class="ok">'+money(r.breakEven)+'</span>')+
+      row('Rate for '+pct(profit)+' net profit (margin)',money(r.breakEven)+' / '+n4(k),'<span class="ok">'+money(r.target)+'</span>')+
+      row('Profit per billable hour',money(r.target)+' − '+money(r.breakEven),money(r.profitPerHour))+
+      row('Same rate as a markup on break-even',n4(profit/100)+' / '+n4(k),pct(r.markup))+
+      '</tbody></table></div>'+
+      '<p style="font-size:14px;opacity:.8">The '+pct(profit)+' target is a margin (percent of the price). Adding '+pct(profit)+' on top of break-even as a markup would give '+money(r.breakEven*(1+profit/100))+', which is a margin of only '+pct(profit>0?(profit/100)/(1+profit/100)*100:0)+'. Rates cover labor hours only, not materials.</p>';
+    if(overhead===0)h+='<p class="warn">No overhead was entered, so the rates cover tech pay and profit only.</p>';
+    if(wage===0)h+='<p class="warn">The tech wage is 0, so the rates leave out field labor cost.</p>';
+    out.innerHTML=h;
+    used();
+  });
+})();
+</script>
+<footer class="wrap"><div class="footer-top"><a class="brand" href="./"><img src="./mark.svg" width="32" height="32" alt=""><span>StockStart<small>BY PROFITPIN</small></span></a><p>Practical software. A clearer way forward.</p><div class="legal-links"><a href="./terms.html">Terms</a><a href="./privacy.html">Privacy</a><a href="./refunds.html">Refunds &amp; cancellation</a><a href="./licenses.html">Third-party notices</a><a href="mailto:support@getstockstart.com">Contact</a></div></div><div class="footer-bottom"><span>© 2026 Profitpin LLC. StockStart.</span><span>ServiceTitan is a trademark of its respective owner. StockStart is independent software and is not affiliated with, endorsed by, or certified by ServiceTitan. It prepares reviewed data; it does not write to your ServiceTitan account.</span></div></footer>
+<script src="/lead-source.js" defer></script><div id="ppg-trial-bar" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:760px;margin:0 auto;background:#173f2c;color:#fff;border-radius:12px;padding:14px 44px 14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.25);font:15px/1.45 system-ui,sans-serif">
+<button type="button" aria-label="Close" onclick="this.parentNode.hidden=true;try{sessionStorage.setItem('ppgbar','x')}catch(e){}" style="position:absolute;top:6px;right:8px;background:none;border:0;color:#fff;font-size:22px;cursor:pointer">&times;</button>
+<strong>See which supplier costs changed against your pricebook export.</strong> No card needed.
+<span style="display:inline-flex;flex-wrap:wrap;gap:10px;margin-top:8px;align-items:center"><a href="https://app.getstockstart.com/signup?utm_source=tool&utm_medium=bar" style="background:#fff;color:#173f2c;padding:8px 14px;border-radius:8px;font-weight:700;text-decoration:none">Start the free 30-day trial</a>
+<a href="https://apps.microsoft.com/detail/9PK7HXBCMQW8?mode=direct&cid=ss-tool-bar" style="color:#fff">or get StockStart from the Microsoft Store</a></span></div>
+<script>(function(){var b=document.getElementById('ppg-trial-bar');if(!b)return;var done=false;function used(){try{var k='pp_used_'+location.pathname;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');if(/^(localhost|127\.)/.test(location.hostname))return;var u='',c='';try{var L=JSON.parse(localStorage.getItem('profitpin_lead')||'null')||{};u=L.utm_source||'';c=/^e-[a-z0-9-]{3,60}$/.test(L.ref||'')?L.ref:''}catch(e){}var p='/tool-used'+location.pathname.replace(/\.html$/,''),h=function(x){return 'https://license.getsaleledger.com/growth/hit?'+new URLSearchParams({s:location.hostname,p:x,f:'0',r:'',u:u,t:String(Date.now())})};new Image().src=h(p);if(c)new Image().src=h('/@co/'+c+p)}catch(e){}}document.addEventListener('ppg-tool-result',used);function show(){if(done)return;done=true;try{if(sessionStorage.getItem('ppgbar'))return}catch(e){}setTimeout(function(){b.hidden=false},2500)}var m=document.querySelector('main')||document.body;var n=0;m.addEventListener('change',function(){if(++n>=4)show()});m.addEventListener('click',function(e){if(e.target.closest('button'))show()});})();</script>
+</body>
+</html>

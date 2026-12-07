@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="./styles.css">
+<title>Callback Cost Calculator for HVAC, Plumbing &amp; Electrical Contractors</title>
+<meta name="description" content="Free callback cost calculator: from jobs per month, callback rate, tech hours per callback, loaded labor cost, truck cost, parts and lost billable revenue, see what warranty return trips cost per callback, per month, per year and per job. Nothing is uploaded.">
+<link rel="canonical" href="https://getstockstart.com/callback-cost-calculator.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="StockStart"><meta property="og:title" content="Callback Cost Calculator for HVAC, Plumbing &amp; Electrical Contractors"><meta property="og:description" content="Free callback cost calculator: from jobs per month, callback rate, tech hours per callback, loaded labor cost, truck cost, parts and lost billable revenue, see what warranty return trips cost per callback, per month, per year and per job. Nothing is uploaded."><meta property="og:url" content="https://getstockstart.com/callback-cost-calculator.html">
+<style>
+  .g{max-width:860px;margin:0 auto;padding:40px 20px 80px;line-height:1.6}
+  .g h1{font-size:38px;line-height:1.1;margin:8px 0 14px}.g h2{font-size:24px;margin:40px 0 10px}.g h3{font-size:18px;margin:26px 0 6px}
+  .g p,.g li{max-width:720px}.g ul,.g ol{padding-left:22px}.g li{margin-bottom:7px}
+  .g .lede{font-size:18px;opacity:.85;max-width:720px}
+  .g table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 6px;background:rgba(255,255,255,.55)}
+  .g th,.g td{text-align:left;padding:9px 11px;border-bottom:1px solid rgba(0,0,0,.15);vertical-align:top}.g th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.75;font-weight:600}
+  .g .note{border-left:3px solid currentColor;padding:10px 14px;margin:14px 0;max-width:720px;background:rgba(0,0,0,.04);font-size:15px}
+  .g .formula{font-family:ui-monospace,Consolas,monospace;font-size:15px;background:rgba(0,0,0,.04);padding:10px 14px;border-radius:6px;max-width:720px;overflow-x:auto}
+  .g .cta{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:24px 26px;margin-top:36px;background:rgba(255,255,255,.6)}
+  .g .cta h2{margin-top:0}.g .cta .btn{display:inline-block;padding:11px 20px;border-radius:6px;background:#173e32;color:#fff !important;text-decoration:none;font-weight:600;margin-top:8px}
+  @media print{header,footer,.g .cta{display:none}.g{padding:0}}
+  @media (max-width:560px){.g h1{font-size:30px}}
+</style>
+<style>
+  .tool{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:20px 22px;margin:18px 0;background:rgba(255,255,255,.6)}
+  .tool h2{margin-top:0}.tool h3{margin:20px 0 8px}
+  .tool label{display:block;font-size:14px;font-weight:600;margin:0 0 4px}
+  .tool input,.tool select{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(0,0,0,.3);border-radius:6px;font:inherit;background:#fff}
+  .tool .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+  .tool small{display:block;font-size:13px;opacity:.75;margin-top:3px}
+  .tool button{margin-top:14px;padding:11px 20px;border:0;border-radius:6px;background:#173e32;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+  .result{margin-top:16px}.result table{margin-top:6px}
+  .ok{color:#1d5c3f;font-weight:600}.bad{color:#7a2626;font-weight:600}.warn{color:#7a5310;font-weight:600}
+  .scroll{overflow-x:auto}
+  @media print{.tool button{display:none}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Callback cost calculator", "url": "https://getstockstart.com/callback-cost-calculator.html", "description": "Free callback cost calculator: from jobs per month, callback rate, tech hours per callback, loaded labor cost, truck cost, parts and lost billable revenue, see what warranty return trips cost per callback, per month, per year and per job. Nothing is uploaded.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Profitpin LLC"}}</script>
+<link rel="apple-touch-icon" href="/icon-512.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What counts as a callback?", "acceptedAnswer": {"@type": "Answer", "text": "On this page, a callback is a return trip to fix or redo work you already did, where you do not charge the customer. Count the trips you would not have made if the first visit had been right. Planned follow-up visits that the customer pays for are not callbacks."}}, {"@type": "Question", "name": "How do I find my callback rate?", "acceptedAnswer": {"@type": "Answer", "text": "Count the no-charge return trips in a period and divide by the jobs completed in the same period, then multiply by 100. Use a few months if you can, so one bad week does not set the number."}}, {"@type": "Question", "name": "Why is lost billable revenue counted separately?", "acceptedAnswer": {"@type": "Answer", "text": "While a tech is on a callback, they are not on a paying job. If your board is full, those hours are revenue you did not earn. If the tech would have been paid anyway, the wage is spent either way, so some shops count only the lost revenue, or enter lost gross profit per hour instead of revenue. The calculator shows the out-of-pocket cost and the lost revenue on separate lines so you can decide. Enter 0 for lost revenue if your techs have open time."}}, {"@type": "Question", "name": "What does the cost added to every job mean?", "acceptedAnswer": {"@type": "Answer", "text": "It is the monthly callback cost divided by all jobs in the month. Every job, including the ones that never come back, has to carry that amount in its price for the callbacks to be paid for."}}]}</script>
+</head>
+<body><div id="ppg-home-strip" style="background:#173f2c;color:#fff;font:600 15px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;padding:10px 16px;text-align:center;display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;align-items:center"><span>Free 30-day trial. No card, no automatic charge.</span><a href="https://app.getstockstart.com/signup?utm_source=home&utm_medium=strip" style="background:#fff;color:#173f2c;padding:7px 14px;border-radius:6px;text-decoration:none;font-weight:700">Start free trial</a><a href="https://apps.microsoft.com/detail/9PK7HXBCMQW8?mode=direct&amp;cid=ss-strip-callback-cost" style="color:#fff;text-decoration:underline;text-underline-offset:3px">or get it from the Microsoft Store</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header wrap"><a class="brand" href="./" aria-label="StockStart home"><img src="./mark.svg" width="38" height="38" alt=""><span>StockStart<small>BY PROFITPIN</small></span></a><nav aria-label="Main navigation"><a href="./#product">The product</a><a href="./#how-it-works">How it works</a><a href="./#pricing">Pricing</a><a href="./#questions">Questions</a></nav><a class="button small dark" href="https://app.getstockstart.com/signup">Start free trial <span aria-hidden="true">↗</span></a></header>
+<main class="g" id="main">
+  <p class="eyebrow"><span class="dot"></span> STOCKSTART · FREE TOOL</p>
+  <h1>Callback cost calculator.</h1>
+  <p class="lede">A callback is a return trip to fix or redo work at no charge. Enter your own numbers to see what callbacks cost you: per callback, per month, per year, and the amount every job has to carry to pay for them. The math is shown under the result. It runs in your browser. Nothing is uploaded and there is no sign-up.</p>
+
+  <div class="tool" id="calc">
+    <h2>Work out your callback cost</h2>
+    <p style="margin:0 0 8px;font-size:14px;opacity:.8">Every starting value below is a placeholder so the calculator shows a result. None is a typical figure or a recommendation. Replace each one with your own number.</p>
+    <h3>Volume</h3>
+    <div class="grid">
+      <div><label for="jobs">Jobs per month</label><input id="jobs" value="200" inputmode="decimal"><small>Placeholder. Completed jobs in a month.</small></div>
+      <div><label for="rate">Callback rate (%)</label><input id="rate" value="5" inputmode="decimal"><small>Placeholder. No-charge return trips as a percent of jobs.</small></div>
+    </div>
+    <h3>Cost of one callback</h3>
+    <div class="grid">
+      <div><label for="hours">Tech hours per callback</label><input id="hours" value="2" inputmode="decimal"><small>Placeholder. Drive time plus time on site.</small></div>
+      <div><label for="labor">Loaded labor cost ($/hour)</label><input id="labor" value="45" inputmode="decimal"><small>Placeholder. Wage plus payroll taxes, insurance and benefits per hour.</small></div>
+      <div><label for="truck">Truck cost per trip ($)</label><input id="truck" value="25" inputmode="decimal"><small>Placeholder. Fuel and wear for one trip. Enter 0 to leave out.</small></div>
+      <div><label for="parts">Parts per callback ($)</label><input id="parts" value="40" inputmode="decimal"><small>Placeholder. Parts you replace at no charge. Enter 0 to leave out.</small></div>
+      <div><label for="lost">Lost billable revenue ($/hour)</label><input id="lost" value="150" inputmode="decimal"><small>Placeholder. What the tech would have billed on a paying job. Enter 0 if your techs have open time.</small></div>
+    </div>
+    <button type="button" id="run">Calculate callback cost</button>
+    <div class="result" id="out" aria-live="polite"></div>
+  </div>
+  <div class="note">This does the arithmetic on the numbers you enter. Results are rounded to the cent. It is not financial or tax advice, and none of the starting values is a recommendation or a typical figure.</div>
+
+  <h2>How the callback cost is calculated</h2>
+  <p>Each callback costs the tech hours at your loaded labor cost, the truck trip and the parts. That is the out-of-pocket cost. On top of that, the hours spent on a callback are hours not spent on a paying job; that is the lost revenue. The total is multiplied by the number of callbacks, then spread over all jobs.</p>
+  <p class="formula">callbacks per month = jobs per month × callback rate<br>labor per callback = tech hours × loaded labor cost<br>out-of-pocket per callback = labor + truck cost + parts<br>lost revenue per callback = tech hours × lost billable revenue per hour<br>cost per callback = out-of-pocket + lost revenue<br>monthly cost = callbacks per month × cost per callback<br>yearly cost = monthly cost × 12<br>cost added to every job = monthly cost / jobs per month</p>
+
+  <h3>Worked example</h3>
+  <p>These numbers are made up for the example. They are not a suggestion and not a typical figure. 200 jobs a month, a 5% callback rate, 2 tech hours per callback, a $45.00 loaded labor cost, a $25.00 truck cost per trip, $40.00 in parts per callback and $150.00 an hour in lost billable revenue.</p>
+  <div class="scroll"><table><tbody>
+    <tr><th>Step</th><th>Calculation</th><th>Result</th></tr>
+    <tr><td>Callbacks per month</td><td>200 × 5%</td><td>10</td></tr>
+    <tr><td>Labor per callback</td><td>2 h × $45.00</td><td>$90.00</td></tr>
+    <tr><td>Out-of-pocket per callback</td><td>$90.00 + $25.00 + $40.00</td><td>$155.00</td></tr>
+    <tr><td>Lost revenue per callback</td><td>2 h × $150.00</td><td>$300.00</td></tr>
+    <tr><td><b>Cost per callback</b></td><td>$155.00 + $300.00</td><td><b>$455.00</b></td></tr>
+    <tr><td><b>Monthly cost</b></td><td>10 × $455.00</td><td><b>$4,550.00</b></td></tr>
+    <tr><td><b>Yearly cost</b></td><td>$4,550.00 × 12</td><td><b>$54,600.00</b></td></tr>
+    <tr><td><b>Cost added to every job</b></td><td>$4,550.00 / 200</td><td><b>$22.75</b></td></tr>
+  </tbody></table></div>
+  <p>Counting only the out-of-pocket cost, the same numbers give 10 × $155.00 = $1,550.00 a month, $18,600.00 a year and $7.75 per job.</p>
+
+  <h2>Related calculators</h2>
+  <p>To see where a job went over its estimate, use the <a href="./job-cost-variance-calculator.html">job cost variance calculator</a>. If your techs are paid on commission and you want to see how callbacks fit into the plan, compare plans with the <a href="./technician-commission-calculator.html">technician commission calculator</a>.</p>
+
+  <h2>Questions</h2>
+  <h3>What counts as a callback?</h3>
+  <p>On this page, a callback is a return trip to fix or redo work you already did, where you do not charge the customer. Count the trips you would not have made if the first visit had been right. Planned follow-up visits that the customer pays for are not callbacks.</p>
+  <h3>How do I find my callback rate?</h3>
+  <p>Count the no-charge return trips in a period and divide by the jobs completed in the same period, then multiply by 100. Use a few months if you can, so one bad week does not set the number.</p>
+  <h3>Why is lost billable revenue counted separately?</h3>
+  <p>While a tech is on a callback, they are not on a paying job. If your board is full, those hours are revenue you did not earn. If the tech would have been paid anyway, the wage is spent either way, so some shops count only the lost revenue, or enter lost gross profit per hour instead of revenue. The calculator shows the out-of-pocket cost and the lost revenue on separate lines so you can decide. Enter 0 for lost revenue if your techs have open time.</p>
+  <h3>What does the cost added to every job mean?</h3>
+  <p>It is the monthly callback cost divided by all jobs in the month. Every job, including the ones that never come back, has to carry that amount in its price for the callbacks to be paid for.</p>
+
+  <div class="cta">
+    <p class="eyebrow"><span class="dot"></span> FROM THE INVOICE ITSELF</p>
+    <h2>Keep the material side of your pricebook current.</h2>
+    <p>StockStart reads your supplier invoices against your exported ServiceTitan pricebook and shows which material costs changed, old cost next to new, for you to review and import yourself. $129.00/month, 30-day trial, no card required. Not affiliated with ServiceTitan.</p>
+    <a class="btn" href="https://app.getstockstart.com/signup?utm_source=callback-cost-calculator&utm_medium=cta">Start your free trial ↗</a>
+  </div>
+</main>
+<script>
+function parseNum(v){var s=String(v==null?'':v).replace(/[\s$,%]/g,'');if(s===''||!/^-?\d*\.?\d+$/.test(s))return null;return Number(s)}
+function money(v){return '$'+(Math.round(v*100)/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+/* Pure math. i = {jobs, rate, hours, labor, truck, parts, lost}. rate is a whole-number percent. */
+function callbackCost(i){
+  var callbacks=i.jobs*i.rate/100;
+  var laborEach=i.hours*i.labor;
+  var outEach=laborEach+i.truck+i.parts;
+  var lostEach=i.hours*i.lost;
+  var each=outEach+lostEach;
+  var monthly=callbacks*each;
+  var yearly=monthly*12;
+  var perJob=i.jobs>0?monthly/i.jobs:0;
+  var outMonthly=callbacks*outEach;
+  return {callbacks:callbacks,laborEach:laborEach,outEach:outEach,lostEach:lostEach,each:each,monthly:monthly,yearly:yearly,perJob:perJob,
+    outMonthly:outMonthly,outYearly:outMonthly*12,outPerJob:i.jobs>0?outMonthly/i.jobs:0};
+}
+if(typeof module!=='undefined')module.exports={callbackCost:callbackCost,parseNum:parseNum,money:money};
+if(typeof document!=='undefined')(function(){
+  function $(id){return document.getElementById(id)}
+  var fired=false;
+  function used(){if(fired)return;fired=true;try{document.dispatchEvent(new Event('ppg-tool-result'))}catch(e){}}
+  function row(k,c,v){return '<tr><td>'+k+'</td><td>'+c+'</td><td><b>'+v+'</b></td></tr>'}
+  function n2(v){return (Math.round(v*100)/100).toLocaleString('en-US',{maximumFractionDigits:2})}
+  $('run').addEventListener('click',function(){
+    var out=$('out'),bad=function(m){out.innerHTML='<p class="bad">'+m+'</p>'};
+    var jobs=parseNum($('jobs').value),rate=parseNum($('rate').value),hours=parseNum($('hours').value),labor=parseNum($('labor').value),
+      truck=parseNum($('truck').value),parts=parseNum($('parts').value),lost=parseNum($('lost').value);
+    if(String($('truck').value).trim()==='')truck=0;
+    if(String($('parts').value).trim()==='')parts=0;
+    if(String($('lost').value).trim()==='')lost=0;
+    if(jobs===null||jobs<=0)return bad('Enter jobs per month above 0.');
+    if(rate===null||rate<0||rate>100)return bad('Enter a callback rate from 0% to 100%.');
+    if(hours===null||hours<0)return bad('Enter tech hours per callback of 0 or more.');
+    if(labor===null||labor<0)return bad('Enter a loaded labor cost of 0 or more.');
+    if(truck===null||truck<0)return bad('Enter a truck cost per trip of 0 or more.');
+    if(parts===null||parts<0)return bad('Enter parts per callback of 0 or more.');
+    if(lost===null||lost<0)return bad('Enter lost billable revenue per hour of 0 or more.');
+    var r=callbackCost({jobs:jobs,rate:rate,hours:hours,labor:labor,truck:truck,parts:parts,lost:lost});
+    var h='<div class="scroll"><table><tbody><tr><th>Line</th><th>Calculation</th><th>Result</th></tr>'+
+      row('Callbacks per month',n2(jobs)+' × '+n2(rate)+'%',n2(r.callbacks))+
+      row('Labor per callback',n2(hours)+' h × '+money(labor),money(r.laborEach))+
+      row('Out-of-pocket per callback',money(r.laborEach)+' + '+money(truck)+' + '+money(parts),money(r.outEach))+
+      row('Lost revenue per callback',n2(hours)+' h × '+money(lost),money(r.lostEach))+
+      row('Cost per callback',money(r.outEach)+' + '+money(r.lostEach),'<span class="ok">'+money(r.each)+'</span>')+
+      row('Monthly cost',n2(r.callbacks)+' × '+money(r.each),'<span class="ok">'+money(r.monthly)+'</span>')+
+      row('Yearly cost',money(r.monthly)+' × 12','<span class="ok">'+money(r.yearly)+'</span>')+
+      row('Cost added to every job',money(r.monthly)+' / '+n2(jobs),'<span class="ok">'+money(r.perJob)+'</span>')+
+      '</tbody></table></div>';
+    if(lost>0)h+='<p style="font-size:15px">Out-of-pocket only (without lost revenue): '+n2(r.callbacks)+' × '+money(r.outEach)+' = <b>'+money(r.outMonthly)+'</b> a month, <b>'+money(r.outYearly)+'</b> a year, <b>'+money(r.outPerJob)+'</b> per job.</p>';
+    if(rate===0)h+='<p class="warn">A callback rate of 0% means no callbacks, so the cost is $0.00.</p>';
+    if(lost>0&&lost<labor)h+='<p class="warn">Lost billable revenue per hour is lower than the loaded labor cost. Check both numbers.</p>';
+    out.innerHTML=h;
+    used();
+  });
+})();
+</script>
+<footer class="wrap"><div class="footer-top"><a class="brand" href="./"><img src="./mark.svg" width="32" height="32" alt=""><span>StockStart<small>BY PROFITPIN</small></span></a><p>Practical software. A clearer way forward.</p><div class="legal-links"><a href="./terms.html">Terms</a><a href="./privacy.html">Privacy</a><a href="./refunds.html">Refunds &amp; cancellation</a><a href="./licenses.html">Third-party notices</a><a href="mailto:support@getstockstart.com">Contact</a></div></div><div class="footer-bottom"><span>© 2026 Profitpin LLC. StockStart.</span><span>ServiceTitan is a trademark of its respective owner. StockStart is independent software and is not affiliated with, endorsed by, or certified by ServiceTitan. It prepares reviewed data; it does not write to your ServiceTitan account.</span></div></footer>
+<script src="/lead-source.js" defer></script><div id="ppg-trial-bar" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:760px;margin:0 auto;background:#173f2c;color:#fff;border-radius:12px;padding:14px 44px 14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.25);font:15px/1.45 system-ui,sans-serif">
+<button type="button" aria-label="Close" onclick="this.parentNode.hidden=true;try{sessionStorage.setItem('ppgbar','x')}catch(e){}" style="position:absolute;top:6px;right:8px;background:none;border:0;color:#fff;font-size:22px;cursor:pointer">&times;</button>
+<strong>See which supplier costs changed against your pricebook export.</strong> No card needed.
+<span style="display:inline-flex;flex-wrap:wrap;gap:10px;margin-top:8px;align-items:center"><a href="https://app.getstockstart.com/signup?utm_source=tool&utm_medium=bar" style="background:#fff;color:#173f2c;padding:8px 14px;border-radius:8px;font-weight:700;text-decoration:none">Start the free 30-day trial</a>
+<a href="https://apps.microsoft.com/detail/9PK7HXBCMQW8?mode=direct&cid=ss-callback-cost" style="color:#fff">or get StockStart from the Microsoft Store</a></span></div>
+<script>(function(){var b=document.getElementById('ppg-trial-bar');if(!b)return;var done=false;function used(){try{var k='pp_used_'+location.pathname;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');if(/^(localhost|127\.)/.test(location.hostname))return;var u='',c='';try{var L=JSON.parse(localStorage.getItem('profitpin_lead')||'null')||{};u=L.utm_source||'';c=/^e-[a-z0-9-]{3,60}$/.test(L.ref||'')?L.ref:''}catch(e){}var p='/tool-used'+location.pathname.replace(/\.html$/,''),h=function(x){return 'https://license.getsaleledger.com/growth/hit?'+new URLSearchParams({s:location.hostname,p:x,f:'0',r:'',u:u,t:String(Date.now())})};new Image().src=h(p);if(c)new Image().src=h('/@co/'+c+p)}catch(e){}}document.addEventListener('ppg-tool-result',used);function show(){if(done)return;done=true;try{if(sessionStorage.getItem('ppgbar'))return}catch(e){}setTimeout(function(){b.hidden=false},2500)}var m=document.querySelector('main')||document.body;var n=0;m.addEventListener('change',function(){if(++n>=4)show()});m.addEventListener('click',function(e){if(e.target.closest('button'))show()});})();</script>
+</body>
+</html>
