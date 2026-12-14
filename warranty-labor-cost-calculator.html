@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="./styles.css">
+<title>Warranty Labor Cost Calculator for HVAC, Plumbing &amp; Electrical: Cost vs Manufacturer Allowance</title>
+<meta name="description" content="Free warranty labor cost calculator for HVAC, plumbing and electrical shops: from your labor and overhead cost per hour, hours per warranty call and the manufacturer labor allowance, see the cost and shortfall per call, per year, the warranty service fee that breaks even and the amount to add to each install. Nothing is uploaded.">
+<link rel="canonical" href="https://getstockstart.com/warranty-labor-cost-calculator.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="StockStart"><meta property="og:title" content="Warranty Labor Cost Calculator for HVAC, Plumbing &amp; Electrical: Cost vs Manufacturer Allowance"><meta property="og:description" content="Free warranty labor cost calculator for HVAC, plumbing and electrical shops: from your labor and overhead cost per hour, hours per warranty call and the manufacturer labor allowance, see the cost and shortfall per call, per year, the warranty service fee that breaks even and the amount to add to each install. Nothing is uploaded."><meta property="og:url" content="https://getstockstart.com/warranty-labor-cost-calculator.html">
+<style>
+  .g{max-width:860px;margin:0 auto;padding:40px 20px 80px;line-height:1.6}
+  .g h1{font-size:38px;line-height:1.1;margin:8px 0 14px}.g h2{font-size:24px;margin:40px 0 10px}.g h3{font-size:18px;margin:26px 0 6px}
+  .g p,.g li{max-width:720px}.g ul,.g ol{padding-left:22px}.g li{margin-bottom:7px}
+  .g .lede{font-size:18px;opacity:.85;max-width:720px}
+  .g table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 6px;background:rgba(255,255,255,.55)}
+  .g th,.g td{text-align:left;padding:9px 11px;border-bottom:1px solid rgba(0,0,0,.15);vertical-align:top}.g th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.75;font-weight:600}
+  .g .note{border-left:3px solid currentColor;padding:10px 14px;margin:14px 0;max-width:720px;background:rgba(0,0,0,.04);font-size:15px}
+  .g .formula{font-family:ui-monospace,Consolas,monospace;font-size:15px;background:rgba(0,0,0,.04);padding:10px 14px;border-radius:6px;max-width:720px;overflow-x:auto}
+  .g .cta{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:24px 26px;margin-top:36px;background:rgba(255,255,255,.6)}
+  .g .cta h2{margin-top:0}.g .cta .btn{display:inline-block;padding:11px 20px;border-radius:6px;background:#173e32;color:#fff !important;text-decoration:none;font-weight:600;margin-top:8px}
+  @media print{header,footer,.g .cta{display:none}.g{padding:0}}
+  @media (max-width:560px){.g h1{font-size:30px}}
+</style>
+<style>
+  .tool{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:20px 22px;margin:18px 0;background:rgba(255,255,255,.6)}
+  .tool h2{margin-top:0}.tool h3{margin:20px 0 8px}
+  .tool label{display:block;font-size:14px;font-weight:600;margin:0 0 4px}
+  .tool input,.tool select{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(0,0,0,.3);border-radius:6px;font:inherit;background:#fff}
+  .tool .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+  .tool small{display:block;font-size:13px;opacity:.75;margin-top:3px}
+  .tool button{margin-top:14px;padding:11px 20px;border:0;border-radius:6px;background:#173e32;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+  .result{margin-top:16px}.result table{margin-top:6px}
+  .ok{color:#1d5c3f;font-weight:600}.bad{color:#7a2626;font-weight:600}.warn{color:#7a5310;font-weight:600}
+  .scroll{overflow-x:auto}
+  @media print{.tool button{display:none}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Warranty labor cost calculator", "url": "https://getstockstart.com/warranty-labor-cost-calculator.html", "description": "Free warranty labor cost calculator for HVAC, plumbing and electrical shops: from your labor and overhead cost per hour, hours per warranty call and the manufacturer labor allowance, see the cost and shortfall per call, per year, the warranty service fee that breaks even and the amount to add to each install. Nothing is uploaded.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Profitpin LLC"}}</script>
+<link rel="apple-touch-icon" href="/icon-512.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is a warranty call different from a callback?", "acceptedAnswer": {"@type": "Answer", "text": "Here a warranty call means replacing a failed part that the manufacturer covers. The manufacturer may pay a labor allowance, but the time and truck are still yours. A callback is a return trip to fix your own work, usually with nothing paid back. For those, use the callback cost calculator."}}, {"@type": "Question", "name": "Which hours should I count?", "acceptedAnswer": {"@type": "Answer", "text": "Time on site for the repair, plus the time the claim takes away from the site: driving, picking up or returning the part, filing the claim and following it up. Enter hours with at most 2 decimal places, so 1 hour 30 minutes is 1.5."}}, {"@type": "Question", "name": "What if the manufacturer pays nothing for labor?", "acceptedAnswer": {"@type": "Answer", "text": "Enter 0 as the labor allowance. The whole cost of the call is then the shortfall, and the break-even warranty fee equals the full cost per call."}}, {"@type": "Question", "name": "How do I use the result in my pricebook?", "acceptedAnswer": {"@type": "Answer", "text": "The calculator gives two numbers you can price from: a warranty service fee per call that covers the shortfall, and an amount per install that pays for a year of shortfall across that year's installs. Which one you use, and whether your agreements with customers and manufacturers allow a fee, is your decision."}}]}</script>
+</head>
+<body><div id="ppg-home-strip" style="background:#173f2c;color:#fff;font:600 15px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;padding:10px 16px;text-align:center;display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;align-items:center"><span>Free 30-day trial. No card, no automatic charge.</span><a href="https://app.getstockstart.com/signup?utm_source=home&utm_medium=strip" style="background:#fff;color:#173f2c;padding:7px 14px;border-radius:6px;text-decoration:none;font-weight:700">Start free trial</a><a href="https://apps.microsoft.com/detail/9PK7HXBCMQW8?mode=direct&amp;cid=ss-strip-warranty-labor-cost-calculator" style="color:#fff;text-decoration:underline;text-underline-offset:3px">or get it from the Microsoft Store</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header wrap"><a class="brand" href="./" aria-label="StockStart home"><img src="./mark.svg" width="38" height="38" alt=""><span>StockStart<small>BY PROFITPIN</small></span></a><nav aria-label="Main navigation"><a href="./#product">The product</a><a href="./#how-it-works">How it works</a><a href="./#pricing">Pricing</a><a href="./#questions">Questions</a></nav><a class="button small dark" href="https://app.getstockstart.com/signup">Start free trial <span aria-hidden="true">↗</span></a></header>
+<main class="g" id="main">
+  <p class="eyebrow"><span class="dot"></span> STOCKSTART · FREE TOOL</p>
+  <h1>Warranty labor cost calculator.</h1>
+  <p class="lede">When a covered part fails, the manufacturer pays for the part and sometimes a labor allowance. Your tech&#39;s time, the truck, the parts run and the claim paperwork still cost what they cost. Enter your own numbers to see the cost of one warranty call, what the allowance leaves unpaid, the warranty service fee that would break even, and the amount each install would have to carry to pay for a year of warranty calls. The math is shown under the result. It runs in your browser. Nothing is uploaded and there is no sign-up.</p>
+
+  <div class="tool" id="calc">
+    <h2>Work out your warranty labor cost</h2>
+    <p style="margin:0 0 8px;font-size:14px;opacity:.8">Every starting value below is a placeholder so the calculator shows a result. None is a typical figure or a recommendation. Replace each one with your own number.</p>
+    <h3>Cost per hour</h3>
+    <div class="grid">
+      <div><label for="labor">Tech labor cost per hour ($)</label><input id="labor" value="38" inputmode="decimal"><small>Placeholder. Loaded cost: wage plus payroll taxes, benefits and insurance per paid hour.</small></div>
+      <div><label for="oh">Truck and overhead cost per hour ($, optional)</label><input id="oh" value="45" inputmode="decimal"><small>Placeholder. Truck plus overhead per field hour. Leave blank to count labor only.</small></div>
+    </div>
+    <h3>One warranty call</h3>
+    <div class="grid">
+      <div><label for="onsite">Hours on site</label><input id="onsite" value="2" inputmode="decimal"><small>Placeholder. Diagnosis and repair time at the customer.</small></div>
+      <div><label for="other">Other hours (optional)</label><input id="other" value="1" inputmode="decimal"><small>Placeholder. Drive, parts pickup or return, filing and following up the claim.</small></div>
+      <div><label for="reimb">Manufacturer labor allowance per call ($)</label><input id="reimb" value="90" inputmode="decimal"><small>Placeholder. What the manufacturer pays you for labor on one claim. Enter 0 if nothing.</small></div>
+      <div><label for="fee">Warranty service fee you charge ($, optional)</label><input id="fee" value="0" inputmode="decimal"><small>Placeholder. Amount the customer pays per warranty call today. Leave blank or 0 if none.</small></div>
+    </div>
+    <h3>Per year (optional)</h3>
+    <div class="grid">
+      <div><label for="calls">Warranty calls per year</label><input id="calls" value="60" inputmode="numeric"><small>Placeholder. Whole number. Leave blank to skip yearly lines.</small></div>
+      <div><label for="installs">Installs per year</label><input id="installs" value="150" inputmode="numeric"><small>Placeholder. Whole number. Used to spread the yearly shortfall across installs.</small></div>
+    </div>
+    <button type="button" id="run">Calculate warranty labor cost</button>
+    <div class="result" id="out" aria-live="polite"></div>
+  </div>
+  <div class="note">This does the arithmetic on the numbers you enter. Money is worked in whole cents and hours in hundredths of an hour. The cost per call is rounded to the nearest cent; the amount per install is rounded up to the next cent. It is not financial, legal or tax advice, and none of the starting values is a recommendation or a typical figure. Check your manufacturer agreements and customer terms before adding a fee.</div>
+
+  <h2>How warranty labor cost is calculated</h2>
+  <p>A warranty call costs your full cost per hour for every hour it takes, on site and off. What comes back is the manufacturer labor allowance plus any fee the customer pays. The difference is the shortfall, which either a per-call fee or your install prices have to cover.</p>
+  <p class="formula">cost per hour = tech labor cost + truck and overhead cost<br>hours per call = hours on site + other hours<br>cost per call = cost per hour × hours per call<br>recovered per call = manufacturer allowance + warranty fee<br>shortfall per call = cost per call − recovered per call (0 if negative)<br>break-even warranty fee = cost per call − manufacturer allowance (0 if negative)<br>allowance per hour of your time = manufacturer allowance / hours per call<br>yearly shortfall = shortfall per call × warranty calls per year<br>amount per install = yearly shortfall / installs per year, rounded up</p>
+
+  <h3>Worked example</h3>
+  <p>These numbers are made up for the example. They are not a suggestion and not a typical figure. $38.00 per hour tech labor cost, $45.00 per hour truck and overhead, 2.00 hours on site, 1.00 other hour, a $90.00 manufacturer labor allowance, no warranty fee charged, 60 warranty calls and 150 installs a year.</p>
+  <div class="scroll"><table><tbody>
+    <tr><th>Step</th><th>Calculation</th><th>Result</th></tr>
+    <tr><td>Cost per hour</td><td>$38.00 + $45.00</td><td>$83.00</td></tr>
+    <tr><td>Hours per call</td><td>2.00 + 1.00</td><td>3.00</td></tr>
+    <tr><td><b>Cost per warranty call</b></td><td>$83.00 × 3.00</td><td><b>$249.00</b></td></tr>
+    <tr><td>Recovered per call</td><td>$90.00 + $0.00</td><td>$90.00</td></tr>
+    <tr><td><b>Shortfall per call</b></td><td>$249.00 − $90.00</td><td><b>$159.00</b></td></tr>
+    <tr><td><b>Break-even warranty fee</b></td><td>$249.00 − $90.00</td><td><b>$159.00</b></td></tr>
+    <tr><td>Allowance per hour of your time</td><td>$90.00 / 3.00</td><td>$30.00</td></tr>
+    <tr><td><b>Yearly shortfall</b></td><td>$159.00 × 60</td><td><b>$9,540.00</b></td></tr>
+    <tr><td><b>Amount per install</b></td><td>$9,540.00 / 150, rounded up</td><td><b>$63.60</b></td></tr>
+  </tbody></table></div>
+
+  <h2>Related calculators</h2>
+  <p>Return trips to fix your own work are a different cost; work them out with the <a href="./callback-cost-calculator.html">callback cost calculator</a>. To find the overhead cost per hour used above, use the <a href="./overhead-cost-per-billable-hour-calculator.html">overhead cost per billable hour calculator</a>.</p>
+
+  <h2>Questions</h2>
+  <h3>How is a warranty call different from a callback?</h3>
+  <p>Here a warranty call means replacing a failed part that the manufacturer covers. The manufacturer may pay a labor allowance, but the time and truck are still yours. A callback is a return trip to fix your own work, usually with nothing paid back. For those, use the callback cost calculator.</p>
+  <h3>Which hours should I count?</h3>
+  <p>Time on site for the repair, plus the time the claim takes away from the site: driving, picking up or returning the part, filing the claim and following it up. Enter hours with at most 2 decimal places, so 1 hour 30 minutes is 1.5.</p>
+  <h3>What if the manufacturer pays nothing for labor?</h3>
+  <p>Enter 0 as the labor allowance. The whole cost of the call is then the shortfall, and the break-even warranty fee equals the full cost per call.</p>
+  <h3>How do I use the result in my pricebook?</h3>
+  <p>The calculator gives two numbers you can price from: a warranty service fee per call that covers the shortfall, and an amount per install that pays for a year of shortfall across that year&#39;s installs. Which one you use, and whether your agreements with customers and manufacturers allow a fee, is your decision.</p>
+
+  <div class="cta">
+    <p class="eyebrow"><span class="dot"></span> FROM THE INVOICE ITSELF</p>
+    <h2>Keep the material side of your pricebook current.</h2>
+    <p>StockStart reads your supplier invoices against your exported ServiceTitan pricebook and shows which material costs changed, old cost next to new, for you to review and import yourself. $129.00/month, 30-day trial, no card required. Not affiliated with ServiceTitan.</p>
+    <a class="btn" href="https://app.getstockstart.com/signup?utm_source=warranty-labor-cost-calculator&utm_medium=cta">Start your free trial ↗</a>
+  </div>
+</main>
+<script>
+function parseNum(v){var s=String(v==null?'':v).replace(/[\s$,%]/g,'');if(s===''||!/^-?\d*\.?\d+$/.test(s))return null;return Number(s)}
+/* Dollars (number) to whole cents; hours to hundredths. */
+function toCents(d){return Math.round(d*100)}
+function toH100(h){return Math.round(h*100)}
+function ceilDiv(a,b){return Math.floor((a+b-1)/b)}
+function centsStr(c){var neg=c<0;c=Math.abs(c);var d=Math.floor(c/100),r=c%100;return (neg?'-':'')+'$'+d.toLocaleString('en-US')+'.'+(r<10?'0':'')+r}
+function hrsStr(h){var d=Math.floor(h/100),r=h%100;return d.toLocaleString('en-US')+'.'+(r<10?'0':'')+r}
+var MAX_CENTS=10000000000; /* $100,000,000.00 for allowance and fee */
+var MAX_RATE_C=1000000;    /* $10,000.00 per hour */
+var MAX_H100=100000;       /* 1,000.00 hours */
+var MAX_COUNT=100000;      /* calls or installs per year; keeps every product below 2^53 */
+/* Pure integer math. i = {laborC, ohC, onsiteH, otherH (hundredths of an hour), reimbC, feeC, calls, installs}. */
+function warrantyCost(i){
+  var rateC=i.laborC+i.ohC;
+  var hrs=i.onsiteH+i.otherH;
+  if(rateC<=0||hrs<=0)return {error:'zero'};
+  var costC=Math.floor((rateC*hrs+50)/100);
+  var recoveredC=i.reimbC+i.feeC;
+  var netC=recoveredC-costC;
+  var shortC=Math.max(0,costC-recoveredC);
+  var feeNeededC=Math.max(0,costC-i.reimbC);
+  var allowHourC=Math.floor((i.reimbC*100*2+hrs)/(hrs*2));
+  var yearNetC=i.calls>0?netC*i.calls:null;
+  var yearShortC=i.calls>0?shortC*i.calls:null;
+  var perInstallC=(yearShortC!==null&&i.installs>0)?ceilDiv(yearShortC,i.installs):null;
+  return {rateC:rateC,hrs:hrs,costC:costC,recoveredC:recoveredC,netC:netC,shortC:shortC,feeNeededC:feeNeededC,allowHourC:allowHourC,yearNetC:yearNetC,yearShortC:yearShortC,perInstallC:perInstallC};
+}
+if(typeof module!=='undefined')module.exports={warrantyCost:warrantyCost,parseNum:parseNum,centsStr:centsStr,hrsStr:hrsStr,toCents:toCents,toH100:toH100,ceilDiv:ceilDiv};
+if(typeof document!=='undefined')(function(){
+  function $(id){return document.getElementById(id)}
+  var fired=false;
+  function used(){if(fired)return;fired=true;try{document.dispatchEvent(new Event('ppg-tool-result'))}catch(e){}}
+  function row(k,c,v){return '<tr><td>'+k+'</td><td>'+c+'</td><td><b>'+v+'</b></td></tr>'}
+  function decs(raw){var m=String(raw).replace(/[\s$,%]/g,'').split('.');return m.length>1?m[1].length:0}
+  function isWhole(n){return n===Math.floor(n)}
+  $('run').addEventListener('click',function(){
+    var out=$('out'),bad=function(m){out.innerHTML='<p class="bad">'+m+'</p>'};
+    var raw={},v={},keys=['labor','oh','onsite','other','reimb','fee','calls','installs'];
+    for(var j=0;j<keys.length;j++){raw[keys[j]]=String($(keys[j]).value).trim()}
+    var opt={oh:1,other:1,fee:1,calls:1,installs:1};
+    var names={labor:'Tech labor cost per hour',oh:'Truck and overhead cost per hour',onsite:'Hours on site',other:'Other hours',reimb:'Manufacturer labor allowance',fee:'Warranty service fee',calls:'Warranty calls per year',installs:'Installs per year'};
+    for(var k=0;k<keys.length;k++){
+      var key=keys[k];
+      if(raw[key]===''){if(opt[key]){v[key]=0;continue}return bad('Enter '+names[key].toLowerCase()+'.')}
+      v[key]=parseNum(raw[key]);
+      if(v[key]===null||v[key]<0)return bad(names[key]+' must be a number of 0 or more.');
+      if(key==='calls'||key==='installs'){if(!isWhole(v[key]))return bad(names[key]+' must be a whole number.');if(v[key]>MAX_COUNT)return bad(names[key]+' is too large for this calculator.')}
+      else if(decs(raw[key])>2)return bad(names[key]+' can have at most 2 decimal places.');
+    }
+    var i={laborC:toCents(v.labor),ohC:toCents(v.oh),onsiteH:toH100(v.onsite),otherH:toH100(v.other),reimbC:toCents(v.reimb),feeC:toCents(v.fee),calls:v.calls,installs:v.installs};
+    if(i.laborC+i.ohC<=0)return bad('Enter a cost per hour above $0.00 (tech labor, overhead or both).');
+    if(i.laborC+i.ohC>MAX_RATE_C)return bad('The cost per hour is too large for this calculator.');
+    if(i.onsiteH+i.otherH<=0)return bad('Enter hours above 0, on site, other or both. A call with no time has no labor cost.');
+    if(i.onsiteH+i.otherH>MAX_H100)return bad('The hours per call are too large for this calculator.');
+    if(i.reimbC>MAX_CENTS||i.feeC>MAX_CENTS)return bad('The allowance or fee is too large for this calculator.');
+    var r=warrantyCost(i);
+    if(r.error)return bad('Enter a cost per hour and hours above 0.');
+    var h='<div class="scroll"><table><tbody><tr><th>Line</th><th>Calculation</th><th>Result</th></tr>'+
+      row('Cost per hour',centsStr(i.laborC)+' + '+centsStr(i.ohC),centsStr(r.rateC))+
+      row('Hours per call',hrsStr(i.onsiteH)+' + '+hrsStr(i.otherH),hrsStr(r.hrs))+
+      row('Cost per warranty call',centsStr(r.rateC)+' × '+hrsStr(r.hrs),'<span class="ok">'+centsStr(r.costC)+'</span>')+
+      row('Recovered per call',centsStr(i.reimbC)+' + '+centsStr(i.feeC),centsStr(r.recoveredC))+
+      row(r.netC<0?'Shortfall per call':'Left over per call',r.netC<0?centsStr(r.costC)+' − '+centsStr(r.recoveredC):centsStr(r.recoveredC)+' − '+centsStr(r.costC),'<span class="'+(r.netC<0?'bad':'ok')+'">'+centsStr(Math.abs(r.netC))+'</span>')+
+      row('Break-even warranty fee',r.feeNeededC>0?centsStr(r.costC)+' − '+centsStr(i.reimbC):'Allowance already covers the cost','<span class="ok">'+centsStr(r.feeNeededC)+'</span>')+
+      row('Allowance per hour of your time',centsStr(i.reimbC)+' / '+hrsStr(r.hrs),centsStr(r.allowHourC));
+    if(r.yearShortC!==null){
+      h+=row(r.yearNetC<0?'Yearly shortfall':'Yearly left over',centsStr(Math.abs(r.netC))+' × '+i.calls.toLocaleString('en-US'),'<span class="'+(r.yearNetC<0?'bad':'ok')+'">'+centsStr(Math.abs(r.yearNetC))+'</span>');
+      if(r.perInstallC!==null&&r.shortC>0)h+=row('Amount per install',centsStr(r.yearShortC)+' / '+i.installs.toLocaleString('en-US')+', rounded up','<span class="ok">'+centsStr(r.perInstallC)+'</span>');
+    }
+    h+='</tbody></table></div>';
+    if(r.shortC===0)h+='<p class="ok">The allowance and fee cover the full cost of a warranty call at these numbers.</p>';
+    if(i.calls>0&&i.installs===0&&r.shortC>0)h+='<p class="warn">Enter installs per year to see the amount each install would carry.</p>';
+    if(i.ohC===0)h+='<p class="warn">Truck and overhead is blank, so this is labor cost only. The real cost per call is higher.</p>';
+    out.innerHTML=h;
+    used();
+  });
+})();
+</script>
+<footer class="wrap"><div class="footer-top"><a class="brand" href="./"><img src="./mark.svg" width="32" height="32" alt=""><span>StockStart<small>BY PROFITPIN</small></span></a><p>Practical software. A clearer way forward.</p><div class="legal-links"><a href="./terms.html">Terms</a><a href="./privacy.html">Privacy</a><a href="./refunds.html">Refunds &amp; cancellation</a><a href="./licenses.html">Third-party notices</a><a href="mailto:support@getstockstart.com">Contact</a></div></div><div class="footer-bottom"><span>© 2026 Profitpin LLC. StockStart.</span><span>ServiceTitan is a trademark of its respective owner. StockStart is independent software and is not affiliated with, endorsed by, or certified by ServiceTitan. It prepares reviewed data; it does not write to your ServiceTitan account.</span></div></footer>
+<script src="/lead-source.js" defer></script><div id="ppg-trial-bar" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:760px;margin:0 auto;background:#173f2c;color:#fff;border-radius:12px;padding:14px 44px 14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.25);font:15px/1.45 system-ui,sans-serif">
+<button type="button" aria-label="Close" onclick="this.parentNode.hidden=true;try{sessionStorage.setItem('ppgbar','x')}catch(e){}" style="position:absolute;top:6px;right:8px;background:none;border:0;color:#fff;font-size:22px;cursor:pointer">&times;</button>
+<strong>See which supplier costs changed against your pricebook export.</strong> No card needed.
+<span style="display:inline-flex;flex-wrap:wrap;gap:10px;margin-top:8px;align-items:center"><a href="https://app.getstockstart.com/signup?utm_source=tool&utm_medium=bar" style="background:#fff;color:#173f2c;padding:8px 14px;border-radius:8px;font-weight:700;text-decoration:none">Start the free 30-day trial</a>
+<a href="https://apps.microsoft.com/detail/9PK7HXBCMQW8?mode=direct&cid=ss-warranty-labor-cost-calculator" style="color:#fff">or get StockStart from the Microsoft Store</a></span></div>
+<script>(function(){var b=document.getElementById('ppg-trial-bar');if(!b)return;var done=false;function used(){try{var k='pp_used_'+location.pathname;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');if(/^(localhost|127\.)/.test(location.hostname))return;var u='',c='';try{var L=JSON.parse(localStorage.getItem('profitpin_lead')||'null')||{};u=L.utm_source||'';c=/^e-[a-z0-9-]{3,60}$/.test(L.ref||'')?L.ref:''}catch(e){}var p='/tool-used'+location.pathname.replace(/\.html$/,''),h=function(x){return 'https://license.getsaleledger.com/growth/hit?'+new URLSearchParams({s:location.hostname,p:x,f:'0',r:'',u:u,t:String(Date.now())})};new Image().src=h(p);if(c)new Image().src=h('/@co/'+c+p)}catch(e){}}document.addEventListener('ppg-tool-result',used);function show(){if(done)return;done=true;try{if(sessionStorage.getItem('ppgbar'))return}catch(e){}setTimeout(function(){b.hidden=false},2500)}var m=document.querySelector('main')||document.body;var n=0;m.addEventListener('change',function(){if(++n>=4)show()});m.addEventListener('click',function(e){if(e.target.closest('button'))show()});})();</script>
+</body>
+</html>
